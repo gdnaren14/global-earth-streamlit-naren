@@ -40,7 +40,26 @@ def find_file(filename):
 
 kml = find_file("circulation.kml")
 kmz = find_file("circulation.kmz")
+with st.sidebar.expander("File diagnostics"):
 
+    st.write("Repository path:", str(BASE))
+
+    st.write("KML path:", str(kml))
+    st.write("KML found:", kml.exists())
+
+    st.write("KMZ path:", str(kmz))
+    st.write("KMZ found:", kmz.exists())
+
+    st.write("Available KML files:")
+
+    for path in BASE.rglob("*.kml"):
+        st.write(str(path.relative_to(BASE)))
+
+    st.write("Available KMZ files:")
+
+    for path in BASE.rglob("*.kmz"):
+        st.write(str(path.relative_to(BASE)))
+        
 if mode == "CesiumJS 3D Globe":
 
     st.subheader("Global Atmospheric Circulation")
