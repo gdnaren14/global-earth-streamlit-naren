@@ -1,198 +1,149 @@
 from pathlib import Path
-import base64
-
 import streamlit as st
-import streamlit.components.v1 as components
-
-
 
 st.set_page_config(
     page_title="Global Earth Digital Twin",
+    page_icon="🌍",
     layout="wide"
 )
 
 BASE = Path(__file__).resolve().parent
-DATA = BASE / "GEV_V1_2"
 
-st.title("Global Earth Digital Twin")
-st.caption("GEV V1.2 - Atmospheric Circulation")
+# ----------------------------------------
+# Home page
+# ----------------------------------------
 
-st.sidebar.header("Visualization")
+def home():
 
-mode = st.sidebar.radio(
-    "Select platform",
-    [
-        "CesiumJS 3D Globe",
-        "Google Earth Pro",
-        "Project Files"
-    ]
-)
+    st.title("🌍 Global Earth Digital Twin")
 
-def find_file(filename):
-    matches = sorted(
-        p for p in BASE.rglob("*")
-        if p.is_file()
-        and p.name.lower() == filename.lower()
+    st.write(
+        "Scientific simulation and visualization"
     )
 
-    return matches[0] if matches else BASE / filename
+    st.success("Streamlit application is running.")
 
+    st.subheader("Application diagnostics")
 
-kml = find_file("circulation.kml")
-kmz = find_file("circulation.kmz")
-with st.sidebar.expander("File diagnostics"):
+    for filename, title in PAGE_FILES:
 
-    st.write("Repository path:", str(BASE))
+        path = BASE / filename
 
-    st.write("KML path:", str(kml))
-    st.write("KML found:", kml.exists())
+        if path.exists() and path.stat().st_size > 0:
 
-    st.write("KMZ path:", str(kmz))
-    st.write("KMZ found:", kmz.exists())
-
-    st.write("Available KML files:")
-
-    for path in BASE.rglob("*.kml"):
-        st.write(str(path.relative_to(BASE)))
-
-    st.write("Available KMZ files:")
-
-    for path in BASE.rglob("*.kmz"):
-        st.write(str(path.relative_to(BASE)))
-        
-if mode == "CesiumJS 3D Globe":
-
-    st.subheader("Global Atmospheric Circulation")
-
-    if kml.exists():
-
-        encoded = base64.b64encode(
-            kml.read_bytes()
-        ).decode("ascii")
-
-        html = """
-        <html>
-        <head>
-        <script src="https://cdn.jsdelivr.net/npm/cesium@1.127.0/Build/Cesium/Cesium.js"></script>
-
-        <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/cesium@1.127.0/Build/Cesium/Widgets/widgets.css">
-
-        <style>
-        html, body, #globe {
-            width: 100%;
-            height: 100%;
-            margin: 0;
-            overflow: hidden;
-        }
-        </style>
-        </head>
-
-        <body>
-        <div id="globe"></div>
-
-        <script>
-
-        const viewer = new Cesium.Viewer("globe", {
-            baseLayer: false,
-            baseLayerPicker: false,
-            geocoder: false,
-            terrainProvider:
-                new Cesium.EllipsoidTerrainProvider(),
-            animation: true,
-            timeline: true
-        });
-
-        viewer.scene.globe.baseColor =
-            Cesium.Color.DARKSLATEBLUE;
-
-        const bytes = Uint8Array.from(
-            atob("__KML_DATA__"),
-            c => c.charCodeAt(0)
-        );
-
-        const blob = new Blob(
-            [bytes],
-            {
-                type:
-                "application/vnd.google-earth.kml+xml"
-            }
-        );
-
-        Cesium.KmlDataSource.load(blob, {
-            camera: viewer.scene.camera,
-            canvas: viewer.scene.canvas
-        }).then(function(source) {
-
-            viewer.dataSources.add(source);
-
-            viewer.camera.setView({
-                destination:
-                    Cesium.Cartesian3.fromDegrees(
-                        78, 13, 22000000
-                    )
-            });
-
-        }).catch(function(error) {
-
-            document.body.innerText =
-                "KML loading error: " + error;
-
-        });
-
-        </script>
-        </body>
-        </html>
-        """
-
-        html = html.replace(
-            "__KML_DATA__",
-            encoded
-        )
-
-        components.html(html, height=750)
-
-        st.warning(
-            "Idealized circulation model. "
-            "GEV V1.2 coordinate correction is pending."
-        )
-
-    else:
-        st.error("circulation.kml not found")
-
-elif mode == "Google Earth Pro":
-
-    st.subheader("Google Earth Pro Downloads")
-
-    for path in [kml, kmz]:
-
-        if path.exists():
-
-            st.download_button(
-                label=f"Download {path.name}",
-                data=path.read_bytes(),
-                file_name=path.name
+            st.success(
+                f"{title}: File available"
             )
 
         else:
-            st.warning(f"{path.name} not found")
 
-    st.info(
-        "Download the KMZ file and open it "
-        "using Google Earth Pro."
+            st.error(
+                f"{title}: Missing or empty file"
+            )
+
+    st.subheader("Scientific libraries")
+
+    for filename in [
+        "earth_models.py",
+        "lunar_models.py"
+    ]:
+
+        path = BASE / filename
+
+        if path.exists():
+
+            st.write(
+                filename,
+                path.stat().st_size,
+                "bytes"
+            )
+
+        else:
+
+            st.error(f"Missing: {filename}")
+
+    st.subheader("Google Earth Pro")
+
+    st.write(
+        "Use the Google Earth Pro page "
+        "to download KML and KMZ files."
     )
 
-else:
+# ----------------------------------------
+# Register scientific pages
+# ----------------------------------------
 
-    st.subheader("Project Source Files")
+PAGE_FILES = [
 
-    if DATA.exists():
+    (
+        "pages/01_Atmospheric_Circulation.py",
+        "Atmospheric Circulation"
+    ),
 
-        for path in sorted(DATA.rglob("*")):
+    (
+        "pages/02_Astronomical_Models.py",
+        "Astronomical Models"
+    ),
 
-            if path.is_file():
+    (
+        "pages/03_Earth_Rotation.py",
+        "Earth Rotation"
+    ),
 
-                st.write(str(path.relative_to(BASE)))
+    (
+        "pages/04_Earth_Orbit.py",
+        "Earth Orbit"
+    ),
 
-    else:
-        st.error("GEV_V1_2 folder not found")
+    (
+        "pages/05_Solar_Radiation.py",
+        "Solar Radiation"
+    ),
+
+    (
+        "pages/06_Lunar_Orbit.py",
+        "Lunar Orbit"
+    ),
+
+    (
+        "pages/19_Google_Earth_Pro.py",
+        "Google Earth Pro"
+    ),
+
+    (
+        "pages/21_Atmospheric_Circulation_Plotly.py",
+        "Atmospheric Circulation Plotly"
+    )
+]
+
+home_page = st.Page(
+    home,
+    title="Home",
+    icon="🏠",
+    default=True
+)
+
+scientific_pages = []
+
+for filename, title in PAGE_FILES:
+
+    path = BASE / filename
+
+    if path.exists() and path.stat().st_size > 0:
+
+        scientific_pages.append(
+            st.Page(
+                filename,
+                title=title
+            )
+        )
+
+navigation = st.navigation({
+
+    "Main": [home_page],
+
+    "Scientific Applications": scientific_pages
+
+})
+
+navigation.run()
