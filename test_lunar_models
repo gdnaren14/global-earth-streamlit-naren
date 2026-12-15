@@ -1,0 +1,11 @@
+import unittest, numpy as np, io, zipfile
+from lunar_models import *
+class Tests(unittest.TestCase):
+ def test_phase(self):
+    self.assertAlmostEqual(illumination(180),1); self.assertEqual(phase_name(270),'Last Quarter')
+ def test_tide(self):
+    q=tidal_potential(0,0,0,0,384400000,4.9048695e12)
+    self.assertAlmostEqual(q,tidal_potential(0,180,0,0,384400000,4.9048695e12)); self.assertAlmostEqual(-q/2,tidal_potential(0,90,0,0,384400000,4.9048695e12))
+ def test_export(self):
+    k,z=kml_export([('Moon',0,0)]); self.assertEqual(zipfile.ZipFile(io.BytesIO(z)).read('doc.kml'),k)
+if __name__=='__main__': unittest.main()
