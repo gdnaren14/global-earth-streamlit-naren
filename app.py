@@ -4,8 +4,7 @@ import base64
 import streamlit as st
 import streamlit.components.v1 as components
 
-kml = DATA / "circulation.kml"
-kmz = DATA / "circulation.kmz"
+
 
 st.set_page_config(
     page_title="Global Earth Digital Twin",
@@ -29,8 +28,18 @@ mode = st.sidebar.radio(
     ]
 )
 
-kml = DATA / "circulation.kml"
-kmz = DATA / "circulation.kmz"
+def find_file(filename):
+    matches = sorted(
+        p for p in BASE.rglob("*")
+        if p.is_file()
+        and p.name.lower() == filename.lower()
+    )
+
+    return matches[0] if matches else BASE / filename
+
+
+kml = find_file("circulation.kml")
+kmz = find_file("circulation.kmz")
 
 if mode == "CesiumJS 3D Globe":
 
