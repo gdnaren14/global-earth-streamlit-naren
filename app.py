@@ -73,7 +73,17 @@ def home():
 # Register scientific pages
 # ----------------------------------------
 
-PAGE_FILES = [
+PAGE_FILES = [ 
+
+    (
+    "pages/00_System_Diagnostics.py",
+    "System Diagnostics"
+    ),
+    
+    (
+    "pages/00_System_Diagnostics.py",
+    "System Diagnostics"
+    ),
 
     (
         "pages/01_Atmospheric_Circulation.py",
