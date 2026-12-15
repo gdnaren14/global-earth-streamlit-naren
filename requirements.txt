@@ -1,1 +1,5 @@
 streamlit>=1.40,<2
+astropy>=6,<9
+numpy
+pandas
+plotly
