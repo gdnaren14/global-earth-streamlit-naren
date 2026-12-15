@@ -8,157 +8,124 @@ st.set_page_config(
 )
 
 BASE = Path(__file__).resolve().parent
+PAGES_DIR = BASE / "pages"
 
-# ----------------------------------------
-# Home page
-# ----------------------------------------
+# ------------------------------------
+# Discover available application pages
+# ------------------------------------
+
+page_files = sorted(
+    PAGES_DIR.glob("*.py")
+)
+
+page_files = [
+    p for p in page_files
+    if p.stat().st_size > 0
+    and not p.name.startswith("_")
+    and not p.name.startswith("test_")
+]
+
+def page_title(path):
+
+    name = path.stem
+
+    parts = name.split("_", 1)
+
+    if len(parts) == 2 and parts[0].isdigit():
+        name = parts[1]
+
+    return name.replace("_", " ")
+
+
+# ------------------------------------
+# Homepage
+# ------------------------------------
 
 def home():
 
     st.title("🌍 Global Earth Digital Twin")
 
+    st.success("Application is running.")
+
     st.write(
-        "Scientific simulation and visualization"
+        "Astronomy, atmospheric circulation, "
+        "ocean circulation and natural disasters."
     )
 
-    st.success("Streamlit application is running.")
+    st.metric(
+        "Available applications",
+        len(page_files)
+    )
 
-    st.subheader("Application diagnostics")
+    st.subheader("Scientific Applications")
 
-    for filename, title in PAGE_FILES:
+    for path in page_files:
+
+        st.write(
+            "✅",
+            page_title(path)
+        )
+
+    st.subheader("Scientific Libraries")
+
+    libraries = [
+        "earth_models.py",
+        "lunar_models.py",
+        "ocean_models.py"
+    ]
+
+    for filename in libraries:
 
         path = BASE / filename
 
         if path.exists() and path.stat().st_size > 0:
 
             st.success(
-                f"{title}: File available"
+                f"{filename}: "
+                f"{path.stat().st_size} bytes"
             )
 
         else:
 
-            st.error(
-                f"{title}: Missing or empty file"
+            st.warning(
+                f"{filename}: Missing or empty"
             )
-
-    st.subheader("Scientific libraries")
-
-    for filename in [
-        "earth_models.py",
-        "lunar_models.py"
-    ]:
-
-        path = BASE / filename
-
-        if path.exists():
-
-            st.write(
-                filename,
-                path.stat().st_size,
-                "bytes"
-            )
-
-        else:
-
-            st.error(f"Missing: {filename}")
 
     st.subheader("Google Earth Pro")
 
     st.write(
-        "Use the Google Earth Pro page "
-        "to download KML and KMZ files."
+        "Download KML and KMZ files "
+        "from the scientific applications."
     )
 
-# ----------------------------------------
-# Register scientific pages
-# ----------------------------------------
 
-PAGE_FILES = [ 
-
-    (
-    "pages/07_Ocean_Circulation.py",
-    "Ocean Circulation"
-    ),
-
-    (
-    "pages/00_System_Diagnostics.py",
-    "System Diagnostics"
-    ),
-    
-    (
-    "pages/00_System_Diagnostics.py",
-    "System Diagnostics"
-    ),
-
-    (
-        "pages/01_Atmospheric_Circulation.py",
-        "Atmospheric Circulation"
-    ),
-
-    (
-        "pages/02_Astronomical_Models.py",
-        "Astronomical Models"
-    ),
-
-    (
-        "pages/03_Earth_Rotation.py",
-        "Earth Rotation"
-    ),
-
-    (
-        "pages/04_Earth_Orbit.py",
-        "Earth Orbit"
-    ),
-
-    (
-        "pages/05_Solar_Radiation.py",
-        "Solar Radiation"
-    ),
-
-    (
-        "pages/06_Lunar_Orbit.py",
-        "Lunar Orbit"
-    ),
-
-    (
-        "pages/19_Google_Earth_Pro.py",
-        "Google Earth Pro"
-    ),
-
-    (
-        "pages/21_Atmospheric_Circulation_Plotly.py",
-        "Atmospheric Circulation Plotly"
-    )
-]
+# ------------------------------------
+# Register navigation
+# ------------------------------------
 
 home_page = st.Page(
     home,
     title="Home",
-    icon="🏠",
     default=True
 )
 
 scientific_pages = []
 
-for filename, title in PAGE_FILES:
+for path in page_files:
 
-    path = BASE / filename
+    scientific_pages.append(
 
-    if path.exists() and path.stat().st_size > 0:
-
-        scientific_pages.append(
-            st.Page(
-                filename,
-                title=title
-            )
+        st.Page(
+            str(path.relative_to(BASE)),
+            title=page_title(path),
+            url_path=path.stem.lower()
         )
 
-navigation = st.navigation({
+    )
 
-    "Main": [home_page],
-
-    "Scientific Applications": scientific_pages
-
-})
+navigation = st.navigation(
+    [home_page] + scientific_pages
+)
 
 navigation.run()
+
