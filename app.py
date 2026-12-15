@@ -76,6 +76,11 @@ def home():
 PAGE_FILES = [ 
 
     (
+    "pages/07_Ocean_Circulation.py",
+    "Ocean Circulation"
+    ),
+
+    (
     "pages/00_System_Diagnostics.py",
     "System Diagnostics"
     ),
