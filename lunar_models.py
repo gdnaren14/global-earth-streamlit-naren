@@ -35,3 +35,4 @@ def kml_export(points):
     data=ET.tostring(root,encoding='utf-8',xml_declaration=True); buf=io.BytesIO()
     with zipfile.ZipFile(buf,'w',zipfile.ZIP_DEFLATED) as z: z.writestr('doc.kml',data)
     return data,buf.getvalue()
+
