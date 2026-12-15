@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+    <Document>
+        <name>Global Earth Live Data</name>
+
+        <NetworkLink>
+            <name>Live Wind</name>
+            <Link>
+                <href>https://gdnaren14.github.io/global-earth-streamlit-naren/data/latest/wind.kml</href>
+                <refreshMode>onInterval</refreshMode>
+                <refreshInterval>900</refreshInterval>
+            </Link>
+        </NetworkLink>
+
+        <NetworkLink>
+            <name>Live Waves</name>
+            <Link>
+                <href>https://gdnaren14.github.io/global-earth-streamlit-naren/data/latest/waves.kml</href>
+                <refreshMode>onInterval</refreshMode>
+                <refreshInterval>1800</refreshInterval>
+            </Link>
+        </NetworkLink>
+
+        <NetworkLink>
+            <name>Live PM2.5</name>
+            <Link>
+                <href>https://gdnaren14.github.io/global-earth-streamlit-naren/data/latest/pm25.kml</href>
+                <refreshMode>onInterval</refreshMode>
+                <refreshInterval>3600</refreshInterval>
+            </Link>
+        </NetworkLink>
+
+        <NetworkLink>
+            <name>Live Temperature</name>
+            <Link>
+                <href>https://gdnaren14.github.io/global-earth-streamlit-naren/data/latest/temperature.kml</href>
+                <refreshMode>onInterval</refreshMode>
+                <refreshInterval>900</refreshInterval>
+            </Link>
+        </NetworkLink>
+
+    </Document>
+</kml>
