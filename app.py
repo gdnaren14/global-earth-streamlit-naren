@@ -4,6 +4,9 @@ import base64
 import streamlit as st
 import streamlit.components.v1 as components
 
+kml = DATA / "circulation.kml"
+kmz = DATA / "circulation.kmz"
+
 st.set_page_config(
     page_title="Global Earth Digital Twin",
     layout="wide"
