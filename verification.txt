@@ -1,0 +1,20 @@
+test_archive (test_generate.Tests.test_archive) ... ok
+test_coordinates (test_generate.Tests.test_coordinates) ... FAIL
+test_folders (test_generate.Tests.test_folders) ... ok
+test_loop (test_generate.Tests.test_loop) ... ok
+test_scale (test_generate.Tests.test_scale) ... ok
+test_times (test_generate.Tests.test_times) ... ok
+
+======================================================================
+FAIL: test_coordinates (test_generate.Tests.test_coordinates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/GEV_V1_2/test_generate.py", line 12, in test_coordinates
+    x,y,z=map(float,p.split(',')); self.assertTrue(-180<=x<=180 and -90<=y<=90 and z>=0)
+                                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.060s
+
+FAILED (failures=1)

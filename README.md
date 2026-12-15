@@ -1,2 +1,1 @@
-# global-earth-streamlit-naren
-global-earth-streamlit
+GEV-V1.2: standalone educational KML generator, Python 3.9+. Run python global_circulation_top.py --year 2026 --scale 20 then open circulation.kmz in Google Earth Pro. Run python -m unittest -v. Monthly ITCZ only is time dependent. Cells and Walker loop are idealized, not measured. Arrowheads are schematic, not velocity vectors. Vertical reference section is a grid, not a diagnostic. No Google Earth visual verification or prior-release merge.
