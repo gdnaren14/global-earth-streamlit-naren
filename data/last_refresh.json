@@ -1,0 +1,47 @@
+{
+  "retrieved_utc": "2026-12-16T06:35:28.280688Z",
+  "results": {
+    "earthquakes": {
+      "status": "ok",
+      "count": 1951
+    },
+    "plates": {
+      "status": "ok",
+      "count": 241
+    },
+    "volcanoes": {
+      "status": "ok",
+      "count": 1209
+    },
+    "kp": {
+      "status": "ok",
+      "count": 58
+    },
+    "wind": {
+      "status": "ok",
+      "count": 1434
+    },
+    "mag": {
+      "status": "ok",
+      "count": 1436
+    },
+    "aurora": {
+      "status": "ok",
+      "count": 65160
+    },
+    "relief": {
+      "status": "ok",
+      "count": 16380
+    },
+    "tec": {
+      "status": "failed",
+      "error": "HTTP 403 on latest GeoJSON, previous GeoJSON, and daily NetCDF; catalogue available only",
+      "catalogue_frames": 4466,
+      "latest_advertised": "2026-12-16T06:05:00Z"
+    }
+  },
+  "provider_attempt_notes": [
+    "Legacy SWPC plasma and mag endpoints returned 404; current RTSW JSON endpoints succeeded.",
+    "CoastWatch and Marine Institute ETOPO1 endpoints returned 503; AOML and PMEL each succeeded with byte-identical sampled CSV."
+  ]
+}
