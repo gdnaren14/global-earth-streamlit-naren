@@ -1,0 +1,3 @@
+# Copy into existing Streamlit pages/ folder. Keep existing app.py.
+from live_b.web import show
+show()
