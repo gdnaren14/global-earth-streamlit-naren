@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Earth · Geophysics</title><link href="satellite.css" rel="stylesheet"><link href="geophys.css" rel="stylesheet"></head>
+<body>
+<header><h1>Geophysics</h1><a href="index.html">Earth model viewer</a></header>
+<main>
+<aside>
+<label>Data archive<select id="archive"><option value="archived">Bundled archive</option><option value="live">Refreshed/published archive</option></select></label>
+<label>Product<select id="product" disabled></select></label>
+<p id="class"></p><p id="metadata"></p><p id="limitation"></p>
+<a id="download" hidden>Google Earth Pro KMZ</a>
+<button id="reload">Reload archive</button>
+<p>Preview only. Numerical sampling and scenario controls are provided by the Streamlit pages.</p>
+</aside>
+<section><p id="status" role="status">Loading archive…</p>
+<img id="preview" alt="Geophysical product map or nongeographic chart" hidden>
+</section>
+</main><script src="geophys.js"></script>
+</body></html>
