@@ -1,0 +1,5 @@
+# Display bundled or remotely published grids without local GRIB/NetCDF decoding.
+numpy>=1.26,<3
+Pillow>=10,<13
+streamlit>=1.37,<2
+plotly>=5,<8

@@ -1,0 +1,59 @@
+{
+  "wind": {
+    "valid_time": "2026-12-14T00:00:00Z",
+    "run_time": "2026-12-14T00:00:00Z",
+    "units": "m/s",
+    "shape": [
+      180,
+      360
+    ],
+    "native_shape": [
+      721,
+      1440
+    ],
+    "finite_cells": 64800,
+    "masked_cells": 0,
+    "min": 0.02792610414326191,
+    "max": 34.896793365478516,
+    "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+    "raw_sha256": "0239e2525ad2ff548692f299270d3c7e9f82edf3f2b08c38cb081181d32c2f2f"
+  },
+  "temperature": {
+    "valid_time": "2026-12-14T00:00:00Z",
+    "run_time": "2026-12-14T00:00:00Z",
+    "units": "\u00b0C",
+    "shape": [
+      180,
+      360
+    ],
+    "native_shape": [
+      721,
+      1440
+    ],
+    "finite_cells": 64800,
+    "masked_cells": 0,
+    "min": -49.48500061035156,
+    "max": 41.1150016784668,
+    "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+    "raw_sha256": "0239e2525ad2ff548692f299270d3c7e9f82edf3f2b08c38cb081181d32c2f2f"
+  },
+  "wave": {
+    "valid_time": "2026-12-14T00:00:00Z",
+    "run_time": "2026-12-14T00:00:00Z",
+    "units": "m",
+    "shape": [
+      180,
+      360
+    ],
+    "native_shape": [
+      721,
+      1440
+    ],
+    "finite_cells": 35959,
+    "masked_cells": 28841,
+    "min": 0.0,
+    "max": 10.829999923706055,
+    "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/wave/gridded/gfswave.t00z.global.0p25.f000.grib2",
+    "raw_sha256": "4ec9e01f679478f39a9cfe678ed7ac687ce6253b71fc3677c7c5b8405aae97fa"
+  }
+}

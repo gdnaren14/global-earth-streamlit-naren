@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "layers": {
+    "temperature": {
+      "file": "snapshots/temperature_fc679031b8412561.npz",
+      "sha256": "fc679031b8412561848b08de0764c1f84b0771c72da089a9318d20330de3a8e7",
+      "meta": {
+        "kind": "model",
+        "source": "NOAA NCEP GFS",
+        "product": "GFS 0.25-degree atmosphere",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+        "raw_sha256": "0239e2525ad2ff548692f299270d3c7e9f82edf3f2b08c38cb081181d32c2f2f",
+        "raw_filename": "atmos.grib2",
+        "retrieved_at": "2026-12-15T21:51:50.411362Z",
+        "run_time": "2026-12-14T00:00:00Z",
+        "valid_time": "2026-12-14T00:00:00Z",
+        "native_shape": [
+          721,
+          1440
+        ],
+        "native_spacing_deg": [
+          0.25,
+          0.25
+        ],
+        "native_variable": "2t",
+        "level": "heightAboveGround:2",
+        "units": "\u00b0C",
+        "native_units": "K",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "u10": {
+      "file": "snapshots/u10_934ee0d4f2e4654f.npz",
+      "sha256": "934ee0d4f2e4654fdc81d56846cb4ac3e67764fcc821a18833b44a4299155bca",
+      "meta": {
+        "kind": "model",
+        "source": "NOAA NCEP GFS",
+        "product": "GFS 0.25-degree atmosphere",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+        "raw_sha256": "0239e2525ad2ff548692f299270d3c7e9f82edf3f2b08c38cb081181d32c2f2f",
+        "raw_filename": "atmos.grib2",
+        "retrieved_at": "2026-12-15T21:51:50.724873Z",
+        "run_time": "2026-12-14T00:00:00Z",
+        "valid_time": "2026-12-14T00:00:00Z",
+        "native_shape": [
+          721,
+          1440
+        ],
+        "native_spacing_deg": [
+          0.25,
+          0.25
+        ],
+        "native_variable": "10u",
+        "level": "heightAboveGround:10",
+        "units": "m/s",
+        "native_units": "m s**-1",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "v10": {
+      "file": "snapshots/v10_20fcef0cd1e5f17d.npz",
+      "sha256": "20fcef0cd1e5f17ddaa871496b781a38c1ba491cbf96ec0aeb81c87dc29ddb91",
+      "meta": {
+        "kind": "model",
+        "source": "NOAA NCEP GFS",
+        "product": "GFS 0.25-degree atmosphere",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+        "raw_sha256": "0239e2525ad2ff548692f299270d3c7e9f82edf3f2b08c38cb081181d32c2f2f",
+        "raw_filename": "atmos.grib2",
+        "retrieved_at": "2026-12-15T21:51:50.918762Z",
+        "run_time": "2026-12-14T00:00:00Z",
+        "valid_time": "2026-12-14T00:00:00Z",
+        "native_shape": [
+          721,
+          1440
+        ],
+        "native_spacing_deg": [
+          0.25,
+          0.25
+        ],
+        "native_variable": "10v",
+        "level": "heightAboveGround:10",
+        "units": "m/s",
+        "native_units": "m s**-1",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "wind": {
+      "file": "snapshots/wind_253bc50bc9b425b5.npz",
+      "sha256": "253bc50bc9b425b522d0d9e53d357eec1752b9e271faa744a1cb4e3226b8d07c",
+      "meta": {
+        "kind": "model",
+        "source": "NOAA NCEP GFS",
+        "product": "GFS 0.25-degree atmosphere",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+        "raw_sha256": "0239e2525ad2ff548692f299270d3c7e9f82edf3f2b08c38cb081181d32c2f2f",
+        "raw_filename": "atmos.grib2",
+        "retrieved_at": "2026-12-15T21:51:50.724873Z",
+        "run_time": "2026-12-14T00:00:00Z",
+        "valid_time": "2026-12-14T00:00:00Z",
+        "native_shape": [
+          721,
+          1440
+        ],
+        "native_spacing_deg": [
+          0.25,
+          0.25
+        ],
+        "native_variable": "10u",
+        "level": "heightAboveGround:10",
+        "units": "m/s",
+        "native_units": "m/s",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells",
+        "derived": "sqrt(u10^2+v10^2)",
+        "component_sha256": [
+          "0239e2525ad2ff548692f299270d3c7e9f82edf3f2b08c38cb081181d32c2f2f",
+          "0239e2525ad2ff548692f299270d3c7e9f82edf3f2b08c38cb081181d32c2f2f"
+        ]
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "wave": {
+      "file": "snapshots/wave_2c8cb5d3a7aab1bb.npz",
+      "sha256": "2c8cb5d3a7aab1bb50f75ca66e975648ee95fe66ff1cf53fac7b2c1694916665",
+      "meta": {
+        "kind": "model",
+        "source": "NOAA NCEP GFS-Wave",
+        "product": "GFS-Wave global 0.25-degree",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/wave/gridded/gfswave.t00z.global.0p25.f000.grib2",
+        "raw_sha256": "4ec9e01f679478f39a9cfe678ed7ac687ce6253b71fc3677c7c5b8405aae97fa",
+        "raw_filename": "wave.grib2",
+        "retrieved_at": "2026-12-15T21:52:03.710949Z",
+        "run_time": "2026-12-14T00:00:00Z",
+        "valid_time": "2026-12-14T00:00:00Z",
+        "native_shape": [
+          721,
+          1440
+        ],
+        "native_spacing_deg": [
+          0.25,
+          0.2500000111188325
+        ],
+        "native_variable": "swh",
+        "level": "surface:1",
+        "units": "m",
+        "native_units": "m",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 35959,
+      "total_cells": 64800
+    }
+  },
+  "kind": "model",
+  "published_at": "2026-12-15T21:52:03.814890Z"
+}

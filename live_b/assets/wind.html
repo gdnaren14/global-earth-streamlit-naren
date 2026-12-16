@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>body{margin:0;background:#142337;color:#dcebf0;font:13px system-ui}canvas{width:100%;height:auto;max-height:390px;display:block}button{background:#254559;color:#fff;border:0;border-radius:6px;padding:8px 14px;margin:9px}span{padding:8px}</style>
+</head><body><canvas id="scene" width="900" height="390"></canvas>
+<button id="pause">Pause</button><span>Accelerated visual particle motion, not a trajectory forecast.</span>
+<script>
+const g=__PAYLOAD__,c=document.getElementById("scene"),ctx=c.getContext("2d");
+const W=c.width,H=c.height,R=6371000, nx=g.lon.length,ny=g.lat.length, dx=g.lon[1]-g.lon[0],dy=g.lat[1]-g.lat[0];
+const wrap=x=>((x+180)%360+360)%360-180, px=x=>(x+180)*W/360,py=y=>(90-y)*H/180;
+const bg=new Image();bg.src=g.image;
+const trail=document.createElement("canvas");trail.width=W;trail.height=H;const tc=trail.getContext("2d");
+let running=true,last=0;
+const spawn=()=>({x:Math.random()*360-180,y:Math.random()*150-75,age:Math.floor(Math.random()*120)});
+const particles=Array.from({length:900},spawn);
+function sample(x,y){
+ if(y<g.lat[0]||y>g.lat[ny-1])return null;
+ let i=Math.round(((x-g.lon[0])%360+360)%360/dx)%nx,j=Math.round((y-g.lat[0])/dy);
+ let u=g.u[j]?.[i],v=g.v[j]?.[i];return Number.isFinite(u)&&Number.isFinite(v)?[u,v]:null;
+}
+function frame(t){
+ requestAnimationFrame(frame); if(!running||t-last<35)return;last=t;
+ tc.globalCompositeOperation="destination-out";tc.fillStyle="rgba(0,0,0,.16)";tc.fillRect(0,0,W,H);tc.globalCompositeOperation="source-over";
+ for(let p of particles){
+  let a=sample(p.x,p.y);if(!a||p.age++>120){Object.assign(p,spawn());continue;}
+  let ct=Math.cos(p.y*Math.PI/180),dt=2000,nx=wrap(p.x+a[0]*dt/R/ct*180/Math.PI),ny=p.y+a[1]*dt/R*180/Math.PI;
+  if(Math.abs(ny)>80||Math.abs(nx-p.x)>180){Object.assign(p,spawn());continue;}
+  tc.strokeStyle="rgba(255,255,255,.68)";tc.lineWidth=.85;tc.beginPath();tc.moveTo(px(p.x),py(p.y));tc.lineTo(px(nx),py(ny));tc.stroke();
+  p.x=nx;p.y=ny;
+ }
+ ctx.fillStyle="#142337";ctx.fillRect(0,0,W,H);if(bg.complete&&bg.naturalWidth)ctx.drawImage(bg,0,0,W,H);ctx.drawImage(trail,0,0);
+}
+document.getElementById("pause").onclick=function(){running=!running;this.textContent=running?"Pause":"Resume";};
+requestAnimationFrame(frame);
+</script></body></html>
