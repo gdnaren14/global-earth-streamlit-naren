@@ -1,0 +1,659 @@
+{
+  "schema": 1,
+  "layers": {
+    "hydro_discharge": {
+      "file": "snapshots/hydro_discharge_810067f0e53017ab.npz",
+      "sha256": "810067f0e53017ab6be1943959cc7ec848246b831ec7ba031cd56c11d9adc8c9",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "GloFAS daily historical discharge reanalysis",
+        "provider_product_id": "glofas",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://ewds.climate.copernicus.eu/datasets/cems-glofas-historical",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.829226Z",
+        "period_start": "2000-01-01T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "interval_mean",
+        "raw_sha256": "d41f9d2ba928106d24674562237d73a838008bd0076eb68039f9caa6f809fe96",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "glofas_synthetic.nc",
+        "native_variable": "dis24",
+        "native_units": "m3 s-1",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "m\u00b3/s",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "User-supplied provider file; authenticity not independently verified"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_drought_z": {
+      "file": "snapshots/hydro_drought_z_843b979ae7671211.npz",
+      "sha256": "843b979ae76712113ed5cf5decd89247f2a63c22e95e8f55db454b09faaf8b44",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic monthly precipitation baseline",
+        "product": "Synthetic monthly precipitation",
+        "provider_product_id": "fixture-monthly",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+        "valid_time": "2000-02-01T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.866791Z",
+        "period_start": "2000-01-01T00:00:00Z",
+        "period_end": "2000-02-01T00:00:00Z",
+        "source_time": "2000-02-01T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "monthly_anomaly",
+        "raw_sha256": "0a2727542ae643cac7bbdbc470a96c60a03327c1b73466f384f461986ba4e623",
+        "source_digest_scope": "SHA-256 of input source hashes and periods (not raw file)",
+        "raw_filename": "era5_land_synthetic.nc",
+        "native_variable": "analytic_monthly_amount",
+        "native_units": "mm",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "1",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "Same-calendar-month precipitation z score, sample standard deviation; all baseline years required per cell; not SPI",
+        "baseline_years": [
+          1970,
+          1971,
+          1972,
+          1973,
+          1974,
+          1975,
+          1976,
+          1977,
+          1978,
+          1979,
+          1980,
+          1981,
+          1982,
+          1983,
+          1984,
+          1985,
+          1986,
+          1987,
+          1988,
+          1989,
+          1990,
+          1991,
+          1992,
+          1993,
+          1994,
+          1995,
+          1996,
+          1997,
+          1998,
+          1999
+        ],
+        "components": [
+          {
+            "sha256": "1401c43227e8bfa83b959550b5cc37a17f8250692590d181ab2de19b0c933f2d",
+            "scope": "analytic synthetic fixture digest",
+            "start": "2000-01-01T00:00:00Z",
+            "end": "2000-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "9fc6e8bb4a81cf48c888ca54d8f461c8bcb662fec4932a9736d5ee27fb5463ca",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1970-01-01T00:00:00Z",
+            "end": "1970-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "3bdd0bc845dcb77a11a0d4b12f41658d3dc30525e13e492ae513f4a5e66d8918",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1971-01-01T00:00:00Z",
+            "end": "1971-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "aba618a23364fed9f610013ea29d48dbcd830feba5f731e3482055f87145aba3",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1972-01-01T00:00:00Z",
+            "end": "1972-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "94faa1fd4c4f8ef3de9a2f0e5dd5a661cd63bf33065b8297a34480c822086941",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1973-01-01T00:00:00Z",
+            "end": "1973-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "1bb860a228581e0c39c595949fcbc0796a36bf7011e8b9a429e7e47ac3552835",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1974-01-01T00:00:00Z",
+            "end": "1974-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "0b4a20cb1659019be3a4315b2ec84230c2b77d10af9209ee8706fcbec3171f23",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1975-01-01T00:00:00Z",
+            "end": "1975-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "8e1515df27d1066151d5f93a5d82f5678891bda0874c29167cd16903e6ce4b1a",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1976-01-01T00:00:00Z",
+            "end": "1976-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "9720d252cf589920c74c69e97cc171f457f1fd6da42c911719f228f241f7d86c",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1977-01-01T00:00:00Z",
+            "end": "1977-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "48c147f1263973e0618234b52c21cb45d420808e66c4c7dcbefacd1d96e93dc4",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1978-01-01T00:00:00Z",
+            "end": "1978-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "9b186201a55eb1e28dceb46df22e6ade7019168b60588f7b81925434879655e3",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1979-01-01T00:00:00Z",
+            "end": "1979-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "f686051938f40c4730a15900706415166b416d735e3b4ca7a186eea517aaaea7",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1980-01-01T00:00:00Z",
+            "end": "1980-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "838b825cd091b1cd68ae4f7a21faf949ed592bb165b73f8b9f9cce04249f16e6",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1981-01-01T00:00:00Z",
+            "end": "1981-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "9eefa1c907046ee52b7ed21075a62662fce2acb63e95bbc8dbede07a80759b37",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1982-01-01T00:00:00Z",
+            "end": "1982-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "7f70f40317e38acdc215bba3eadc3566a761cb4ed639a77f0fd1189b7105a4d7",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1983-01-01T00:00:00Z",
+            "end": "1983-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "4ffd555c04e147d5a061f1c1b902a6a0d55bbe218e19fd7cc2e60c3572412669",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1984-01-01T00:00:00Z",
+            "end": "1984-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "a1476627662d4f07dcb87ae842d65374106b11ee225d08e1d4aeb12f5e8b98a6",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1985-01-01T00:00:00Z",
+            "end": "1985-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "9c88a0945150fa9c530362ae4c5e910bf8a7f97d263fd3fd5ebb20c824ceae9d",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1986-01-01T00:00:00Z",
+            "end": "1986-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "f137c8a726e62e6972bcea8cc4e5fbeb6dc19130054771a7fd2bd42f20535a43",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1987-01-01T00:00:00Z",
+            "end": "1987-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "4173bccdd7e0a87c7ee4eb417989cd51531fa0120c7a709c85993ee037c1546a",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1988-01-01T00:00:00Z",
+            "end": "1988-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "1dacfb76cb31fefc683cf3af6acc237457eaaf49343f45d1ca10d3d12b4bc49b",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1989-01-01T00:00:00Z",
+            "end": "1989-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "b01eae8a1a69dca9648199169b7d04eb5bd84cab75d38c4d4d53e4340245ae60",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1990-01-01T00:00:00Z",
+            "end": "1990-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "5f5245db585ea70a357708de1be632f0bbe39dbac5e0d3d776e047123d65df7c",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1991-01-01T00:00:00Z",
+            "end": "1991-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "989e65a299381646fa935dd9eb910f0e9aba290850419adcf83809f8069b739c",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1992-01-01T00:00:00Z",
+            "end": "1992-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "841e89ee9cbfa0e11f9b704e1baeb36d70b68e816c811ca1db5912d869ef8d06",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1993-01-01T00:00:00Z",
+            "end": "1993-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "b8d9dd13183227dd64b0156ab1eb454783da1ccf55f4a8ace42948eee5251953",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1994-01-01T00:00:00Z",
+            "end": "1994-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "fd313b700b1df9058cf49353481da847c63e1f519d6396927ba49b0d5eaa846e",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1995-01-01T00:00:00Z",
+            "end": "1995-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "c2e33ad8d55b63828464579580129903d45087adfdde96c2ff4bac81c769a546",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1996-01-01T00:00:00Z",
+            "end": "1996-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "e34cc7e761bbcb1624a8ba29f74bac0042ec04a4a14b7e563b998f0f2e8c95e7",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1997-01-01T00:00:00Z",
+            "end": "1997-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "6c60de75712550f30bb94041d091953afe53ed120f2fa91bea77d0967f40d4f7",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1998-01-01T00:00:00Z",
+            "end": "1998-02-01T00:00:00Z"
+          },
+          {
+            "sha256": "03becd4d53032605c2ee9dd1b71b73b070e229ee0e114046d7e48041db8d1f22",
+            "scope": "analytic synthetic fixture digest",
+            "start": "1999-01-01T00:00:00Z",
+            "end": "1999-02-01T00:00:00Z"
+          }
+        ]
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_et": {
+      "file": "snapshots/hydro_et_9a3ee2661fc17075.npz",
+      "sha256": "9a3ee2661fc170750862a4693bb407708301cad4e3edf897cd3315270ec06671",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "ERA5-Land hourly reanalysis",
+        "provider_product_id": "era5_land",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.791453Z",
+        "period_start": "2000-01-01T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "interval_total",
+        "raw_sha256": "f512859aceba2bf08a5057856d609d2edcc9caafb287be089eda2d44052ab0f9",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "era5_land_synthetic.nc",
+        "native_variable": "e",
+        "native_units": "m of water equivalent",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "mm",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "User-supplied provider file; authenticity not independently verified"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_flood_fraction": {
+      "file": "snapshots/hydro_flood_fraction_99cb65e6beef7e07.npz",
+      "sha256": "99cb65e6beef7e07b2549bb1ee62859acc48d3dec444b68f5102d518d5a3f6ed",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "CEMS flood monitoring inundation fraction (harmonized)",
+        "provider_product_id": "synthetic test fixture",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://global-flood.emergency.copernicus.eu/",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.839197Z",
+        "period_start": "2000-01-01T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "interval_observation",
+        "raw_sha256": "13ec56dabf14e29a9664db1b68747e1fc111a03285e0ca43dcdc2aebb1c81a97",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "flood_fraction_synthetic.nc",
+        "native_variable": "flood_fraction",
+        "native_units": "1",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "%",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "Artificial coverage mask and flood pattern, for regression only",
+        "quality_mask_note": "Artificial mask; missing not dry"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_groundwater_anomaly": {
+      "file": "snapshots/hydro_groundwater_anomaly_97c94b4b69fa8653.npz",
+      "sha256": "97c94b4b69fa8653244b2fc095351049f16ef2c506625d4d0c7e6f0ceabe182f",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "Groundwater-specific GRACE-informed or authorized model anomaly (harmonized)",
+        "provider_product_id": "synthetic test",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://earthdata.nasa.gov/",
+        "valid_time": "2000-02-01T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.850550Z",
+        "period_start": "2000-01-01T00:00:00Z",
+        "period_end": "2000-02-01T00:00:00Z",
+        "source_time": "2000-02-01T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "monthly_anomaly",
+        "raw_sha256": "cf277fd1796fcf596a33cd4f90f98f2d432ec01874787fc7a6b5109220e488c5",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "groundwater_synthetic.nc",
+        "native_variable": "groundwater_storage_anomaly",
+        "native_units": "mm",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "mm",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "Mathematical groundwater-specific anomaly fixture",
+        "anomaly_baseline": "Artificial reference 1970\u20131999"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_precip_rate": {
+      "file": "snapshots/hydro_precip_rate_5d5f03aa5fd0500b.npz",
+      "sha256": "5d5f03aa5fd0500b3d8950369079479dfdf2013f1792a3a47dc256c99cb07ad5",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "ERA5-Land hourly reanalysis",
+        "provider_product_id": "era5_land",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.782583Z",
+        "period_start": "2000-01-02T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "instant",
+        "raw_sha256": "f512859aceba2bf08a5057856d609d2edcc9caafb287be089eda2d44052ab0f9",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "era5_land_synthetic.nc",
+        "native_variable": "analytic_test_rate",
+        "native_units": "mm/h",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "mm/h",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "Independent mathematical precipitation rate, not a derived provider rate"
+      },
+      "finite_cells": 2592,
+      "total_cells": 2592
+    },
+    "hydro_runoff": {
+      "file": "snapshots/hydro_runoff_3af5f88634a7d576.npz",
+      "sha256": "3af5f88634a7d576bae5bd4166e1db95db516977e568d5096d1521a28b0b6c2b",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "ERA5-Land hourly reanalysis",
+        "provider_product_id": "era5_land",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.786679Z",
+        "period_start": "2000-01-01T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "interval_total",
+        "raw_sha256": "f512859aceba2bf08a5057856d609d2edcc9caafb287be089eda2d44052ab0f9",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "era5_land_synthetic.nc",
+        "native_variable": "sro",
+        "native_units": "m",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "mm",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "User-supplied provider file; authenticity not independently verified"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_snow_cover": {
+      "file": "snapshots/hydro_snow_cover_2b81bf57facc1ceb.npz",
+      "sha256": "2b81bf57facc1ceb6eb6fb43db2848892fa29219fc419825dff6f9dec430d4e3",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "ERA5-Land hourly reanalysis",
+        "provider_product_id": "era5_land",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.788219Z",
+        "period_start": "2000-01-02T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "instant",
+        "raw_sha256": "f512859aceba2bf08a5057856d609d2edcc9caafb287be089eda2d44052ab0f9",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "era5_land_synthetic.nc",
+        "native_variable": "snowc",
+        "native_units": "%",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "%",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "User-supplied provider file; authenticity not independently verified"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_soil_moisture": {
+      "file": "snapshots/hydro_soil_moisture_5fbf04d16a5f3197.npz",
+      "sha256": "5fbf04d16a5f3197a8f7e2547c46a7c1a1ec9528394c859a0e369e1867fe1cb1",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "ERA5-Land hourly reanalysis",
+        "provider_product_id": "era5_land",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.784621Z",
+        "period_start": "2000-01-02T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "instant",
+        "raw_sha256": "f512859aceba2bf08a5057856d609d2edcc9caafb287be089eda2d44052ab0f9",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "era5_land_synthetic.nc",
+        "native_variable": "swvl1",
+        "native_units": "m3 m-3",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "m\u00b3/m\u00b3",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "User-supplied provider file; authenticity not independently verified",
+        "soil_depth": "0\u20137 cm ERA5-Land layer 1"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_swe": {
+      "file": "snapshots/hydro_swe_2fd7fe09ed9ce872.npz",
+      "sha256": "2fd7fe09ed9ce8722294818ce6c74968cfc7c477fe5e2c0ea0b24bfa28608199",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "ERA5-Land hourly reanalysis",
+        "provider_product_id": "era5_land",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.789891Z",
+        "period_start": "2000-01-02T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "instant",
+        "raw_sha256": "f512859aceba2bf08a5057856d609d2edcc9caafb287be089eda2d44052ab0f9",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "era5_land_synthetic.nc",
+        "native_variable": "sd",
+        "native_units": "m of water equivalent",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "mm",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "User-supplied provider file; authenticity not independently verified"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    },
+    "hydro_total_precip": {
+      "file": "snapshots/hydro_total_precip_300639bf536e2b47.npz",
+      "sha256": "300639bf536e2b478eabea93a1b3f69ed20b65905669ef7e199f54f3527a4145",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic hydrology regression fixture",
+        "product": "ERA5-Land hourly reanalysis",
+        "provider_product_id": "era5_land",
+        "hydro_source_id": "synthetic",
+        "source_url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "run_time": null,
+        "retrieved_at": "2026-12-16T05:35:05.782583Z",
+        "period_start": "2000-01-01T00:00:00Z",
+        "period_end": "2000-01-02T00:00:00Z",
+        "source_time": "2000-01-02T00:00:00Z",
+        "time_reference": "end",
+        "time_semantics": "interval_total",
+        "raw_sha256": "f512859aceba2bf08a5057856d609d2edcc9caafb287be089eda2d44052ab0f9",
+        "source_digest_scope": "local NetCDF bytes (not independently authenticated)",
+        "raw_filename": "era5_land_synthetic.nc",
+        "native_variable": "tp",
+        "native_units": "m",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "grid_resolution_deg": 5.0,
+        "units": "mm",
+        "resampling": "nearest native cell; periodic longitude; retain masks and native latitude coverage",
+        "provenance_note": "User-supplied provider file; authenticity not independently verified"
+      },
+      "finite_cells": 1992,
+      "total_cells": 2592
+    }
+  },
+  "kind": "synthetic",
+  "published_at": "2026-12-16T05:35:05.888382Z"
+}
