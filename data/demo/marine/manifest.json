@@ -1,0 +1,636 @@
+{
+  "schema": 1,
+  "layers": {
+    "ocean_ice": {
+      "file": "snapshots/ocean_ice_e626a4923a7f372f.npz",
+      "sha256": "e626a4923a7f372fd6d95b171053934159d03e2dfb2102f3dda7782c12a39947",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.538842Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "siconc",
+        "native_units": "1",
+        "grid_resolution_deg": 1.0,
+        "units": "%",
+        "depth_target_m": null,
+        "actual_depth_m": null,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Sea ice area fraction expressed as percent; not ice thickness or navigational clearance.",
+        "raw_sha256": "ff5ea1a98dfb577d91cfd141f6f7657b55d5fe6e16a4a9d4a5edf1115356c51f",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "surface.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_mld": {
+      "file": "snapshots/ocean_mld_063514881bda21fc.npz",
+      "sha256": "063514881bda21fcd9f88c0383bbff9cd775a52df7f661db81a46a074c825d29",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.537573Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "mlotst",
+        "native_units": "m",
+        "grid_resolution_deg": 1.0,
+        "units": "m",
+        "depth_target_m": null,
+        "actual_depth_m": null,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Model mixed-layer thickness based on the provider sigma-theta definition; not ocean floor depth.",
+        "raw_sha256": "ff5ea1a98dfb577d91cfd141f6f7657b55d5fe6e16a4a9d4a5edf1115356c51f",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "surface.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_so_100m": {
+      "file": "snapshots/ocean_so_100m_7c2b646ad47ffd7e.npz",
+      "sha256": "7c2b646ad47ffd7eb8f4bfe4ba0699ad282280046ba81fdd8d85cdb09ea87a1c",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.518725Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "so",
+        "native_units": "1",
+        "grid_resolution_deg": 1.0,
+        "units": "PSU",
+        "depth_target_m": 100,
+        "actual_depth_m": 92.3,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not a point observation.",
+        "raw_sha256": "885b8aba89a17214ab42d9da6eebfeb1495d36a4a05877c0dd7d2e934304980c",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "salinity.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_so_10m": {
+      "file": "snapshots/ocean_so_10m_4dff0da5d524aae1.npz",
+      "sha256": "4dff0da5d524aae1c050b90c1db0badc707e3a66c8ee88013d16f8aac594a14d",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.514748Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "so",
+        "native_units": "1",
+        "grid_resolution_deg": 1.0,
+        "units": "PSU",
+        "depth_target_m": 10,
+        "actual_depth_m": 10.5,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not a point observation.",
+        "raw_sha256": "885b8aba89a17214ab42d9da6eebfeb1495d36a4a05877c0dd7d2e934304980c",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "salinity.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_so_200m": {
+      "file": "snapshots/ocean_so_200m_667a80f0b3e27745.npz",
+      "sha256": "667a80f0b3e27745aa1898a56742eca3697c48525c5bcc63c0533d1af9aee575",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.520653Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "so",
+        "native_units": "1",
+        "grid_resolution_deg": 1.0,
+        "units": "PSU",
+        "depth_target_m": 200,
+        "actual_depth_m": 193.6,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not a point observation.",
+        "raw_sha256": "885b8aba89a17214ab42d9da6eebfeb1495d36a4a05877c0dd7d2e934304980c",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "salinity.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_so_50m": {
+      "file": "snapshots/ocean_so_50m_b5c645b557cba121.npz",
+      "sha256": "b5c645b557cba121450426d555ab908ae6b25a26d46900cd55ae589934d1675d",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.517046Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "so",
+        "native_units": "1",
+        "grid_resolution_deg": 1.0,
+        "units": "PSU",
+        "depth_target_m": 50,
+        "actual_depth_m": 47.4,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not a point observation.",
+        "raw_sha256": "885b8aba89a17214ab42d9da6eebfeb1495d36a4a05877c0dd7d2e934304980c",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "salinity.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_speed": {
+      "file": "snapshots/ocean_speed_12406d1e2d722519.npz",
+      "sha256": "12406d1e2d722519d56588798b394d2c2c3f41a0cc56593ae94836996649ab9f",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-cur_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.527881Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "hypot(uo,vo)",
+        "native_units": "m s-1",
+        "grid_resolution_deg": 1.0,
+        "units": "m/s",
+        "depth_target_m": 0,
+        "actual_depth_m": 0.494,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Magnitude of daily mean horizontal velocity components; not mean instantaneous speed or a navigation forecast.",
+        "raw_sha256": "0bc85b139f90503cad7a3f50db699d5662af2caa2921e39bb7437161aa94cef8",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "currents.nc",
+        "derived": "hypot(ocean_u,ocean_v)",
+        "component_sha256": [
+          "0bc85b139f90503cad7a3f50db699d5662af2caa2921e39bb7437161aa94cef8",
+          "0bc85b139f90503cad7a3f50db699d5662af2caa2921e39bb7437161aa94cef8"
+        ],
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_ssh": {
+      "file": "snapshots/ocean_ssh_d0d7d2bafcb06cd1.npz",
+      "sha256": "d0d7d2bafcb06cd1afa136503704740b75f0447faeef3a03a7d04ac22e0abdaf",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.536370Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "zos",
+        "native_units": "m",
+        "grid_resolution_deg": 1.0,
+        "units": "m",
+        "depth_target_m": null,
+        "actual_depth_m": null,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Model sea surface height referenced to geoid, not tide-gauge level or storm-surge prediction.",
+        "raw_sha256": "ff5ea1a98dfb577d91cfd141f6f7657b55d5fe6e16a4a9d4a5edf1115356c51f",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "surface.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_sss": {
+      "file": "snapshots/ocean_sss_664a32e057d5856e.npz",
+      "sha256": "664a32e057d5856eca911f14f9eaa1c5081d636bc80fbb133cbcc2e5a3999d8c",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.513116Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "so",
+        "native_units": "1",
+        "grid_resolution_deg": 1.0,
+        "units": "PSU",
+        "depth_target_m": 0,
+        "actual_depth_m": 0.494,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not a point observation.",
+        "raw_sha256": "885b8aba89a17214ab42d9da6eebfeb1495d36a4a05877c0dd7d2e934304980c",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "salinity.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_sst": {
+      "file": "snapshots/ocean_sst_766f0ec8e44fb07b.npz",
+      "sha256": "766f0ec8e44fb07bbac82104ceda6bb67f7c0f306cc297cc8ff32d371e5e9938",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-thetao_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.493632Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "thetao",
+        "native_units": "degrees_C",
+        "grid_resolution_deg": 1.0,
+        "units": "\u00b0C",
+        "depth_target_m": 0,
+        "actual_depth_m": 0.494,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not skin temperature or a point observation.",
+        "raw_sha256": "06610e32ce3b74276de6daa6bb19c4c5565a3ff492603b739752dacdce18f980",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "temperature.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_thetao_100m": {
+      "file": "snapshots/ocean_thetao_100m_302e8d5a35ebb8ce.npz",
+      "sha256": "302e8d5a35ebb8ce53e32fb6237bf0fe9b3fb47c724c1f3fb8aab54c8dbc8ff8",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-thetao_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.501578Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "thetao",
+        "native_units": "degrees_C",
+        "grid_resolution_deg": 1.0,
+        "units": "\u00b0C",
+        "depth_target_m": 100,
+        "actual_depth_m": 92.3,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not skin temperature or a point observation.",
+        "raw_sha256": "06610e32ce3b74276de6daa6bb19c4c5565a3ff492603b739752dacdce18f980",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "temperature.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_thetao_10m": {
+      "file": "snapshots/ocean_thetao_10m_5fd07542032932ed.npz",
+      "sha256": "5fd07542032932ed3fdb867f6bcc5665dd935cdb3eb2e49e323e6b43b2e09bff",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-thetao_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.496725Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "thetao",
+        "native_units": "degrees_C",
+        "grid_resolution_deg": 1.0,
+        "units": "\u00b0C",
+        "depth_target_m": 10,
+        "actual_depth_m": 10.5,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not skin temperature or a point observation.",
+        "raw_sha256": "06610e32ce3b74276de6daa6bb19c4c5565a3ff492603b739752dacdce18f980",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "temperature.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_thetao_200m": {
+      "file": "snapshots/ocean_thetao_200m_48856d0a3064d798.npz",
+      "sha256": "48856d0a3064d798d515a7b5cc50877c5e19be11faf2663b52effe411ecc235a",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-thetao_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.503302Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "thetao",
+        "native_units": "degrees_C",
+        "grid_resolution_deg": 1.0,
+        "units": "\u00b0C",
+        "depth_target_m": 200,
+        "actual_depth_m": 193.6,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not skin temperature or a point observation.",
+        "raw_sha256": "06610e32ce3b74276de6daa6bb19c4c5565a3ff492603b739752dacdce18f980",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "temperature.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_thetao_50m": {
+      "file": "snapshots/ocean_thetao_50m_0f4660b1c10925d9.npz",
+      "sha256": "0f4660b1c10925d926fdcc7d7fc2d25900eeb37a57f8cc7af50eadf8590e5e40",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-thetao_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.498830Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "thetao",
+        "native_units": "degrees_C",
+        "grid_resolution_deg": 1.0,
+        "units": "\u00b0C",
+        "depth_target_m": 50,
+        "actual_depth_m": 47.4,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not skin temperature or a point observation.",
+        "raw_sha256": "06610e32ce3b74276de6daa6bb19c4c5565a3ff492603b739752dacdce18f980",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "temperature.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_u": {
+      "file": "snapshots/ocean_u_8df3fc0edfb649f9.npz",
+      "sha256": "8df3fc0edfb649f92c90b3a7fb3b2d4da06907ca7be4dcbb1f8ff91180cb6a0b",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-cur_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.527881Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "uo",
+        "native_units": "m s-1",
+        "grid_resolution_deg": 1.0,
+        "units": "m/s",
+        "depth_target_m": 0,
+        "actual_depth_m": 0.494,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not a point observation. Frozen daily mean flow; not a navigation or trajectory forecast.",
+        "raw_sha256": "0bc85b139f90503cad7a3f50db699d5662af2caa2921e39bb7437161aa94cef8",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "currents.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    },
+    "ocean_v": {
+      "file": "snapshots/ocean_v_2299650450b1e4cc.npz",
+      "sha256": "2299650450b1e4ccdaf03d024ad522827285976a8813b111fe9d9e070d187bff",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic ocean regression fixture",
+        "product": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+        "dataset_id": "cmems_mod_glo_phy-cur_anfc_0.083deg_P1D-m",
+        "source_url": null,
+        "run_time": null,
+        "valid_time": "2000-01-02T12:00:00Z",
+        "provider_day": "2000-01-02",
+        "time_semantics": "daily_mean",
+        "retrieved_at": "2026-12-16T03:45:04.529506Z",
+        "native_shape": [
+          34,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_axis_sha256": "df398e71d19c02604361f6e6ad9128ee6bce7ecfbf73bc077d9cb42548601b9c",
+        "native_variable": "vo",
+        "native_units": "m s-1",
+        "grid_resolution_deg": 1.0,
+        "units": "m/s",
+        "depth_target_m": 0,
+        "actual_depth_m": 0.494,
+        "resampling": "nearest native cell; periodic longitude; no fill across masks",
+        "interpretation": "Nearest available model depth; not a point observation. Frozen daily mean flow; not a navigation or trajectory forecast.",
+        "raw_sha256": "0bc85b139f90503cad7a3f50db699d5662af2caa2921e39bb7437161aa94cef8",
+        "source_digest_scope": "local input NetCDF file bytes",
+        "raw_filename": "currents.nc",
+        "marine_batch_id": "a18980d3a502c86d1f199f796a48c4a7b125759811d111f22e759e8d9af8ee0e"
+      },
+      "finite_cells": 58700,
+      "total_cells": 64800
+    }
+  },
+  "kind": "synthetic",
+  "published_at": "2026-12-16T03:45:04.589237Z"
+}
