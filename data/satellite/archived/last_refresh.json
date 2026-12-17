@@ -1,0 +1,98 @@
+{
+  "infrared": {
+    "status": "acquired",
+    "requested_time": "2026-12-14T18:00:00Z",
+    "time_status": "advertised",
+    "alpha_fraction": 0.3723070987654321
+  },
+  "true_color": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 1.0
+  },
+  "water_vapor": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.28598765432098766
+  },
+  "sea_temperature": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.5507253086419753
+  },
+  "ndvi": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.1565625
+  },
+  "land_temperature": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.22645833333333334
+  },
+  "dust": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.0005979938271604939
+  },
+  "aod": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.054293981481481485
+  },
+  "fires": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.11151234567901235
+  },
+  "snow": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.05822530864197531
+  },
+  "sea_ice": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.015401234567901234
+  },
+  "cyclone": {
+    "status": "acquired",
+    "requested_time": "2026-12-14T18:00:00Z",
+    "time_status": "advertised",
+    "alpha_fraction": 0.3517708333333333
+  },
+  "night": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.814837962962963
+  },
+  "ozone": {
+    "status": "acquired",
+    "requested_time": "2026-11-29",
+    "time_status": "advertised",
+    "alpha_fraction": 0.6915933641975308
+  },
+  "black_marble": {
+    "status": "acquired",
+    "requested_time": "2016-01-01",
+    "time_status": "advertised",
+    "alpha_fraction": 1.0
+  },
+  "chlorophyll": {
+    "status": "acquired",
+    "requested_time": "2026-12-14",
+    "time_status": "advertised",
+    "alpha_fraction": 0.2734837962962963
+  }
+}

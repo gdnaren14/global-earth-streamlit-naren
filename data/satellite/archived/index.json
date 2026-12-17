@@ -1,0 +1,560 @@
+{
+  "schema": 1,
+  "products": {
+    "infrared": {
+      "2026-12-14T18:00:00Z": {
+        "file": "rasters/infrared_79894fbf6831c214dae20602b962d14ba627027ef379511aa5801d28e4a8a616.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "infrared",
+          "layer": "GOES-East_ABI_Band13_Clean_Infrared",
+          "title": "Infrared clouds \u2014 GOES East",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14T18:00:00Z",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:08.791404+00:00",
+          "raster_sha256": "79894fbf6831c214dae20602b962d14ba627027ef379511aa5801d28e4a8a616",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.3723070987654321,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=GOES-East_ABI_Band13_Clean_Infrared&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14T18%3A00%3A00Z",
+          "limitation": "Regional disk (Americas/Atlantic); thermal brightness imagery, not a global cloud-temperature field.",
+          "time_catalogue": "WMS"
+        }
+      },
+      "2026-12-14T17:50:00Z": {
+        "file": "rasters/infrared_ec8d98777fd2554d2695bd4c7c173db6797604939e7d872281f308d9642b2902.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "infrared",
+          "layer": "GOES-East_ABI_Band13_Clean_Infrared",
+          "title": "Infrared clouds \u2014 GOES East",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14T17:50:00Z",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:23:35.256342+00:00",
+          "raster_sha256": "ec8d98777fd2554d2695bd4c7c173db6797604939e7d872281f308d9642b2902",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.3723070987654321,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=GOES-East_ABI_Band13_Clean_Infrared&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14T17%3A50%3A00Z",
+          "limitation": "Regional disk (Americas/Atlantic); thermal brightness imagery, not a global cloud-temperature field.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "true_color": {
+      "2026-12-14": {
+        "file": "rasters/true_color_cf8cce8e33dcc3bfc62ee044ccbc1cd4dd7c7b08b3c8e8721dda9df8022a1b26.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "true_color",
+          "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+          "title": "True-colour Earth",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:08.821026+00:00",
+          "raster_sha256": "cf8cce8e33dcc3bfc62ee044ccbc1cd4dd7c7b08b3c8e8721dda9df8022a1b26",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 1.0,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Daylight swaths, clouds and missing coverage; not a seamless instant photograph.",
+          "time_catalogue": "WMS"
+        }
+      },
+      "2026-12-13": {
+        "file": "rasters/true_color_52e7a408947e64a0ca5ce288fcc25b5e804be241bedc19ee11db0466e2792b44.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "true_color",
+          "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+          "title": "True-colour Earth",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-13",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:23:35.420354+00:00",
+          "raster_sha256": "52e7a408947e64a0ca5ce288fcc25b5e804be241bedc19ee11db0466e2792b44",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 1.0,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-13",
+          "limitation": "Daylight swaths, clouds and missing coverage; not a seamless instant photograph.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "water_vapor": {
+      "2026-12-14": {
+        "file": "rasters/water_vapor_ea7fb8d1dfa17e06f151ca98856e571d80fd1633b99d6bd0778ca959cabac605.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "water_vapor",
+          "layer": "MODIS_Aqua_Water_Vapor_5km_Day",
+          "title": "Atmospheric water vapour",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:09.897846+00:00",
+          "raster_sha256": "ea7fb8d1dfa17e06f151ca98856e571d80fd1633b99d6bd0778ca959cabac605",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.28598765432098766,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_Water_Vapor_5km_Day&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Daytime retrieval; unavailable pixels are not zero humidity.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "sea_temperature": {
+      "2026-12-14": {
+        "file": "rasters/sea_temperature_e853cf9df47ffd81b9c3efbe7dd731a0e5c989056ecfd535c968499e8488dc12.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "sea_temperature",
+          "layer": "GHRSST_L4_MUR25_Sea_Surface_Temperature",
+          "title": "Sea surface temperature",
+          "product_class": "satellite-derived analysis browse",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:15.930135+00:00",
+          "raster_sha256": "e853cf9df47ffd81b9c3efbe7dd731a0e5c989056ecfd535c968499e8488dc12",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.5507253086419753,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=GHRSST_L4_MUR25_Sea_Surface_Temperature&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Level-4 blended analysis, not a single satellite observation.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "ndvi": {
+      "2026-12-14": {
+        "file": "rasters/ndvi_c7f09c8e330a64546255a8ac8c8e6480b8821e5334694e523a39e851d3ea2a7c.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "ndvi",
+          "layer": "VIIRS_NOAA20_NDVI_8Day",
+          "title": "Vegetation NDVI",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:15.957639+00:00",
+          "raster_sha256": "c7f09c8e330a64546255a8ac8c8e6480b8821e5334694e523a39e851d3ea2a7c",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.1565625,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_NDVI_8Day&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Composite vegetation index; not an instantaneous vegetation measurement.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "land_temperature": {
+      "2026-12-14": {
+        "file": "rasters/land_temperature_a4caa964ea0a0c7c7393a991cfcd1e6d369a8e288cfbc777c549b5b765fca019.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "land_temperature",
+          "layer": "VIIRS_NOAA20_Land_Surface_Temp_Day",
+          "title": "Land surface temperature",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:16.066189+00:00",
+          "raster_sha256": "a4caa964ea0a0c7c7393a991cfcd1e6d369a8e288cfbc777c549b5b765fca019",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.22645833333333334,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_Land_Surface_Temp_Day&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Clear-sky skin temperature, not 2 m air temperature.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "dust": {
+      "2026-12-14": {
+        "file": "rasters/dust_ce177ad7e9406f55324d0d4fa06d1fabb289ab4c2e6895d931210c30a5e2ff1d.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "dust",
+          "layer": "AIRS_L2_Dust_Score_Day",
+          "title": "Atmospheric dust score",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:24.769932+00:00",
+          "raster_sha256": "ce177ad7e9406f55324d0d4fa06d1fabb289ab4c2e6895d931210c30a5e2ff1d",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.0005979938271604939,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=AIRS_L2_Dust_Score_Day&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Dust-detection score, not dust mass concentration.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "aod": {
+      "2026-12-14": {
+        "file": "rasters/aod_4bb8634a46beb06bdf006d9fd82fc6add1e4986903bfb29e97af468d256d24b3.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "aod",
+          "layer": "MODIS_Aqua_Aerosol_Optical_Depth_3km",
+          "title": "Aerosol optical depth",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:25.165773+00:00",
+          "raster_sha256": "4bb8634a46beb06bdf006d9fd82fc6add1e4986903bfb29e97af468d256d24b3",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.054293981481481485,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_Aerosol_Optical_Depth_3km&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Column optical depth, not surface PM2.5.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "fires": {
+      "2026-12-14": {
+        "file": "rasters/fires_add40b70c866a6c1927159c4b18b4a0bdc71c17204ae142f811fff1923cbd974.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "fires",
+          "layer": "VIIRS_NOAA20_Thermal_Anomalies_375m_All",
+          "title": "Thermal anomalies and fires",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:25.554627+00:00",
+          "raster_sha256": "add40b70c866a6c1927159c4b18b4a0bdc71c17204ae142f811fff1923cbd974",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.11151234567901235,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_Thermal_Anomalies_375m_All&STYLES=size5&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Rasterized symbols, not fire perimeter, counts or exact hotspot coordinates. Time domain may be absent; date then only requested, not verified.",
+          "time_catalogue": "WMTS"
+        }
+      }
+    },
+    "snow": {
+      "2026-12-14": {
+        "file": "rasters/snow_a1792476ffadbb22204b82be56f687c7c70d84e367c703833d3326b3881b31a5.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "snow",
+          "layer": "MODIS_Aqua_L3_NDSI_Snow_Cover_Daily",
+          "title": "Snow cover",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:36.532674+00:00",
+          "raster_sha256": "a1792476ffadbb22204b82be56f687c7c70d84e367c703833d3326b3881b31a5",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.05822530864197531,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_L3_NDSI_Snow_Cover_Daily&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Optical snow detection; cloud/quality gaps remain.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "sea_ice": {
+      "2026-12-14": {
+        "file": "rasters/sea_ice_2598640dc43df9172c61d280e23eda40e5e9b922f395ac05041e99258dfe57fc.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "sea_ice",
+          "layer": "VIIRS_NOAA20_L3_Sea_Ice_Daily",
+          "title": "Sea ice",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:36.645173+00:00",
+          "raster_sha256": "2598640dc43df9172c61d280e23eda40e5e9b922f395ac05041e99258dfe57fc",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.015401234567901234,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_L3_Sea_Ice_Daily&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Satellite-derived sea ice browse product; no navigation guarantees.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "cyclone": {
+      "2026-12-14T18:00:00Z": {
+        "file": "rasters/cyclone_d2421b2eebc53f57db9d6e9831fb7d2be83443eb7b680537b51d3f76cf08e016.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "cyclone",
+          "layer": "Himawari_AHI_Band13_Clean_Infrared",
+          "title": "Cyclone cloud view \u2014 Himawari",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14T18:00:00Z",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:36.739378+00:00",
+          "raster_sha256": "d2421b2eebc53f57db9d6e9831fb7d2be83443eb7b680537b51d3f76cf08e016",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.3517708333333333,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=Himawari_AHI_Band13_Clean_Infrared&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14T18%3A00%3A00Z",
+          "limitation": "Asia-Pacific disk only. Cloud structure is not a storm track or intensity forecast.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "night": {
+      "2026-12-14": {
+        "file": "rasters/night_31cad400c65b78974c72f271d47335fb73f8cc6fa2d18bbbc358b54c9e1b78cb.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "night",
+          "layer": "VIIRS_NOAA20_DayNightBand",
+          "title": "Nighttime Earth",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:43.796888+00:00",
+          "raster_sha256": "31cad400c65b78974c72f271d47335fb73f8cc6fa2d18bbbc358b54c9e1b78cb",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.814837962962963,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_DayNightBand&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Low-light radiance including moonlight and clouds, not just city lights.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "ozone": {
+      "2026-11-29": {
+        "file": "rasters/ozone_ca7b284e19116f60622f5c4388f11ed3866fec7c6b0e36c0cc236f9a468c01c8.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "ozone",
+          "layer": "OMI_Ozone_DOAS_Total_Column",
+          "title": "Total column ozone",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-11-29",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:43.931483+00:00",
+          "raster_sha256": "ca7b284e19116f60622f5c4388f11ed3866fec7c6b0e36c0cc236f9a468c01c8",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.6915933641975308,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=OMI_Ozone_DOAS_Total_Column&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-29",
+          "limitation": "Column ozone, not near-ground ozone/AQI.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "black_marble": {
+      "2016-01-01": {
+        "file": "rasters/black_marble_f2c051a977acd52c292612fc098f5267ba5f19c28778b792c8f8878545922893.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "black_marble",
+          "layer": "VIIRS_Black_Marble",
+          "title": "Black Marble historical lights",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2016-01-01",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:43.966678+00:00",
+          "raster_sha256": "f2c051a977acd52c292612fc098f5267ba5f19c28778b792c8f8878545922893",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 1.0,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_Black_Marble&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2016-01-01",
+          "limitation": "Historic composite, never a live nighttime observation.",
+          "time_catalogue": "WMS"
+        }
+      }
+    },
+    "chlorophyll": {
+      "2026-12-14": {
+        "file": "rasters/chlorophyll_586c7a7ec285687dcf8f1233cd9ef2035254cbe161caa53b7d3e43c08cbcf61d.png",
+        "meta": {
+          "schema": 1,
+          "kind": "provider_browse",
+          "key": "chlorophyll",
+          "layer": "OCI_PACE_Chlorophyll_a",
+          "title": "Ocean chlorophyll-a",
+          "product_class": "satellite browse imagery",
+          "provider": "NASA GIBS",
+          "requested_time": "2026-12-14",
+          "time_status": "advertised",
+          "acquired_utc": "2026-12-16T06:21:52.275206+00:00",
+          "raster_sha256": "586c7a7ec285687dcf8f1233cd9ef2035254cbe161caa53b7d3e43c08cbcf61d",
+          "width": 720,
+          "height": 360,
+          "bounds": [
+            -180,
+            -90,
+            180,
+            90
+          ],
+          "crs": "EPSG:4326",
+          "opaque_or_partial_alpha_fraction": 0.2734837962962963,
+          "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=OCI_PACE_Chlorophyll_a&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=720&HEIGHT=360&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-14",
+          "limitation": "Ocean-colour retrieval; clouds, sun glint and screening limit coverage.",
+          "time_catalogue": "WMS"
+        }
+      }
+    }
+  },
+  "kind": "provider_browse"
+}

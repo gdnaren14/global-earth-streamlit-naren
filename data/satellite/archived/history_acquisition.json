@@ -1,0 +1,10 @@
+{
+  "true_color": {
+    "status": "acquired",
+    "requested_time": "2026-12-13"
+  },
+  "infrared": {
+    "status": "acquired",
+    "requested_time": "2026-12-14T17:50:00Z"
+  }
+}

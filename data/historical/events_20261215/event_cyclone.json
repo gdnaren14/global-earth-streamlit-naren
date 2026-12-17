@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "source": "NOAA NHC active storms (regional, not global)",
+  "url": "https://www.nhc.noaa.gov/CurrentStorms.json",
+  "retrieved_at": "2026-12-15T22:10:30.840801Z",
+  "provider_time": null,
+  "records": []
+}
