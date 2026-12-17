@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "layers": {
+    "aod550": {
+      "file": "snapshots/aod550_985aded5d952557f.npz",
+      "sha256": "985aded5d952557f695b2c665b221e885eebb715a5f2ea369b002704b8879ba5",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic GRIB regression fixture",
+        "product": "CAMS global atmospheric composition forecasts",
+        "source_url": null,
+        "raw_sha256": "edb48f883f2f8f6517d9c4b5f18f77bf44442c136c9c46c7ba7e2e8253fb7aa2",
+        "raw_filename": "cams_composition_synthetic.grib1",
+        "retrieved_at": "2026-12-15T22:21:04.154425Z",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-01T12:00:00Z",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_variable": "aod550",
+        "level": "surface:0",
+        "param_id": 210207,
+        "quantity": "dimensionless optical depth",
+        "ads_variable": "total_aerosol_optical_depth_550nm",
+        "interpretation": "Column-integrated aerosol extinction at 550 nm. Dimensionless, not particulate mass concentration or AQI.",
+        "grib_edition": 1,
+        "native_axis_sha256": "5e0e843a86acd82116c4ac49103559392412aa86d7e73e3d0f87cacb91cefc72",
+        "units": "1",
+        "native_units": "~",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "co_column": {
+      "file": "snapshots/co_column_35e757d339b16f50.npz",
+      "sha256": "35e757d339b16f50f25db380024ae6ac6aa5579621d3cd0ab4f3f57792792288",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic GRIB regression fixture",
+        "product": "CAMS global atmospheric composition forecasts",
+        "source_url": null,
+        "raw_sha256": "edb48f883f2f8f6517d9c4b5f18f77bf44442c136c9c46c7ba7e2e8253fb7aa2",
+        "raw_filename": "cams_composition_synthetic.grib1",
+        "retrieved_at": "2026-12-15T22:21:04.145804Z",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-01T12:00:00Z",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_variable": "tcco",
+        "level": "surface:0",
+        "param_id": 210127,
+        "quantity": "column mass per unit area",
+        "ads_variable": "total_column_carbon_monoxide",
+        "interpretation": "Vertically integrated mass through the atmospheric column. Not a ground-level concentration or exposure estimate.",
+        "grib_edition": 1,
+        "native_axis_sha256": "5e0e843a86acd82116c4ac49103559392412aa86d7e73e3d0f87cacb91cefc72",
+        "units": "mg/m\u00b2",
+        "native_units": "kg m**-2",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "no2_column": {
+      "file": "snapshots/no2_column_329253cd6d1498df.npz",
+      "sha256": "329253cd6d1498df21cdb4f5aa1a14bd5d45575a9f5aae0f5b7f5168f7825fc7",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic GRIB regression fixture",
+        "product": "CAMS global atmospheric composition forecasts",
+        "source_url": null,
+        "raw_sha256": "edb48f883f2f8f6517d9c4b5f18f77bf44442c136c9c46c7ba7e2e8253fb7aa2",
+        "raw_filename": "cams_composition_synthetic.grib1",
+        "retrieved_at": "2026-12-15T22:21:04.148640Z",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-01T12:00:00Z",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_variable": "tcno2",
+        "level": "surface:0",
+        "param_id": 210125,
+        "quantity": "column mass per unit area",
+        "ads_variable": "total_column_nitrogen_dioxide",
+        "interpretation": "Vertically integrated mass through the atmospheric column. Not a ground-level concentration or exposure estimate.",
+        "grib_edition": 1,
+        "native_axis_sha256": "5e0e843a86acd82116c4ac49103559392412aa86d7e73e3d0f87cacb91cefc72",
+        "units": "mg/m\u00b2",
+        "native_units": "kg m**-2",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "ozone_column": {
+      "file": "snapshots/ozone_column_c888ced4caab8e32.npz",
+      "sha256": "c888ced4caab8e3261badbab3c19d219c318e8818ab4a33ba167316bce3af30d",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic GRIB regression fixture",
+        "product": "CAMS global atmospheric composition forecasts",
+        "source_url": null,
+        "raw_sha256": "edb48f883f2f8f6517d9c4b5f18f77bf44442c136c9c46c7ba7e2e8253fb7aa2",
+        "raw_filename": "cams_composition_synthetic.grib1",
+        "retrieved_at": "2026-12-15T22:21:04.142969Z",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-01T12:00:00Z",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_variable": "gtco3",
+        "level": "surface:0",
+        "param_id": 210206,
+        "quantity": "column mass per unit area",
+        "ads_variable": "total_column_ozone",
+        "interpretation": "Vertically integrated mass through the atmospheric column. Not a ground-level concentration or exposure estimate.",
+        "grib_edition": 1,
+        "native_axis_sha256": "5e0e843a86acd82116c4ac49103559392412aa86d7e73e3d0f87cacb91cefc72",
+        "units": "mg/m\u00b2",
+        "native_units": "kg m**-2",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "pm10": {
+      "file": "snapshots/pm10_bafeaaa84fb56c53.npz",
+      "sha256": "bafeaaa84fb56c53c4e98ae22e5b42d9e0dae801114696b1ac9d6e42fee65ba7",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic GRIB regression fixture",
+        "product": "CAMS global atmospheric composition forecasts",
+        "source_url": null,
+        "raw_sha256": "edb48f883f2f8f6517d9c4b5f18f77bf44442c136c9c46c7ba7e2e8253fb7aa2",
+        "raw_filename": "cams_composition_synthetic.grib1",
+        "retrieved_at": "2026-12-15T22:21:04.139729Z",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-01T12:00:00Z",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_variable": "pm10",
+        "level": "surface:0",
+        "param_id": 210074,
+        "quantity": "volume mass concentration",
+        "ads_variable": "particulate_matter_10um",
+        "interpretation": "Modelled near-surface particulate mass concentration. Not AQI or personal exposure.",
+        "grib_edition": 1,
+        "native_axis_sha256": "5e0e843a86acd82116c4ac49103559392412aa86d7e73e3d0f87cacb91cefc72",
+        "units": "\u00b5g/m\u00b3",
+        "native_units": "kg m**-3",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "pm25": {
+      "file": "snapshots/pm25_aefab7e35ab09d8b.npz",
+      "sha256": "aefab7e35ab09d8b55e141b6c0df34bba9b38b28ec4d51f0acdbf87566d7501f",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic GRIB regression fixture",
+        "product": "CAMS global atmospheric composition forecasts",
+        "source_url": null,
+        "raw_sha256": "edb48f883f2f8f6517d9c4b5f18f77bf44442c136c9c46c7ba7e2e8253fb7aa2",
+        "raw_filename": "cams_composition_synthetic.grib1",
+        "retrieved_at": "2026-12-15T22:21:04.108613Z",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-01T12:00:00Z",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_variable": "pm2p5",
+        "level": "surface:0",
+        "param_id": 210073,
+        "quantity": "volume mass concentration",
+        "ads_variable": "particulate_matter_2.5um",
+        "interpretation": "Modelled near-surface particulate mass concentration. Not AQI or personal exposure.",
+        "grib_edition": 1,
+        "native_axis_sha256": "5e0e843a86acd82116c4ac49103559392412aa86d7e73e3d0f87cacb91cefc72",
+        "units": "\u00b5g/m\u00b3",
+        "native_units": "kg m**-3",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    },
+    "so2_column": {
+      "file": "snapshots/so2_column_2c09d7de841caf57.npz",
+      "sha256": "2c09d7de841caf57b632965afbaab78d8a0bbe9eb93ca0b9eaf882ab76257a79",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Synthetic GRIB regression fixture",
+        "product": "CAMS global atmospheric composition forecasts",
+        "source_url": null,
+        "raw_sha256": "edb48f883f2f8f6517d9c4b5f18f77bf44442c136c9c46c7ba7e2e8253fb7aa2",
+        "raw_filename": "cams_composition_synthetic.grib1",
+        "retrieved_at": "2026-12-15T22:21:04.151517Z",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-01T12:00:00Z",
+        "native_shape": [
+          36,
+          72
+        ],
+        "native_spacing_deg": [
+          5.0,
+          5.0
+        ],
+        "native_variable": "tcso2",
+        "level": "surface:0",
+        "param_id": 210126,
+        "quantity": "column mass per unit area",
+        "ads_variable": "total_column_sulphur_dioxide",
+        "interpretation": "Vertically integrated mass through the atmospheric column. Not a ground-level concentration or exposure estimate.",
+        "grib_edition": 1,
+        "native_axis_sha256": "5e0e843a86acd82116c4ac49103559392412aa86d7e73e3d0f87cacb91cefc72",
+        "units": "mg/m\u00b2",
+        "native_units": "kg m**-2",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    }
+  },
+  "kind": "synthetic",
+  "published_at": "2026-12-15T22:21:04.175339Z"
+}
