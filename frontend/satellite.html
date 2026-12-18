@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Earth · Satellite imagery</title>
+<link href="satellite.css" rel="stylesheet">
+</head>
+<body>
+<header><h1>Satellite imagery</h1><a href="index.html">Earth model viewer</a></header>
+<main>
+  <aside>
+  <label>Product<select id="product"></select></label>
+  <label>Requested UTC<select id="date"></select></label>
+  <label>Projection<select id="projection"><option value="map">Geographic map</option><option value="globe">Orthographic globe</option></select></label>
+  <label>Central longitude<input id="lon" type="range" min="-180" max="180" value="0"><output id="lonOut">0°</output></label>
+  <label>Central latitude<input id="lat" type="range" min="-90" max="90" value="0"><output id="latOut">0°</output></label>
+  <p id="limitation"></p><p id="metadata"></p>
+  <p>Imagery: NASA GIBS, part of NASA ESDIS.</p>
+  <a href="https://worldview.earthdata.nasa.gov/" target="_blank" rel="noopener">NASA Worldview</a>
+  <a id="download" hidden>Original provider PNG</a>
+  </aside>
+  <section><p id="status" role="status">Reading image archive…</p><canvas id="view" width="720" height="360" aria-label="Satellite browse map"></canvas></section>
+</main>
+<script src="satellite.js"></script>
+</body></html>

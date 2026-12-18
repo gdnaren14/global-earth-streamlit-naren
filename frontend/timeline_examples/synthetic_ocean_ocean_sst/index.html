@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Earth archive playback</title>
+<link rel="stylesheet" href="../../timeline.css"></head>
+<body><main><header><div><h1>Earth archive playback</h1><p id="summary">Loading frames…</p></div><button id="play" type="button">Play</button></header>
+<div class="toolbar"><button id="prev" type="button" aria-label="Previous frame">◀</button><input id="frame" type="range" min="0" value="0" step="1" aria-label="Time frame"><button id="next" type="button" aria-label="Next frame">▶</button><label>Speed <select id="speed"><option value="1200">1×</option><option value="600">2×</option><option value="300">4×</option></select></label></div>
+<div class="toolbar"><label>UTC <select id="date"></select></label><label>Projection <select id="projection"><option value="map">World map</option><option value="globe">Globe</option></select></label><label>Meridian <input id="center" type="range" min="-180" max="180" value="0" step="15"></label><label><input id="motion" type="checkbox" checked>Flow particles</label><label><input id="loop" type="checkbox">Loop</label></div>
+<div id="status" role="status"></div><div class="viewport"><canvas id="base" width="720" height="360" aria-label="Model field"></canvas><canvas id="particles" width="720" height="360" aria-hidden="true"></canvas></div>
+<div id="legend"></div><p id="note"></p><p>Playback changes discrete snapshots; particles show the selected field, not parcel trajectories. Missing time slots are skipped, not interpolated.</p></main>
+<script src="../../projection.js"></script><script src="../../scalar_overlay.js"></script><script src="../../wind_particles.js"></script><script src="../../ocean_particles.js"></script><script src="../../timeline.js"></script></body></html>
