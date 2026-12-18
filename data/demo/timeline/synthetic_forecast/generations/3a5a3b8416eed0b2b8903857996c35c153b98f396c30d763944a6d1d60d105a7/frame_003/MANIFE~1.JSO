@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "layers": {
+    "clouds": {
+      "file": "snapshots/clouds_2828e06a8a452efd.npz",
+      "sha256": "2828e06a8a452efd62726327e1c19b4a0e7005fd1b696e501863cb08836deee0",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Mathematical atmosphere playback fixture",
+        "product": "Synthetic timeline regression",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "retrieved_at": "2026-12-16T04:11:12.778114Z",
+        "raw_sha256": "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+        "grid_resolution_deg": 5,
+        "resampling": "direct analytic grid",
+        "units": "%"
+      },
+      "finite_cells": 2592,
+      "total_cells": 2592
+    },
+    "pressure": {
+      "file": "snapshots/pressure_b6c29014d29486bf.npz",
+      "sha256": "b6c29014d29486bfeb62411a6ddd046d5248c7e8e52150f7c7aac9cc4cb1872d",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Mathematical atmosphere playback fixture",
+        "product": "Synthetic timeline regression",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "retrieved_at": "2026-12-16T04:11:12.778114Z",
+        "raw_sha256": "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+        "grid_resolution_deg": 5,
+        "resampling": "direct analytic grid",
+        "units": "hPa"
+      },
+      "finite_cells": 2592,
+      "total_cells": 2592
+    },
+    "rainfall": {
+      "file": "snapshots/rainfall_d5425667d6e01a10.npz",
+      "sha256": "d5425667d6e01a1008710162835a1a3825cbe21d25c875aa9e1446b0fdaa6787",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Mathematical atmosphere playback fixture",
+        "product": "Synthetic timeline regression",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "retrieved_at": "2026-12-16T04:11:12.778114Z",
+        "raw_sha256": "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+        "grid_resolution_deg": 5,
+        "resampling": "direct analytic grid",
+        "units": "mm/h"
+      },
+      "finite_cells": 2592,
+      "total_cells": 2592
+    },
+    "temperature": {
+      "file": "snapshots/temperature_89a21248cee5039a.npz",
+      "sha256": "89a21248cee5039aa655f506ec064c9c2636b2a028773d5a4feca196a0a70767",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Mathematical atmosphere playback fixture",
+        "product": "Synthetic timeline regression",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "retrieved_at": "2026-12-16T04:11:12.778114Z",
+        "raw_sha256": "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+        "grid_resolution_deg": 5,
+        "resampling": "direct analytic grid",
+        "units": "\u00b0C"
+      },
+      "finite_cells": 2592,
+      "total_cells": 2592
+    },
+    "u10": {
+      "file": "snapshots/u10_f47fa8db8f789ca3.npz",
+      "sha256": "f47fa8db8f789ca3bc2e96129c51aee8883f9d8b845ab3fb0ae54695d6b17e5c",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Mathematical atmosphere playback fixture",
+        "product": "Synthetic timeline regression",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "retrieved_at": "2026-12-16T04:11:12.778114Z",
+        "raw_sha256": "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+        "grid_resolution_deg": 5,
+        "resampling": "direct analytic grid",
+        "units": "m/s"
+      },
+      "finite_cells": 2592,
+      "total_cells": 2592
+    },
+    "v10": {
+      "file": "snapshots/v10_d3d2b60195bbe3e5.npz",
+      "sha256": "d3d2b60195bbe3e53856e091ebc44f1e883c5f9b3b6e8bbde81c367ab6fae3ea",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Mathematical atmosphere playback fixture",
+        "product": "Synthetic timeline regression",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "retrieved_at": "2026-12-16T04:11:12.778114Z",
+        "raw_sha256": "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+        "grid_resolution_deg": 5,
+        "resampling": "direct analytic grid",
+        "units": "m/s"
+      },
+      "finite_cells": 2592,
+      "total_cells": 2592
+    },
+    "wave": {
+      "file": "snapshots/wave_b4e624d35b1259ca.npz",
+      "sha256": "b4e624d35b1259ca4b29eff968eae927cbc7339d7e6ef742f9bf7b4bd6097c60",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Mathematical atmosphere playback fixture",
+        "product": "Synthetic timeline regression",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "retrieved_at": "2026-12-16T04:11:12.778114Z",
+        "raw_sha256": "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+        "grid_resolution_deg": 5,
+        "resampling": "direct analytic grid",
+        "units": "m"
+      },
+      "finite_cells": 1296,
+      "total_cells": 2592
+    },
+    "wind": {
+      "file": "snapshots/wind_bebe56abef096e93.npz",
+      "sha256": "bebe56abef096e933572846e5d79c5886c05cfe13a33d1b8335324b11f74edde",
+      "meta": {
+        "kind": "synthetic",
+        "source": "Mathematical atmosphere playback fixture",
+        "product": "Synthetic timeline regression",
+        "run_time": "2000-01-01T00:00:00Z",
+        "valid_time": "2000-01-02T00:00:00Z",
+        "retrieved_at": "2026-12-16T04:11:12.778114Z",
+        "raw_sha256": "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+        "grid_resolution_deg": 5,
+        "resampling": "direct analytic grid",
+        "units": "m/s",
+        "native_units": "m/s",
+        "derived": "sqrt(u10^2+v10^2)",
+        "component_sha256": [
+          "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e",
+          "aeed64fbd8fba4c46ec8e2f0c41e1a73d7237bc31129b8c75f5b23102ed9e97e"
+        ]
+      },
+      "finite_cells": 2592,
+      "total_cells": 2592
+    }
+  },
+  "kind": "synthetic",
+  "published_at": "2026-12-16T04:11:13.697088Z"
+}
