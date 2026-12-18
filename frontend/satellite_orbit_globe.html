@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#0a1525;color:#deebf8;margin:0;font:14px system-ui,sans-serif;border:1px solid #293d56;border-radius:12px;padding:16px}h2{font-size:19px;margin:0 0 4px}p{margin:4px 0;color:#a2b7ce}.stage{position:relative;margin:12px 0}canvas{width:100%;height:auto;display:block;background:#091120;border-radius:8px;touch-action:none}#stamp{color:#a3e1ff;font-variant-numeric:tabular-nums}label{display:flex;flex-direction:column;gap:6px;flex:1;min-width:120px}input{width:100%;accent-color:#46cbda}.controls{display:flex;gap:18px;flex-wrap:wrap;align-items:center}button{background:#bce8f5;color:#10283c;border:none;padding:10px 17px;border-radius:7px;font:inherit;font-weight:700;cursor:pointer}#state{color:#b2c9de;font-size:12px}.legend{display:flex;gap:16px;flex-wrap:wrap;color:#a2b7ce;font-size:12px;margin:8px 0}.swatch{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.small{font-size:12px}
+</style></head><body>
+<h2 id="name"></h2><p>Earth-fixed SGP4 trajectory · drag to rotate</p>
+<div class="stage"><canvas id="earth" width="900" height="500" aria-label="Interactive satellite orbit around the Earth"></canvas></div>
+<div class="legend"><span><i class="swatch" style="background:#47d6d1"></i>Altitude trajectory</span><span><i class="swatch" style="background:#e9bf64"></i>Ground track</span><span><i class="swatch" style="background:#fff"></i>Predicted satellite</span></div>
+<div class="controls"><button id="play" type="button">Play</button><label>Track time<input id="time" type="range" min="0" value="0" step="1"></label></div>
+<p id="stamp"></p><div class="controls"><label>View longitude<input id="lon" type="range" min="-180" max="180"></label><label>View latitude<input id="lat" type="range" min="-85" max="85"></label><label>Zoom<input id="zoom" type="range" min="0.7" max="4" step=".1" value="1"></label></div>
+<p class="small" id="state"></p><p class="small">Spherical display Earth, radius 6,371 km; trajectory uses Earth-fixed coordinates at sampled UTC times. Not telemetry. Animation shows discrete model samples.</p>
+<script>
+"use strict";
+const D=__ORBIT_PAYLOAD__;
+const $=id=>document.getElementById(id), C=$("earth"), ctx=C.getContext("2d"), pts=D.points;
+const R=6371, rad=Math.PI/180, W=C.width,H=C.height,cx=W/2,cy=H/2;
+const maxR=Math.max(R,...pts.map(p=>Math.hypot(...p.xyz)));
+$("name").textContent=D.name;
+$("lon").value=Math.round(pts[0].lon); $("lat").value=Math.round(pts[0].lat);
+$("time").max=pts.length-1;
+const sph=(lon,lat,r=R)=>[r*Math.cos(lat*rad)*Math.cos(lon*rad),r*Math.cos(lat*rad)*Math.sin(lon*rad),r*Math.sin(lat*rad)];
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+function draw(){
+ const lon=Number($("lon").value)*rad,lat=Number($("lat").value)*rad;
+ const east=[-Math.sin(lon),Math.cos(lon),0],north=[-Math.sin(lat)*Math.cos(lon),-Math.sin(lat)*Math.sin(lon),Math.cos(lat)],depth=[Math.cos(lat)*Math.cos(lon),Math.cos(lat)*Math.sin(lon),Math.sin(lat)];
+ const scale=0.44*Math.min(W,H)*Number($("zoom").value)/maxR, r=R*scale;
+ function project(v){const x=dot(v,east),y=dot(v,north),z=dot(v,depth);return {x:cx+x*scale,y:cy-y*scale,z,visible:z>=0||Math.hypot(x,y)>R};}
+ function line(vectors,color,width,surface=false){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();let prev=false;for(let v of vectors){if(!v){prev=false;continue;}const p=project(v),visible=surface?p.z>=0:p.visible;if(visible){if(prev)ctx.lineTo(p.x,p.y);else ctx.moveTo(p.x,p.y);}prev=visible;}ctx.stroke();}
+ ctx.clearRect(0,0,W,H);
+ const gr=ctx.createRadialGradient(cx-r*.25,cy-r*.35,0,cx,cy,r);gr.addColorStop(0,"#245178");gr.addColorStop(1,"#102b4b");ctx.fillStyle=gr;ctx.beginPath();ctx.arc(cx,cy,r,0,2*Math.PI);ctx.fill();ctx.strokeStyle="#7097bb";ctx.lineWidth=1.1;ctx.stroke();
+ for(let la=-60;la<=60;la+=30){let points=[];for(let lo=-180;lo<=180;lo+=3)points.push(sph(lo,la));line(points,"#456585",.6,true);}
+ for(let lo=-180;lo<180;lo+=30){let points=[];for(let la=-90;la<=90;la+=3)points.push(sph(lo,la));line(points,"#456585",.6,true);}
+ for(let coast of D.coastline||[])line(coast.map(p=>sph(p[0],p[1])),"#8cb5b8",.85,true);
+ line(pts.map(p=>sph(p.lon,p.lat)),"#e9bf64",1.5,true);
+ line(pts.map(p=>p.xyz),"#47d6d1",1.8,false);
+ const p=pts[Number($("time").value)],a=project(p.xyz);
+ if(a.visible){ctx.fillStyle="#f3fdff";ctx.beginPath();ctx.arc(a.x,a.y,4.7,0,2*Math.PI);ctx.fill();ctx.strokeStyle="#56d6de";ctx.lineWidth=2;ctx.stroke();}
+ $("stamp").textContent=p.utc+"  |  "+p.lat.toFixed(3)+"° lat  ·  "+p.lon.toFixed(3)+"° lon  ·  "+p.alt_km.toFixed(1)+" km";
+ $("state").textContent=(a.visible?"Predicted satellite visible":"Predicted satellite behind Earth")+" · View fit includes full path; zoom in for Earth detail."+(D.coastline.length?" Coastline: Natural Earth.":" Coastline asset unavailable; graticule shown.");
+}
+let timer=null;function pause(){clearInterval(timer);timer=null;$("play").textContent="Play"}
+$("play").onclick=()=>{if(timer){pause();return;}if(Number($("time").value)>=pts.length-1)$("time").value=0;$("play").textContent="Pause";draw();timer=setInterval(()=>{let i=Number($("time").value);if(i>=pts.length-1){pause();return;}$("time").value=i+1;draw();},170);};
+for(let id of ["lon","lat","zoom","time"])$(id).oninput=draw;
+let drag=null;C.addEventListener("pointerdown",e=>{drag=[e.clientX,e.clientY];C.setPointerCapture(e.pointerId);});C.addEventListener("pointermove",e=>{if(!drag)return;let lo=Number($("lon").value)-(e.clientX-drag[0])*.6,la=Number($("lat").value)+(e.clientY-drag[1])*.6;$("lon").value=((lo+540)%360)-180;$("lat").value=Math.max(-85,Math.min(85,la));drag=[e.clientX,e.clientY];draw();});for(let event of ["pointerup","pointercancel","lostpointercapture"])C.addEventListener(event,()=>drag=null);
+draw();
+</script></body></html>
