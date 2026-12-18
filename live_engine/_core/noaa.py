@@ -62,7 +62,7 @@ def request(url,headers=None,method="GET"):
     req=urllib.request.Request(url,headers={"User-Agent":"GlobalEarthTwin/1.0B",**(headers or {})},method=method)
     return urllib.request.urlopen(req,timeout=60)
 
-def download(cycle,lead,product,dest,opener=request):
+def download(cycle,lead,product,dest,opener=request,selector=None):
     url=object_url(cycle,lead,product)
     # limit index read and verify range headers before allocating
     with opener(url+".idx") as r:
@@ -71,7 +71,9 @@ def download(cycle,lead,product,dest,opener=request):
     with opener(url,method="HEAD") as r:
         total=int(r.headers["Content-Length"])
         etag=r.headers.get("ETag")
-    entries=select_entries(parse_index(raw.decode("utf-8"),total),product)
+    inventory=parse_index(raw.decode("utf-8"),total)
+    entries=select_entries(inventory,product) if selector is None else selector(inventory,raw.decode("utf-8"))
+    if not entries or any(e not in inventory for e in entries):raise ValueError("Invalid selected inventory entries")
     if sum(e.end-e.offset+1 for e in entries)>MAX_BYTES:raise ValueError("Selected range exceeds download budget")
     p=Path(dest);p.parent.mkdir(parents=True,exist_ok=True)
     fd,tmp=tempfile.mkstemp(dir=p.parent,suffix=".grib2");os.close(fd)
