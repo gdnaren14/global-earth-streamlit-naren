@@ -1,0 +1,20 @@
+// JS smoke test using mocked DOM and Canvas. This does not validate browser rendering.
+import fs from "node:fs";
+import vm from "node:vm";
+import assert from "node:assert/strict";
+const html=fs.readFileSync(new URL("../frontend/satellite_orbit_globe.html",import.meta.url),"utf8");
+const sample={name:"TEST",coastline:[],points:[{utc:"2014-01-20T22:23:04Z",lat:0,lon:0,alt_km:400,xyz:[6771,0,0]},{utc:"2014-01-20T22:25:04Z",lat:5,lon:10,alt_km:401,xyz:[6655,1173,591]},{utc:"2014-01-20T22:27:04Z",lat:10,lon:20,alt_km:402,xyz:[6267,2281,1176]}]};
+const code=html.split("<script>")[1].split("</script>")[0].replace("__ORBIT_PAYLOAD__",JSON.stringify(sample));
+const nodes={};let drawn=0,callback=null;
+const ctx=new Proxy({}, {get(_,k){return k==="createRadialGradient"?()=>({addColorStop(){}}):()=>{drawn++;};}});
+for (const id of ["earth","name","lon","lat","time","zoom","stamp","state","play"])nodes[id]={value:id==="zoom"?"1":"0",textContent:"",width:900,height:500,events:{},getContext:()=>ctx,setPointerCapture(){},addEventListener(k,f){this.events[k]=f;}};
+vm.runInNewContext(code,{document:{getElementById:id=>nodes[id]},setInterval:f=>{callback=f;return 1;},clearInterval:()=>{callback=null;}});
+assert.ok(drawn>0);
+assert.match(nodes.stamp.textContent,/22:23:04/);
+nodes.time.value="1";nodes.time.oninput();assert.match(nodes.stamp.textContent,/22:25:04/);
+nodes.play.onclick();callback();assert.match(nodes.stamp.textContent,/22:27:04/);callback();assert.equal(nodes.play.textContent,"Play");
+nodes.lon.value="180";nodes.lon.oninput();assert.match(nodes.state.textContent,/behind Earth/);
+nodes.earth.events.pointerdown({clientX:100,clientY:100,pointerId:1});
+nodes.earth.events.pointermove({clientX:140,clientY:110});
+assert.notEqual(Number(nodes.lon.value),180);
+console.log("Canvas/DOM mocked JS smoke: initial draw, scrub, playback, occultation, pointer rotation PASS");
