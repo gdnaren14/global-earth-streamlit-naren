@@ -1,0 +1,16 @@
+{
+  "leadtime_hour": "12",
+  "time": "00:00",
+  "type": "forecast",
+  "format": "grib",
+  "date": "2026-12-14",
+  "variable": [
+    "particulate_matter_2.5um",
+    "particulate_matter_10um",
+    "total_column_ozone",
+    "total_column_carbon_monoxide",
+    "total_column_nitrogen_dioxide",
+    "total_column_sulphur_dioxide",
+    "total_aerosol_optical_depth_550nm"
+  ]
+}
