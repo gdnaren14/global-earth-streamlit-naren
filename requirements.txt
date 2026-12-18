@@ -4,3 +4,4 @@ numpy>=1.26,<3
 pandas>=2.0,<4
 astropy>=6,<9
 requests>=2.31,<3
+skyfield>=1.49,<2
