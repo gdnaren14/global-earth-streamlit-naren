@@ -1,0 +1,13 @@
+test_duplicate (test_cyclone.Tests.test_duplicate) ... ok
+test_empty (test_cyclone.Tests.test_empty) ... ok
+test_intensity (test_cyclone.Tests.test_intensity) ... ok
+test_landfall (test_cyclone.Tests.test_landfall) ... ok
+test_lifetime (test_cyclone.Tests.test_lifetime) ... ok
+test_pressure (test_cyclone.Tests.test_pressure) ... ok
+test_track (test_cyclone.Tests.test_track) ... ok
+test_velocity (test_cyclone.Tests.test_velocity) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
