@@ -1,0 +1,3 @@
+# Google Earth Pro satellite overlays
+Open a KMZ via File > Open. These are NASA GIBS browse images, with two embedded east/west crop images and requested date/source metadata; not scientific numerical fields. Regional GOES/Himawari disk, optical gaps, and historical Black Marble/ozone dates are not current global data.
+Use the separate dated true-colour and infrared KMZs for comparison. Open historical ISS KML for 2014 predicted ground track. Sample NetworkLinks point to prospective GitHub Pages publication, not a verified host. Generate new local KMZs with the CLI documented in root README. Imagery: NASA GIBS, NASA ESDIS.

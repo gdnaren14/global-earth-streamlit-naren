@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>demo_ocean_ssh</name><NetworkLink><name>demo_ocean_ssh</name><Link><href>demo_ocean_ssh.kmz</href><refreshMode>onInterval</refreshMode><refreshInterval>300</refreshInterval></Link></NetworkLink></Document></kml>
