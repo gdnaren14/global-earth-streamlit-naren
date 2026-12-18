@@ -4,6 +4,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 import hashlib, json, os, tempfile, re
 import numpy as np
+from ..cams_catalog import SPECIES,COLUMN_FIELDS,COMPOSITION_FIELDS
+from ..marine_catalog import FIELDS as OCEAN_CATALOG,OCEAN_FIELDS
+from .. import hydro_catalog as HYDRO
 
 FIELDS = {
     "u10": ("m/s", "10 m eastward wind"),
@@ -20,6 +23,9 @@ FIELDS = {
     "ocean_v": ("m/s", "Ocean northward current"),
     "ocean_speed": ("m/s", "Ocean current speed"),
 }
+FIELDS.update({k:(v.units,v.label) for k,v in SPECIES.items()})
+FIELDS.update({k:(v.unit,v.label) for k,v in OCEAN_CATALOG.items()})
+FIELDS.update({k:(v.unit,v.label) for k,v in HYDRO.FIELDS.items()})
 MAX_CELLS=1_100_000
 
 def iso(t):
@@ -90,14 +96,26 @@ def convert(field, array, units):
     a=np.asarray(array,float).copy()
     if field in ("u10","v10","wind","ocean_u","ocean_v","ocean_speed"):
         if u not in ("m/s","ms^-1","ms-1"):raise ValueError("Unrecognized wind units: "+str(units))
-    elif field=="temperature":
+    elif field=="temperature" or (field in OCEAN_CATALOG and OCEAN_CATALOG[field].unit=="°C"):
         if u in ("k","kelvin"):a-=273.15
-        elif u not in ("°c","degc","c","celsius","degree_celsius","degreescelsius"):raise ValueError("Unrecognized temperature unit")
+        elif u not in ("°c","degc","c","celsius","degree_celsius","degreescelsius","degrees_c","degree_c","degrees_celsius"):raise ValueError("Unrecognized temperature unit")
+    elif field in OCEAN_CATALOG and OCEAN_CATALOG[field].unit=="PSU":
+        if u not in ("psu","1","0.001","1e-3","dimensionless"):raise ValueError("Expected practical salinity scale, not absolute salinity g/kg")
+    elif field in ("ocean_ssh","ocean_mld"):
+        if u not in ("m","meter","metre","meters","metres"):raise ValueError("Expected ocean height/thickness in metres")
+    elif field=="ocean_ice":
+        if u in ("1","fraction","dimensionless","(0-1)","~"):a*=100
+        elif u not in ("%","percent","percentage"):raise ValueError("Expected sea ice area fraction")
     elif field=="wave":
         if u not in ("m","metre","meter"):raise ValueError("Unrecognized wave unit")
     elif field in ("pm25","pm10"):
         if u in ("kgm^-3","kgm-3","kg/m^3","kg/m3"):a*=1e9
         elif u not in ("µg/m³","μg/m³","ug/m3","ugm-3","ugm^-3","µgm^-3"):raise ValueError("Unrecognized PM unit")
+    elif field in COLUMN_FIELDS:
+        if u in ("kgm^-2","kgm-2","kg/m^2","kg/m2"):a*=1e6
+        elif u not in ("mg/m²","mg/m2","mg/m^2","mgm^-2","mgm-2"):raise ValueError("Column mass requires mass per area; cannot convert volume concentration or mixing ratio")
+    elif field=="aod550":
+        if u not in ("~","1","dimensionless","(0-1)","numeric"):raise ValueError("Aerosol optical depth must be dimensionless")
     elif field=="rainfall":
         if u in ("kgm^-2s^-1","kgm-2s-1","kg/m^2/s","kg/m2/s"):a*=3600
         elif u not in ("mm/h","mmh-1","mmh^-1"):raise ValueError("Unrecognized rainfall rate units")
@@ -119,15 +137,19 @@ class Snapshot:
     meta:dict
     def validate(self):
         if self.field not in FIELDS:raise ValueError("Unsupported field")
-        if self.meta.get("kind") not in ("model","synthetic"):raise ValueError("Explicit data mode required")
+        if self.meta.get("kind") not in (("model","synthetic","observation") if self.field in HYDRO.HYDRO_FIELDS else ("model","synthetic")):raise ValueError("Explicit data mode required")
         if self.meta.get("units")!=FIELDS[self.field][0]:raise ValueError("Incorrect normalized units")
         for k in ("source","product","retrieved_at","resampling","raw_sha256"):
             if not self.meta.get(k):raise ValueError("Missing metadata: "+k)
         iso(self.meta["retrieved_at"])
-        if self.meta["kind"]=="model":
-            for k in ("run_time","valid_time"):
-                if not self.meta.get(k):raise ValueError("Missing model "+k)
-            if datetime.fromisoformat(iso(self.meta["run_time"]).replace("Z","+00:00"))>datetime.fromisoformat(iso(self.meta["valid_time"]).replace("Z","+00:00")):raise ValueError("Valid time precedes run")
+        if self.field in HYDRO.HYDRO_FIELDS:HYDRO.validate_meta(self.field,self.meta)
+        elif self.meta["kind"]=="model":
+            daily=self.field in OCEAN_FIELDS and self.meta.get("time_semantics")=="daily_mean"
+            if not self.meta.get("valid_time"):raise ValueError("Missing model valid_time")
+            valid=iso(self.meta["valid_time"])
+            if not daily and not self.meta.get("run_time"):raise ValueError("Missing model run_time")
+            if self.meta.get("run_time") and datetime.fromisoformat(iso(self.meta["run_time"]).replace("Z","+00:00"))>datetime.fromisoformat(valid.replace("Z","+00:00")):raise ValueError("Valid time precedes run")
+            if daily and self.meta.get("provider_day")!=valid[:10]:raise ValueError("Daily ocean provider date mismatch")
             if not re.fullmatch("[0-9a-f]{64}",str(self.meta["raw_sha256"])):
                 raise ValueError("Model snapshot requires raw file hash")
         x=np.asarray(self.lon,float);y=np.asarray(self.lat,float);a=np.asarray(self.values)
@@ -138,13 +160,15 @@ class Snapshot:
             raise ValueError("Expected global cell-centered grid")
         if not np.isclose(float(self.meta.get("grid_resolution_deg",0)),dx):raise ValueError("Resolution metadata mismatch")
         if np.isinf(a).any() or not np.isfinite(a).any():raise ValueError("No finite values or infinity")
-        if self.field in ("wind","wave","pm25","pm10","rainfall","clouds","pressure","ocean_speed") and np.nanmin(a)<0:raise ValueError("Negative physical magnitude")
-        if self.field=="clouds" and np.nanmax(a)>100.0001:raise ValueError("Cloud fraction exceeds 100%")
+        if (self.field in ("wind","wave","rainfall","clouds","pressure","ocean_speed") or self.field in COMPOSITION_FIELDS or self.field in ("ocean_mld","ocean_ice") or (self.field in OCEAN_CATALOG and OCEAN_CATALOG[self.field].unit=="PSU")) and np.nanmin(a)<0:raise ValueError("Negative physical magnitude")
+        if self.field in ("clouds","ocean_ice") and np.nanmax(a)>100.0001:raise ValueError("Cloud fraction exceeds 100%")
+        if self.field in HYDRO.HYDRO_FIELDS:HYDRO.validate_values(self.field,a)
         return self
 
 def snapshot(field,lon,lat,values,units,meta,resolution=1.0):
     a=convert(field,values,units)
-    x,y,z=resample(lon,lat,a,resolution,allow_partial_lat=field in ("wave","ocean_u","ocean_v","ocean_speed"))
+    if field in COMPOSITION_FIELDS and np.any(a[np.isfinite(a)]<0):raise ValueError("Negative native composition magnitude")
+    x,y,z=resample(lon,lat,a,resolution,allow_partial_lat=field=="wave" or field in OCEAN_FIELDS)
     return Snapshot(field,x,y,z,{**meta,"units":FIELDS[field][0],
         "native_units":units,"grid_resolution_deg":float(resolution),
         "resampling":"nearest source cell; periodic longitude; no interpolation across missing cells"}).validate()

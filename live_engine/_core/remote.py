@@ -14,12 +14,12 @@ def _fetch(url,limit,opener=urlopen):
     if len(data)>limit:raise ValueError("Published file exceeds transfer budget")
     return data
 
-def read_manifest(url,opener=urlopen):
+def read_manifest(url,opener=urlopen,allowed_kinds=("model",)):
     p=urlsplit(url)
     if p.scheme!="https" or not p.hostname or p.username or p.password or not p.path.endswith("/manifest.json") or p.query or p.fragment:
         raise ValueError("Expected trusted public HTTPS /manifest.json URL")
     m=json.loads(_fetch(url,1_000_000,opener))
-    if m.get("schema")!=1 or m.get("kind")!="model" or not isinstance(m.get("layers"),dict):
+    if m.get("schema")!=1 or m.get("kind") not in allowed_kinds or not isinstance(m.get("layers"),dict):
         raise ValueError("Expected model-only manifest schema 1")
     return m
 
