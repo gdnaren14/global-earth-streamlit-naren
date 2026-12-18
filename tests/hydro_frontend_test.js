@@ -1,0 +1,14 @@
+const assert=require("node:assert/strict"),fs=require("node:fs");
+const d=JSON.parse(fs.readFileSync("frontend/hydro_demo/data.json"));
+assert.equal(d.schema,1);assert.equal(Object.keys(d.fields).length,11);
+assert.ok(Object.values(d.fields).every(f=>f.kind==="synthetic"));
+assert.ok(d.fields.hydro_flood_fraction.values.flat().includes(null));
+assert.equal(d.fields.hydro_total_precip.period_start,"2000-01-01T00:00:00Z");
+assert.equal(d.fields.hydro_total_precip.period_end,"2000-01-02T00:00:00Z");
+assert.equal(d.fields.hydro_soil_moisture.period_start,d.fields.hydro_soil_moisture.period_end);
+assert.equal(d.fields.hydro_et.units,"mm");
+assert.ok(d.fields.hydro_et.values.flat().some(x=>x!==null&&x<0));
+const a=JSON.parse(fs.readFileSync("frontend/hydro_archived/data.json"));
+assert.deepEqual(Object.keys(a.fields),["hydro_precip_rate"]);assert.equal(a.fields.hydro_precip_rate.kind,"model");
+assert.equal(a.fields.hydro_precip_rate.valid,"2026-12-14T00:00:00Z");
+console.log("PASS: 11 synthetic hydrology fields, missing inundation cells, time/units/sign, real archived precipitation");

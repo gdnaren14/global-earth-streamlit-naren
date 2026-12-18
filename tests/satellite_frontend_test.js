@@ -1,0 +1,13 @@
+"use strict";
+const assert=require("node:assert/strict"),vm=require("node:vm"),fs=require("node:fs");
+const ctx={fillRect(){},drawImage(){},createImageData(w,h){return {data:new Uint8ClampedArray(w*h*4)}},putImageData(d){this.data=d.data}};
+const view={getContext(){return ctx},width:0,height:0};
+const controls={view,lon:{value:"0"},lat:{value:"0"},projection:{value:"globe"},lonOut:{},latOut:{},product:{},date:{},status:{}};
+for(const e of Object.values(controls))e.addEventListener=()=>{};
+const sandbox={document:{getElementById:id=>controls[id]},URL,location:{href:"https://example.org/frontend/satellite.html",origin:"https://example.org"},Uint8ClampedArray,console,fetch:async()=>{throw Error("offline fixture")}};
+vm.createContext(sandbox);
+vm.runInContext(fs.readFileSync(require("node:path").join(__dirname,"../frontend/satellite.js"),"utf8")+"\nraster={width:2,height:1};pixels=new Uint8ClampedArray([10,20,30,255,10,20,30,255]);render();",sandbox);
+assert.equal(view.width,560);assert.deepEqual(Array.from(ctx.data.slice((280*560+280)*4,(280*560+280)*4+4)),[10,20,30,255]);assert.equal(ctx.data[3],0);
+controls.lon.value="180";controls.lat.value="90";vm.runInContext("render()",sandbox);assert.equal(controls.lonOut.value,"180°");assert.equal(controls.latOut.value,"90°");
+controls.projection.value="map";vm.runInContext("render()",sandbox);assert.equal(view.width,2);assert.equal(view.height,1);
+console.log("PASS: satellite Canvas map/globe projection and camera controls (mock canvas)");
