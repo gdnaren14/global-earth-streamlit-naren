@@ -15,3 +15,10 @@ def fetch_latest(work,resolution=1):
         try:return fetch_cycle(cycle,work,resolution=resolution)
         except Exception as e:errors.append(f"{cycle}: {e}")
     raise RuntimeError("; ".join(errors))
+
+def fetch_atmos_cycle(cycle,work,lead=0,resolution=1):
+    """Coherent wind/temperature subset only; never claims wave/diagnostics."""
+    run=noaa.cycle_parse(cycle);valid=run+timedelta(hours=lead)
+    path=Path(work)/f"{cycle}_{lead:03d}_atmos.grib2"
+    info=noaa.download(cycle,lead,"atmos",path)
+    return decode.decode_grib(path,"atmos",resolution,info["url"],run.isoformat(),valid.isoformat())
