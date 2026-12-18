@@ -1,0 +1,139 @@
+name: Fetch and publish Earth grids
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 */6 * * *'
+# Scheduled jobs are disabled until ENABLE_LIVE_UPDATE=true is set as a repo variable.
+concurrency:
+  group: live-earth-data
+  cancel-in-progress: false
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || vars.ENABLE_LIVE_UPDATE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-engine.txt
+      - run: pip install -r requirements-engine.txt
+      - name: Fetch one consistent NOAA cycle
+        run: python -m live_engine.update_scheduler --root site/data/latest fetch-noaa
+      - name: Optional live event feeds
+        run: python -m live_engine.update_scheduler --root site/data/latest events
+        continue-on-error: true
+      - name: Optional authorized CAMS composition (explicit public-publication opt-in)
+        if: vars.ENABLE_CAMS_PUBLICATION == 'true'
+        env:
+          ADS_API_TOKEN: ${{ secrets.ADS_API_TOKEN }}
+        run: |
+          test -n "$ADS_API_TOKEN" || { echo "Missing ADS_API_TOKEN secret"; exit 1; }
+          # Raw input remains outside site/; only validated normalized fields are deployed.
+          python -m live_engine.update_scheduler --root site/data/latest fetch-cams-latest "$RUNNER_TEMP/cams.grib"
+      - name: Optional authorized Copernicus Marine publication
+        if: vars.ENABLE_MARINE_PUBLICATION == 'true'
+        env:
+          COPERNICUSMARINE_SERVICE_USERNAME: ${{ secrets.COPERNICUSMARINE_SERVICE_USERNAME }}
+          COPERNICUSMARINE_SERVICE_PASSWORD: ${{ secrets.COPERNICUSMARINE_SERVICE_PASSWORD }}
+        run: |
+          test -n "$COPERNICUSMARINE_SERVICE_USERNAME" && test -n "$COPERNICUSMARINE_SERVICE_PASSWORD" || { echo "Missing Marine credentials"; exit 1; }
+          pip install -r requirements-marine.txt
+          python -m live_engine.update_scheduler --root site/data/latest fetch-marine-latest "$RUNNER_TEMP/marine"
+      - name: Optional NOAA forecast series
+        if: vars.ENABLE_TIMELINE_PUBLICATION == 'true'
+        run: |
+          python -m live_engine.timeline_cli --root site/data/timeline/latest_forecast fetch-noaa-latest --leads 0,6,12,18,24
+          python -m live_engine.timeline_cli --root site/data/timeline/latest_forecast export --layer wind --output site/google_earth/timeline
+      - name: Optional ERA5-Land daily hydrology
+        if: vars.ENABLE_HYDRO_PUBLICATION == 'true'
+        env:
+          CDSAPI_URL: https://cds.climate.copernicus.eu/api
+          CDSAPI_KEY: ${{ secrets.CDSAPI_KEY }}
+        run: |
+          test -n "$CDSAPI_KEY" || { echo "Missing CDSAPI_KEY"; exit 1; }
+          DAY="$(python -c 'from datetime import datetime,timezone,timedelta;print((datetime.now(timezone.utc)-timedelta(days=7)).date())')"
+          python -m live_engine.hydro_cli --root site/data/hydro/latest_model fetch-era5 --day "$DAY" --output "$RUNNER_TEMP/era5.nc"
+          python -m live_engine.hydro_cli --root site/data/hydro/latest_model export --output site/google_earth/hydro
+      - name: Optional NASA GIBS satellite imagery
+        if: vars.ENABLE_SATELLITE_PUBLICATION == 'true'
+        env:
+          SATELLITE_PUBLIC_BASE_URL: ${{ vars.SATELLITE_PUBLIC_BASE_URL }}
+        run: |
+          python -m live_engine.satellite_cli refresh --output site/data/satellite/archived --width 720 --workers 2
+          if test -n "$SATELLITE_PUBLIC_BASE_URL"; then
+            python -m live_engine.satellite_cli export --output site/data/satellite/archived --dest site/google_earth/satellite --base-url "$SATELLITE_PUBLIC_BASE_URL"
+          else
+            python -m live_engine.satellite_cli export --output site/data/satellite/archived --dest site/google_earth/satellite
+          fi
+      - name: Optional geophysics provider publication
+        if: vars.ENABLE_GEOPHYS_PUBLICATION == 'true'
+        env:
+          GEOPHYS_PUBLIC_BASE_URL: ${{ vars.GEOPHYS_PUBLIC_BASE_URL }}
+        run: |
+          # Dynamic USGS/NOAA feeds only. Static third-party catalogues remain bundled locally.
+          python -m live_engine.geophys_cli refresh --output site/data/geophys/live --layer earthquakes kp wind mag aurora
+          if test -n "$GEOPHYS_PUBLIC_BASE_URL"; then
+            python -m live_engine.geophys_cli export --output site/data/geophys/live --dest site/google_earth/geophys_live --preview site/frontend/geophys_live --base-url "$GEOPHYS_PUBLIC_BASE_URL"
+          else
+            python -m live_engine.geophys_cli export --output site/data/geophys/live --dest site/google_earth/geophys_live --preview site/frontend/geophys_live
+          fi
+          # Hosted standalone page defaults to published archive.
+          mkdir -p site/frontend
+      - name: Export map and KML files
+        run: |
+          mkdir -p site/frontend site/google_earth
+          cp frontend/*.html frontend/*.js frontend/*.css site/frontend/
+          python -m live_engine.update_scheduler --root site/data/latest export --kml site/google_earth --frontend site/frontend/data.json
+          if test -f site/google_earth/timeline/wind_timeline.json; then
+            sed -i 's|</head>|<script>window.TIMELINE_URL="../google_earth/timeline/wind_timeline.json";</script></head>|' site/frontend/timeline.html
+          else
+            rm -f site/frontend/timeline.html
+          fi
+          if ! test -f site/data/satellite/archived/index.json; then rm -f site/frontend/satellite.html; fi
+          if test -f site/frontend/geophys_live/viewer.json; then
+            sed -i 's|value="archived">|value="archived">|; s|value="live">|value="live" selected>|' site/frontend/geophys.html
+          else
+            rm -f site/frontend/geophys.html
+          fi
+          cp site/frontend/index.html site/index.html
+          sed -i 's|href="styles.css"|href="frontend/styles.css"|; s|src="|src="frontend/|g; s|</head>|<script>window.DATA_URL="frontend/data.json";</script></head>|' site/index.html
+          touch site/.nojekyll
+      - name: Optional authorized Sentinel-2 regional imagery
+        if: vars.ENABLE_CDSE_PUBLICATION == 'true'
+        env:
+          CDSE_CLIENT_ID: ${{ secrets.CDSE_CLIENT_ID }}
+          CDSE_CLIENT_SECRET: ${{ secrets.CDSE_CLIENT_SECRET }}
+          CDSE_BBOX: ${{ vars.CDSE_BBOX }}
+        run: |
+          test -n "$CDSE_CLIENT_ID" && test -n "$CDSE_CLIENT_SECRET" && test -n "$CDSE_BBOX" || { echo "Missing CDSE configuration"; exit 1; }
+          read -r -a BBOX <<< "$CDSE_BBOX"
+          python -m live_engine.copernicus_sentinel refresh --root site/data/copernicus/sentinel2 --bbox "${BBOX[@]}" --days 7 --size 512
+          python -m live_engine.copernicus_sentinel export --root site/data/copernicus/sentinel2 --out site/google_earth/copernicus/sentinel2.kmz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-earth-data
+          path: site/
+      - uses: actions/configure-pages@v5
+        if: vars.ENABLE_PAGES == 'true'
+      - uses: actions/upload-pages-artifact@v4
+        if: vars.ENABLE_PAGES == 'true'
+        with:
+          path: site/
+  deploy:
+    if: vars.ENABLE_PAGES == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
