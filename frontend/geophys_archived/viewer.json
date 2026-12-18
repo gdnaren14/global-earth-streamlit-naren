@@ -1,0 +1,404 @@
+{
+  "schema": 1,
+  "products": {
+    "earthquakes": {
+      "key": "earthquakes",
+      "title": "USGS earthquakes \u2014 past 7-day catalogue",
+      "source": "USGS",
+      "kind": "observations",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.geojson",
+      "valid_time": "2026-12-16T06:31:57Z",
+      "retrieved_utc": "2026-12-16T06:35:28.035053Z",
+      "sha256": "81e7abf5302f5d001be0c74fdada007d83adffcada48b0aec5011c7a83238673",
+      "bytes": 1412123,
+      "file": "earthquakes/81e7abf5302f5d001be0c74fdada007d83adffcada48b0aec5011c7a83238673.json",
+      "count": 1951,
+      "details": {
+        "window": "past 7 days",
+        "excluded_non_earthquakes": 37,
+        "reported_features": 1988
+      },
+      "note": "Preliminary/revised reported earthquakes; catalogue incompleteness varies by region, magnitude and detection network. Not a prediction.",
+      "preview": "earthquakes.png",
+      "preview_sha256": "a83a7a79b20955ec52367f34f46474dc6838d162005de8d6eb2611f07ec9d3cb",
+      "kmz": "earthquakes.kmz"
+    },
+    "plates": {
+      "key": "plates",
+      "title": "PB2002 tectonic boundaries",
+      "source": "Peter Bird (2003); Hugo Ahlenius/Nordpil (GeoJSON conversion); ODC-BY 1.0",
+      "kind": "reference",
+      "source_url": "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json",
+      "valid_time": "2003 reference model",
+      "retrieved_utc": "2026-12-16T06:35:28.045537Z",
+      "sha256": "42b3e0876a7e40f133e958ba7ab85f8851b5c693a046fbc3b138e7751863d92a",
+      "bytes": 226378,
+      "file": "plates/42b3e0876a7e40f133e958ba7ab85f8851b5c693a046fbc3b138e7751863d92a.json",
+      "count": 241,
+      "details": {
+        "features": 241,
+        "attribution": "Bird (2003), Hugo Ahlenius/Nordpil; ODC Attribution 1.0"
+      },
+      "note": "Static 2003 plate model, not a live fault map. DOI 10.1029/2001GC000252; https://opendatacommons.org/licenses/by/1.0/",
+      "preview": "plates.png",
+      "preview_sha256": "e580e493e918335274498ef3dd26f52683f0f22f53b9091a83e1b6f794aba42f",
+      "kmz": "plates.kmz"
+    },
+    "volcanoes": {
+      "key": "volcanoes",
+      "title": "Holocene volcano catalogue",
+      "source": "Smithsonian Global Volcanism Program, Volcanoes of the World",
+      "kind": "reference",
+      "source_url": "https://webservices.volcano.si.edu/geoserver/GVP-VOTW/wfs?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW%3ASmithsonian_VOTW_Holocene_Volcanoes&outputFormat=application%2Fjson&srsName=EPSG%3A4326&maxFeatures=3000&propertyName=GeoLocation%2CVolcano_Number%2CVolcano_Name%2CPrimary_Volcano_Type%2CLast_Eruption_Year%2CCountry%2CElevation%2CLatitude%2CLongitude",
+      "valid_time": "2026-12-16T06:34:58.747000Z",
+      "retrieved_utc": "2026-12-16T06:35:28.052154Z",
+      "sha256": "b6fb6417b3a1a6e07c871f023b01e8c70e2b80d608917e7e0002f2db4007902e",
+      "bytes": 510818,
+      "file": "volcanoes/b6fb6417b3a1a6e07c871f023b01e8c70e2b80d608917e7e0002f2db4007902e.json",
+      "count": 1209,
+      "details": {
+        "timestamp_semantics": "WFS response timestamp, not eruption time",
+        "catalogue": "Holocene volcanoes"
+      },
+      "note": "Holocene volcano locations; a catalogue entry does not indicate an ongoing eruption, alert level, or current activity. GVP database citation: https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4",
+      "preview": "volcanoes.png",
+      "preview_sha256": "61f4ab491ea99e98af7662ea3c1647dea85d7e5ad236ec5ea5b303723f4ec77f",
+      "kmz": "volcanoes.kmz"
+    },
+    "kp_Kp": {
+      "key": "kp",
+      "title": "Planetary Kp",
+      "source": "NOAA SWPC",
+      "kind": "provider_estimate",
+      "source_url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+      "valid_time": "2026-12-16T03:00:00Z",
+      "retrieved_utc": "2026-12-16T06:35:28.054479Z",
+      "sha256": "7c2fbe3d57fb4d77676d292769f0414aae791647833adc190ac57a898043271e",
+      "bytes": 4479,
+      "file": "kp/7c2fbe3d57fb4d77676d292769f0414aae791647833adc190ac57a898043271e.json",
+      "count": 58,
+      "details": {
+        "fields": [
+          "Kp"
+        ],
+        "input_rows": 58,
+        "active_rows": 58
+      },
+      "note": "Global three-hour estimated index, dimensionless; not local magnetic field readings or a forecast.",
+      "unit": "index",
+      "preview": "kp_Kp.png",
+      "preview_sha256": "e2ac712f6d52d783152ac0577563a6e4c5b4e7a4ff14916b2370fdce1fbc8442",
+      "kmz": "kp_Kp.kmz"
+    },
+    "wind_proton_speed": {
+      "key": "wind",
+      "title": "Proton speed",
+      "source": "NOAA SWPC RTSW",
+      "kind": "observations",
+      "source_url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
+      "valid_time": "2026-12-16T06:27:00Z",
+      "retrieved_utc": "2026-12-16T06:35:28.084299Z",
+      "sha256": "e929c2c8dda4779e972abcaed8f94858b6a90fede63f8807d3f244662824c458",
+      "bytes": 2882194,
+      "file": "wind/e929c2c8dda4779e972abcaed8f94858b6a90fede63f8807d3f244662824c458.json",
+      "count": 1434,
+      "details": {
+        "fields": [
+          "proton_speed",
+          "proton_density",
+          "proton_temperature"
+        ],
+        "input_rows": 3897,
+        "active_rows": 1434
+      },
+      "note": "Active provider-selected spacecraft records; speed km/s, density cm\u207b\u00b3, temperature K. Missing values remain missing; quality flags retained. Not terrestrial wind.",
+      "unit": "km/s",
+      "preview": "wind_proton_speed.png",
+      "preview_sha256": "b384cfff26fba6aa948006bd6d5446145db4dd72cc8286600248844a27150269",
+      "kmz": "wind_proton_speed.kmz"
+    },
+    "wind_proton_density": {
+      "key": "wind",
+      "title": "Proton density",
+      "source": "NOAA SWPC RTSW",
+      "kind": "observations",
+      "source_url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
+      "valid_time": "2026-12-16T06:27:00Z",
+      "retrieved_utc": "2026-12-16T06:35:28.084299Z",
+      "sha256": "e929c2c8dda4779e972abcaed8f94858b6a90fede63f8807d3f244662824c458",
+      "bytes": 2882194,
+      "file": "wind/e929c2c8dda4779e972abcaed8f94858b6a90fede63f8807d3f244662824c458.json",
+      "count": 1434,
+      "details": {
+        "fields": [
+          "proton_speed",
+          "proton_density",
+          "proton_temperature"
+        ],
+        "input_rows": 3897,
+        "active_rows": 1434
+      },
+      "note": "Active provider-selected spacecraft records; speed km/s, density cm\u207b\u00b3, temperature K. Missing values remain missing; quality flags retained. Not terrestrial wind.",
+      "unit": "cm\u207b\u00b3",
+      "preview": "wind_proton_density.png",
+      "preview_sha256": "234de443b2164249a6c52ad8d3e4b334554fbc756897d536e9d3c91685b8b4d1",
+      "kmz": "wind_proton_density.kmz"
+    },
+    "wind_proton_temperature": {
+      "key": "wind",
+      "title": "Proton temperature",
+      "source": "NOAA SWPC RTSW",
+      "kind": "observations",
+      "source_url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
+      "valid_time": "2026-12-16T06:27:00Z",
+      "retrieved_utc": "2026-12-16T06:35:28.084299Z",
+      "sha256": "e929c2c8dda4779e972abcaed8f94858b6a90fede63f8807d3f244662824c458",
+      "bytes": 2882194,
+      "file": "wind/e929c2c8dda4779e972abcaed8f94858b6a90fede63f8807d3f244662824c458.json",
+      "count": 1434,
+      "details": {
+        "fields": [
+          "proton_speed",
+          "proton_density",
+          "proton_temperature"
+        ],
+        "input_rows": 3897,
+        "active_rows": 1434
+      },
+      "note": "Active provider-selected spacecraft records; speed km/s, density cm\u207b\u00b3, temperature K. Missing values remain missing; quality flags retained. Not terrestrial wind.",
+      "unit": "K",
+      "preview": "wind_proton_temperature.png",
+      "preview_sha256": "e29817994fa79b2709c44ff0a0b3bdcff081b633645dd522ca670771d6e4847f",
+      "kmz": "wind_proton_temperature.kmz"
+    },
+    "mag_bt": {
+      "key": "mag",
+      "title": "Interplanetary total field",
+      "source": "NOAA SWPC RTSW",
+      "kind": "observations",
+      "source_url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
+      "valid_time": "2026-12-16T06:28:00Z",
+      "retrieved_utc": "2026-12-16T06:35:28.106215Z",
+      "sha256": "71b70d670dadc1543ffd2c5ae24398a0ca88a225f0311ccf5bdfdc50ca0d4df5",
+      "bytes": 1719583,
+      "file": "mag/71b70d670dadc1543ffd2c5ae24398a0ca88a225f0311ccf5bdfdc50ca0d4df5.json",
+      "count": 1436,
+      "details": {
+        "fields": [
+          "bt",
+          "bz_gsm"
+        ],
+        "input_rows": 4093,
+        "active_rows": 1436
+      },
+      "note": "Active provider-selected spacecraft records; Bt and GSM Bz in nT; not Earth's surface magnetic field. Missing values remain missing.",
+      "unit": "nT",
+      "preview": "mag_bt.png",
+      "preview_sha256": "82c6854610fd22d65d8c4a66f66aaf2ace8e8e43b343a0a070b9282372eaac98",
+      "kmz": "mag_bt.kmz"
+    },
+    "mag_bz_gsm": {
+      "key": "mag",
+      "title": "IMF Bz (GSM)",
+      "source": "NOAA SWPC RTSW",
+      "kind": "observations",
+      "source_url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
+      "valid_time": "2026-12-16T06:28:00Z",
+      "retrieved_utc": "2026-12-16T06:35:28.106215Z",
+      "sha256": "71b70d670dadc1543ffd2c5ae24398a0ca88a225f0311ccf5bdfdc50ca0d4df5",
+      "bytes": 1719583,
+      "file": "mag/71b70d670dadc1543ffd2c5ae24398a0ca88a225f0311ccf5bdfdc50ca0d4df5.json",
+      "count": 1436,
+      "details": {
+        "fields": [
+          "bt",
+          "bz_gsm"
+        ],
+        "input_rows": 4093,
+        "active_rows": 1436
+      },
+      "note": "Active provider-selected spacecraft records; Bt and GSM Bz in nT; not Earth's surface magnetic field. Missing values remain missing.",
+      "unit": "nT",
+      "preview": "mag_bz_gsm.png",
+      "preview_sha256": "8bc646cee9697cf4c92155ed16a59d8b0f51833c6f4ffd5ac7b7e6f8475c97f3",
+      "kmz": "mag_bz_gsm.kmz"
+    },
+    "aurora": {
+      "key": "aurora",
+      "title": "OVATION aurora forecast",
+      "source": "NOAA SWPC OVATION",
+      "kind": "provider_forecast",
+      "source_url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
+      "valid_time": "2026-12-16T07:30:00Z",
+      "retrieved_utc": "2026-12-16T06:35:28.255936Z",
+      "sha256": "8985539110ade1e8e3101094bb4b16cd505efd31f071a1fb03ba9a763d4ac2da",
+      "bytes": 921761,
+      "file": "aurora/8985539110ade1e8e3101094bb4b16cd505efd31f071a1fb03ba9a763d4ac2da.json",
+      "count": 65160,
+      "details": {
+        "observation_time": "2026-12-16T06:27:00Z",
+        "forecast_time": "2026-12-16T07:30:00Z",
+        "shape": [
+          181,
+          360
+        ]
+      },
+      "note": "Provider OVATION 0\u2013100 auroral model values on the geographic grid, not observed lights or site-specific guaranteed viewing probability. Observation and forecast timestamps retained.",
+      "unit": "OVATION value (0\u2013100)",
+      "color_scale": [
+        0,
+        100
+      ],
+      "preview": "aurora.png",
+      "preview_sha256": "4b94bce30d7d6f641a7447ad926f6fe083d44955dc2cc07ab57086da4c5b393b",
+      "kmz": "aurora.kmz"
+    },
+    "relief": {
+      "key": "relief",
+      "title": "ETOPO1 ice-surface elevation and bathymetry",
+      "source": "NOAA NGDC ETOPO1, DOI 10.7289/V5C8276M",
+      "kind": "reference",
+      "source_url": "https://oceanwatch.aoml.noaa.gov/erddap/griddap/etopo180.csv?altitude%5B0:120:10800%5D%5B0:120:21600%5D",
+      "valid_time": "ETOPO1 reference (2009)",
+      "retrieved_utc": "2026-12-16T06:35:28.280688Z",
+      "sha256": "17982f55d536f53cdc1aac50ca5841bcf09cf688caa0e1dac4d2f1f1f27cf639",
+      "bytes": 272597,
+      "file": "relief/17982f55d536f53cdc1aac50ca5841bcf09cf688caa0e1dac4d2f1f1f27cf639.csv",
+      "count": 16380,
+      "details": {
+        "sampling": "2\u00b0 node spacing, duplicate +180 discarded",
+        "shape": [
+          91,
+          180
+        ]
+      },
+      "note": "Every 120th native one-arc-minute node (2\u00b0 sample spacing). Not 2\u00b0 averages or full-resolution ETOPO2022. Elevations in metres relative to sea level. Negative indicates below sea level, not necessarily ocean.",
+      "unit": "m",
+      "color_scale": [
+        -9000,
+        9000
+      ],
+      "preview": "relief.png",
+      "preview_sha256": "a3a0cf940a94e74ca45ecd8a8b8dd890324f36da69269d72ec71505f6273f706",
+      "kmz": "relief.kmz"
+    },
+    "seismic_density": {
+      "key": "earthquakes",
+      "title": "Reported earthquakes M\u22652.5 density",
+      "source": "USGS",
+      "kind": "derived_catalogue_statistic",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.geojson",
+      "valid_time": "2026-12-16T06:31:57Z",
+      "retrieved_utc": "2026-12-16T06:35:28.035053Z",
+      "sha256": "81e7abf5302f5d001be0c74fdada007d83adffcada48b0aec5011c7a83238673",
+      "bytes": 1412123,
+      "file": "earthquakes/81e7abf5302f5d001be0c74fdada007d83adffcada48b0aec5011c7a83238673.json",
+      "count": 1951,
+      "details": {
+        "window": "past 7 days",
+        "excluded_non_earthquakes": 37,
+        "reported_features": 1988
+      },
+      "note": "Counts per million km\u00b2 on 10\u00b0 bins, past-week provider catalogue; not hazard or a forecast.",
+      "selected_count": 396,
+      "unit": "events / 10\u2076 km\u00b2",
+      "color_scale": [
+        0.0,
+        56.474046681172595
+      ],
+      "preview": "seismic_density.png",
+      "preview_sha256": "4190899346eeff66962c078901a163814b3722c458140f178212ac3e82c6e9d2",
+      "kmz": "seismic_density.kmz"
+    },
+    "wmm_total": {
+      "title": "WMM2025 total intensity (nT)",
+      "source": "NOAA NCEI/BGS World Magnetic Model 2025; pyGeoMag 1.1.0",
+      "kind": "reference_model",
+      "note": "5\u00b0 model sampling, 0 km ellipsoid height; not a measurement or navigation product; declination blackouts masked.",
+      "valid_time": "2026.0 decimal year",
+      "unit": "nT",
+      "color_scale": [
+        20000,
+        70000
+      ],
+      "preview": "wmm_total.png",
+      "preview_sha256": "ee1c74d4383f6a429e028dc7b4cdc724eecf7385c50aac918a68161d08b621f7",
+      "kmz": "wmm_total.kmz"
+    },
+    "wmm_declination": {
+      "title": "WMM2025 declination (\u00b0)",
+      "source": "NOAA NCEI/BGS World Magnetic Model 2025; pyGeoMag 1.1.0",
+      "kind": "reference_model",
+      "note": "5\u00b0 model sampling, 0 km ellipsoid height; not a measurement or navigation product; declination blackouts masked.",
+      "valid_time": "2026.0 decimal year",
+      "unit": "\u00b0",
+      "color_scale": [
+        -180,
+        180
+      ],
+      "preview": "wmm_declination.png",
+      "preview_sha256": "d640a6df4668da1f7b4931aaee84d4861135d8b723258782ee0d3feb0fcb4766",
+      "kmz": "wmm_declination.kmz"
+    },
+    "wmm_inclination": {
+      "title": "WMM2025 inclination (\u00b0)",
+      "source": "NOAA NCEI/BGS World Magnetic Model 2025; pyGeoMag 1.1.0",
+      "kind": "reference_model",
+      "note": "5\u00b0 model sampling, 0 km ellipsoid height; not a measurement or navigation product; declination blackouts masked.",
+      "valid_time": "2026.0 decimal year",
+      "unit": "\u00b0",
+      "color_scale": [
+        -90,
+        90
+      ],
+      "preview": "wmm_inclination.png",
+      "preview_sha256": "894151196d3bc7f44c14ed7c5ff0ca5d832382ad86d3a0d693975c751b587d8d",
+      "kmz": "wmm_inclination.kmz"
+    },
+    "gravity": {
+      "title": "WGS84 normal gravity",
+      "source": "Somigliana formula",
+      "kind": "reference_model",
+      "note": "Reference ellipsoid h=0 only; not observed gravity anomaly.",
+      "valid_time": "reference / scenario",
+      "unit": "m/s\u00b2",
+      "color_scale": [
+        9.78,
+        9.833
+      ],
+      "preview": "gravity.png",
+      "preview_sha256": "0256ffd71d545e947a5bd88fb52b9c0b8a0cb95e52aa592b5629776801321481",
+      "kmz": "gravity.kmz"
+    },
+    "continental_drift": {
+      "title": "Hypothetical Euler rotation",
+      "source": "Rodrigues sphere rotation",
+      "kind": "educational_scenario",
+      "note": "Arbitrary pole, point and rate; not a continental reconstruction or prediction.",
+      "valid_time": "reference / scenario",
+      "preview": "continental_drift.png",
+      "preview_sha256": "32d506ce8760900fbf6b4077350e397f60cfac2322297953e2134bca4594e367",
+      "kmz": "continental_drift.kmz"
+    },
+    "tsunami_theory": {
+      "title": "Idealized shallow-water propagation",
+      "source": "c = sqrt(g h)",
+      "kind": "educational_scenario",
+      "note": "Uniform 4,000 m water depth; not a forecast, real route, inundation or warning.",
+      "valid_time": "reference / scenario",
+      "preview": "tsunami_theory.png",
+      "preview_sha256": "b5ef953407dee7bb9815e3e011bb60840a4d892cb2cb69b8e5c0aa24ce08f0cd",
+      "kmz": "tsunami_theory.kmz"
+    },
+    "geothermal_theory": {
+      "title": "Illustrative conductive geotherm",
+      "source": "Fourier conduction model",
+      "kind": "educational_scenario",
+      "note": "Example constant gradient and conductivity; 62.5 mW/m\u00b2; no measured global geothermal anomaly.",
+      "valid_time": "reference / scenario",
+      "preview": "geothermal_theory.png",
+      "preview_sha256": "cf18a4d317ce0681c21ece928cdea84db717a3fdfbe8b4a98ae416d72199bec3",
+      "kmz": "geothermal_theory.kmz"
+    }
+  }
+}
