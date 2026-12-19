@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "layers": {
+    "rainfall": {
+      "file": "snapshots/rainfall_5dc66b043b41f6ca.npz",
+      "sha256": "5dc66b043b41f6ca5472f23c2cb3307c46b01d02652c7b0ba06ce48ba985a1e1",
+      "meta": {
+        "kind": "model",
+        "source": "NOAA NCEP GFS",
+        "product": "GFS 0.25-degree atmosphere diagnostics",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/atmos/gfs.t00z.pgrb2.0p25.f000",
+        "raw_sha256": "446f651f59e2d876aa7963ccc25fbca5bdd5db41e7981cc09012413fe3c7b1f2",
+        "raw_filename": "extras.grib2",
+        "retrieved_at": "2026-12-15T22:08:20.294939Z",
+        "run_time": "2026-12-14T00:00:00Z",
+        "valid_time": "2026-12-14T00:00:00Z",
+        "native_shape": [
+          721,
+          1440
+        ],
+        "native_spacing_deg": [
+          0.25,
+          0.25
+        ],
+        "native_variable": "prate",
+        "level": "surface:0",
+        "units": "mm/h",
+        "native_units": "kg m**-2 s**-1",
+        "grid_resolution_deg": 1.0,
+        "resampling": "nearest source cell; periodic longitude; no interpolation across missing cells"
+      },
+      "finite_cells": 64800,
+      "total_cells": 64800
+    }
+  },
+  "kind": "model",
+  "published_at": "2026-12-15T22:08:20.509324Z"
+}
