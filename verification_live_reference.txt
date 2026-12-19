@@ -1,0 +1,15 @@
+test_bad_lon (test_live_reference.TestReference.test_bad_lon) ... ok
+test_bad_shape (test_live_reference.TestReference.test_bad_shape) ... ok
+test_grid (test_live_reference.TestReference.test_grid) ... ok
+test_json (test_live_reference.TestReference.test_json) ... ok
+test_kml (test_live_reference.TestReference.test_kml) ... ok
+test_mock_api (test_live_reference.TestReference.test_mock_api) ... ok
+test_networklink (test_live_reference.TestReference.test_networklink) ... ok
+test_scalar_kmz (test_live_reference.TestReference.test_scalar_kmz) ... ok
+test_scalar_raster (test_live_reference.TestReference.test_scalar_raster) ... ok
+test_wind_direction (test_live_reference.TestReference.test_wind_direction) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.029s
+
+OK

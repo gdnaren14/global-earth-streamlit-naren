@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Earth geometry test</title>
+<!-- Example engine version; validate on target browser before deployment. -->
+<link rel="stylesheet" href="https://cesium.com/downloads/cesiumjs/releases/1.147/Build/Cesium/Widgets/widgets.css">
+<script src="https://cesium.com/downloads/cesiumjs/releases/1.147/Build/Cesium/Cesium.js"></script>
+<style>body{margin:0;background:#102537;color:white;font:15px system-ui}
+#viewer{height:88vh}#status{padding:12px}</style></head>
+<body><div id="viewer"></div><div id="status">Initializing optional 3D viewer...</div>
+<script>
+try{
+ const viewer=new Cesium.Viewer("viewer",{
+  baseLayer:false,terrainProvider:new Cesium.EllipsoidTerrainProvider(),
+  baseLayerPicker:false,geocoder:false,animation:false,timeline:false,
+  sceneModePicker:false,shadows:false
+ });
+ viewer.entities.add({position:Cesium.Cartesian3.fromDegrees(80,13,0),
+  point:{pixelSize:12,color:Cesium.Color.AQUA},
+  label:{text:"Synthetic test marker"}});
+ viewer.camera.flyTo({destination:Cesium.Cartesian3.fromDegrees(80,13,15000000)});
+ document.getElementById("status").textContent="Ellipsoid and test point; no live data or ion basemap.";
+}catch(e){
+ document.getElementById("status").textContent=
+  "3D unavailable: use the Plotly or Canvas fallback. "+String(e);
+}
+</script></body></html>
