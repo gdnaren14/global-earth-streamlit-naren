@@ -1,100 +1,17 @@
-test_axes (test_engine.Grid.test_axes) ... ok
-test_axis_sort (test_engine.Grid.test_axis_sort) ... ok
-test_bad_resolution (test_engine.Grid.test_bad_resolution) ... ok
-test_cyclic_duplicate_conflict (test_engine.Grid.test_cyclic_duplicate_conflict) ... ok
-test_cyclic_duplicate_good (test_engine.Grid.test_cyclic_duplicate_good) ... ok
-test_matrix_invalid (test_engine.Grid.test_matrix_invalid) ... ok
-test_matrix_order (test_engine.Grid.test_matrix_order) ... ok
-test_missing_mask (test_engine.Grid.test_missing_mask) ... ok
-test_nan_all (test_engine.Grid.test_nan_all) ... ok
-test_negative_wave (test_engine.Grid.test_negative_wave) ... ok
-test_partial_lat (test_engine.Grid.test_partial_lat) ... ok
-test_regional_rejected (test_engine.Grid.test_regional_rejected) ... ok
-test_resolution_metadata (test_engine.Grid.test_resolution_metadata) ... ok
-test_units (test_engine.Grid.test_units) ... ok
-test_wind_direction (test_engine.Grid.test_wind_direction) ... ok
-test_wind_magnitude (test_engine.Grid.test_wind_magnitude) ... ok
-test_wind_time_mismatch (test_engine.Grid.test_wind_time_mismatch) ... ok
-test_all_kmz (test_engine.Output.test_all_kmz) ... ok
-test_kml_arrows_coords (test_engine.Output.test_kml_arrows_coords) ... ok
-test_networklink (test_engine.Output.test_networklink) ... ok
-test_remote (test_engine.Output.test_remote) ... ok
-test_rgba_mask_and_north (test_engine.Output.test_rgba_mask_and_north) ... ok
-test_store_checksum (test_engine.Output.test_store_checksum) ... ok
-test_store_roundtrip (test_engine.Output.test_store_roundtrip) ... ok
-test_store_separate_modes (test_engine.Output.test_store_separate_modes) ... ok
-test_bad_offsets (test_engine.Providers.test_bad_offsets) ... ok
-test_cams_grib_fixture (test_engine.Providers.test_cams_grib_fixture) ... ok
-test_cams_request (test_engine.Providers.test_cams_request) ... ok
-test_candidates (test_engine.Providers.test_candidates) ... ok
-test_classify (test_engine.Providers.test_classify) ... ok
-test_index (test_engine.Providers.test_index) ... ok
-test_netcdf_fixture (test_engine.Providers.test_netcdf_fixture) ... ok
-test_paths (test_engine.Providers.test_paths) ... ok
-test_range_mock (test_engine.Providers.test_range_mock) ... ok
-test_range_reject (test_engine.Providers.test_range_reject) ... ok
-test_real_noaa_atmos (test_engine.Providers.test_real_noaa_atmos) ... ok
-test_real_noaa_wave (test_engine.Providers.test_real_noaa_wave) ... ok
-test_real_noaa_wrong_time (test_engine.Providers.test_real_noaa_wrong_time) ... ok
-test_bundled_real_and_unavailable (test_web.Web.test_bundled_real_and_unavailable) ... 2026-12-16 03:27:25.859 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-16 03:27:26.309 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:26.471 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:26.611 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:26.697 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-ok
-test_synthetic_pm_and_canvas (test_web.Web.test_synthetic_pm_and_canvas) ... 2026-12-16 03:27:26.757 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-16 03:27:27.000 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:27.219 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:27.314 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:27.366 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:27.423 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:27.532 Please replace `use_container_width` with `width`.
-
-`use_container_width` will be removed after 2025-12-31.
-
-For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
-2026-12-16 03:27:27.579 Please replace `st.components.v1.html` with `st.iframe`.
-
-`st.components.v1.html` will be removed after 2026-06-01.
-ok
+test_acceleration (test_seasonal.Tests.test_acceleration) ... ok
+test_coriolis (test_seasonal.Tests.test_coriolis) ... ok
+test_daylight (test_seasonal.Tests.test_daylight) ... ok
+test_declination (test_seasonal.Tests.test_declination) ... ok
+test_elevation (test_seasonal.Tests.test_elevation) ... ok
+test_hadley (test_seasonal.Tests.test_hadley) ... ok
+test_itcz (test_seasonal.Tests.test_itcz) ... ok
+test_radiation (test_seasonal.Tests.test_radiation) ... ok
+test_season (test_seasonal.Tests.test_season) ... ok
+test_snapshot (test_seasonal.Tests.test_snapshot) ... ok
+test_walker (test_seasonal.Tests.test_walker) ... ok
+test_winds (test_seasonal.Tests.test_winds) ... ok
 
 ----------------------------------------------------------------------
-Ran 40 tests in 4.261s
+Ran 12 tests in 0.001s
 
 OK
