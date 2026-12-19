@@ -1,17 +1,13 @@
-test_acceleration (test_seasonal.Tests.test_acceleration) ... ok
-test_coriolis (test_seasonal.Tests.test_coriolis) ... ok
-test_daylight (test_seasonal.Tests.test_daylight) ... ok
-test_declination (test_seasonal.Tests.test_declination) ... ok
-test_elevation (test_seasonal.Tests.test_elevation) ... ok
-test_hadley (test_seasonal.Tests.test_hadley) ... ok
-test_itcz (test_seasonal.Tests.test_itcz) ... ok
-test_radiation (test_seasonal.Tests.test_radiation) ... ok
-test_season (test_seasonal.Tests.test_season) ... ok
-test_snapshot (test_seasonal.Tests.test_snapshot) ... ok
-test_walker (test_seasonal.Tests.test_walker) ... ok
-test_winds (test_seasonal.Tests.test_winds) ... ok
+test_duplicate (test_cyclone.Tests.test_duplicate) ... ok
+test_empty (test_cyclone.Tests.test_empty) ... ok
+test_intensity (test_cyclone.Tests.test_intensity) ... ok
+test_landfall (test_cyclone.Tests.test_landfall) ... ok
+test_lifetime (test_cyclone.Tests.test_lifetime) ... ok
+test_pressure (test_cyclone.Tests.test_pressure) ... ok
+test_track (test_cyclone.Tests.test_track) ... ok
+test_velocity (test_cyclone.Tests.test_velocity) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.001s
+Ran 8 tests in 0.001s
 
 OK
