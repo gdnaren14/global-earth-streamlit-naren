@@ -1,0 +1,47 @@
+name: Fetch and publish rainfall grids
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: rainfall-publisher
+  cancel-in-progress: false
+jobs:
+  rainfall:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scientific packages
+        run: python -m pip install 'numpy>=1.26,<3' 'Pillow>=10,<14' 'eccodes>=2.38,<3'
+      - name: Fetch coherent NOAA rainfall forecast
+        run: python -m live_engine.rainfall_monitor fetch-forecast
+      - name: Fetch direct six-hour accumulation (if available)
+        run: |
+          if ! python -m live_engine.rainfall_monitor fetch-accumulation; then
+            echo "::warning::No validated APCP interval acquired; retaining previous archive if present."
+          fi
+      - name: Export forecast KMZ
+        run: python -m live_engine.rainfall_monitor export-forecast --output google_earth/rainfall/latest_forecast.kmz
+      - name: Export accumulation KMZ if available
+        run: |
+          if [ -f data/rainfall/latest_accum/manifest.json ]; then
+            python -m live_engine.rainfall_monitor export-snapshot --root data/rainfall/latest_accum --key hydro_total_precip --output google_earth/rainfall/latest_accum.kmz
+          fi
+      - name: Commit validated updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/timeline/rainfall_latest google_earth/rainfall/
+          if [ -d data/rainfall/latest_accum ]; then git add data/rainfall/latest_accum; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update validated NOAA rainfall forecast"
+          git pull --rebase origin main
+          git push origin HEAD:main
