@@ -1,170 +1,270 @@
 
+"""Global Earth Digital Twin — automatic, grouped Streamlit navigation."""
+from collections import Counter
 from pathlib import Path
+import re
+
 import streamlit as st
 
 st.set_page_config(
     page_title="Global Earth Digital Twin",
     page_icon="🌍",
-    layout="wide"
+    layout="wide",
 )
 
 BASE = Path(__file__).resolve().parent
+PAGES = BASE / "pages"
 
-# ----------------------------------------
-# Home page
-# ----------------------------------------
-
-def home():
-
-    st.title("🌍 Global Earth Digital Twin")
-
-    st.write(
-        "Scientific simulation and visualization"
-    )
-
-    st.success("Streamlit application is running.")
-
-    st.subheader("Application diagnostics")
-
-    for filename, title in PAGE_FILES:
-
-        path = BASE / filename
-
-        if path.exists() and path.stat().st_size > 0:
-
-            st.success(
-                f"{title}: File available"
-            )
-
-        else:
-
-            st.error(
-                f"{title}: Missing or empty file"
-            )
-
-    st.subheader("Scientific libraries")
-
-    for filename in [
-        "earth_models.py",
-        "lunar_models.py"
-    ]:
-
-        path = BASE / filename
-
-        if path.exists():
-
-            st.write(
-                filename,
-                path.stat().st_size,
-                "bytes"
-            )
-
-        else:
-
-            st.error(f"Missing: {filename}")
-
-    st.subheader("Google Earth Pro")
-
-    st.write(
-        "Use the Google Earth Pro page "
-        "to download KML and KMZ files."
-    )
-
-
-# ----------------------------------------
-# Register scientific pages
-# ----------------------------------------
-
-PAGE_FILES = [
-
-    (
-        "pages/01_Atmospheric_Circulation.py",
-        "Atmospheric Circulation"
-    ),
-
-    (
-        "pages/02_Astronomical_Models.py",
-        "Astronomical Models"
-    ),
-
-    (
-        "pages/03_Earth_Rotation.py",
-        "Earth Rotation"
-    ),
-
-    (
-        "pages/04_Earth_Orbit.py",
-        "Earth Orbit"
-    ),
-
-    (
-        "pages/05_Solar_Radiation.py",
-        "Solar Radiation"
-    ),
-
-    (
-        "pages/06_Lunar_Orbit.py",
-        "Lunar Orbit"
-    ),
-
-    (
-        "pages/19_Google_Earth_Pro.py",
-        "Google Earth Pro"
-    ),
-
-    (
-        "pages/21_Atmospheric_Circulation_Plotly.py",
-        "Atmospheric Circulation Plotly"
-    )
+GROUP_ORDER = [
+    "Scientific Applications",
+    "Live Weather & Atmosphere",
+    "Rainfall, Monsoon & Hydrology",
+    "Cyclones, Storms & Landfall",
+    "Ocean & Marine",
+    "Air Quality & Atmospheric Composition",
+    "Forecasts & Historical Timelines",
+    "Satellite & Earth Observation",
+    "Geophysics & Natural Hazards",
+    "Google Earth Pro",
+    "Space Radiation",
+    "NASA RadLab",
+    "NASA OMNI Space Weather",
+    "Other Scientific Applications",
 ]
 
-home_page = st.Page(
-    home,
-    title="Home",
-    icon="🏠",
-    default=True
+# Known page filenames for the home diagnostics. Discovery is not limited
+# to this list. Missing files are reported but never registered.
+EXPECTED = (
+    "01_Atmospheric_Circulation.py",
+    "02_Astronomical_Models.py",
+    "03_Earth_Rotation.py",
+    "04_Earth_Orbit.py",
+    "05_Solar_Radiation.py",
+    "06_Lunar_Orbit.py",
+    "19_Google_Earth_Pro.py",
+    "21_Atmospheric_Circulation_Plotly.py",
+    "22_Live_Global_Earth.py",
+    "23_Live_Wind.py",
+    "24_Live_Waves.py",
+    "25_Live_Temperature.py",
+    "29_Live_Ocean.py",
+    "30_Live_Rainfall.py",
+    "31_Live_Clouds.py",
+    "32_Live_Pressure.py",
+    "61_Global_Precipitation.py",
+    "62_Accumulated_Rainfall.py",
+    "74_Satellite_Global_Earth.py",
+    "84_Satellite_Cyclone.py",
+    "89_Satellite_Orbit.py",
+    "90_Satellite_Data_Status.py",
+    "107_Global_Wind_Circulation.py",
+    "109_Global_Monsoon_Monitor.py",
+    "113_Global_Rainfall_Monitor.py",
+    "126_Global_Storm_Cyclone_Monitor.py",
+    "129_Global_Satellite_Clouds_and_Water_Vapour.py",
+    "136_Live_Space_Radiation.py",
+    "138_Solar_Proton_Flux.py",
+    "139_Solar_Electron_Flux.py",
+    "144_Space_Radiation_Data_Status.py",
+    "145_NASA_RadLab.py",
+    "146_RadLab_ISS_Telemetry.py",
+    "147_RadLab_Deep_Space.py",
+    "148_RadLab_Data_Status.py",
+    "149_NASA_OMNI.py",
+    "150_OMNI_Solar_Wind.py",
+    "151_OMNI_Magnetic_Field.py",
+    "152_OMNI_Plasma.py",
+    "153_OMNI_Geomagnetic_Indices.py",
+    "154_OMNI_Data_Status.py",
 )
 
-scientific_pages = []
 
-for filename, title in PAGE_FILES:
+def page_number(path):
+    match = re.match(r"^(\d+)[_ .-]", path.stem)
+    return int(match.group(1)) if match else 99999
 
-    path = BASE / filename
 
-    if path.exists() and path.stat().st_size > 0:
+def page_name(path):
+    return re.sub(r"^\d+[_ .-]+", "", path.stem)
 
-        scientific_pages.append(
-            st.Page(
-                filename,
-                title=title
-            )
+
+def category(path):
+    n = page_number(path)
+    s = page_name(path).lower().replace("-", "_")
+    # Explicit mission/category names take precedence over numbered ranges.
+    if "omni" in s:
+        return "NASA OMNI Space Weather"
+    if "radlab" in s:
+        return "NASA RadLab"
+    if 136 <= n <= 144 or any(x in s for x in (
+        "space_radiation", "solar_proton", "solar_electron",
+        "radiation_belt", "cosmic_ray", "south_atlantic_anomaly",
+    )):
+        return "Space Radiation"
+    if "google_earth" in s:
+        return "Google Earth Pro"
+    if "landfall" in s:
+        return "Cyclones, Storms & Landfall"
+    if 74 <= n <= 90 or any(x in s for x in (
+        "satellite", "sentinel", "modis", "viirs", "landsat",
+    )):
+        return "Satellite & Earth Observation"
+    if 60 <= n <= 73 or any(x in s for x in (
+        "rainfall", "precipitation", "monsoon", "hydrolog",
+        "flood", "river", "drought", "runoff", "soil_moisture",
+        "groundwater", "evapotranspiration",
+    )):
+        return "Rainfall, Monsoon & Hydrology"
+    if any(x in s for x in ("cyclone", "storm", "hurricane", "typhoon")):
+        return "Cyclones, Storms & Landfall"
+    if 53 <= n <= 59 or any(x in s for x in ("timeline", "playback")):
+        return "Forecasts & Historical Timelines"
+    if 26 <= n <= 28 or 34 <= n <= 40 or any(x in s for x in (
+        "air_quality", "pm25", "pm10", "aerosol", "atmospheric_composition",
+    )):
+        return "Air Quality & Atmospheric Composition"
+    if 41 <= n <= 52 or n in (24, 29) or any(x in s for x in (
+        "ocean", "marine", "wave", "swell", "salinity", "sea_surface",
+    )):
+        return "Ocean & Marine"
+    if 91 <= n <= 106 or any(x in s for x in (
+        "earthquake", "tectonic", "volcano", "tsunami", "geomagnetic",
+        "magnetic_field", "geophys", "seismic", "ionospheric",
+    )):
+        return "Geophysics & Natural Hazards"
+    if n <= 21 or any(x in s for x in (
+        "astronom", "earth_rotation", "earth_orbit", "lunar_orbit",
+    )):
+        return "Scientific Applications"
+    if 22 <= n <= 33 or any(x in s for x in (
+        "wind", "weather", "atmospher", "temperature", "cloud", "pressure",
+    )):
+        return "Live Weather & Atmosphere"
+    return "Other Scientific Applications"
+
+
+def discover_pages():
+    """Read only nonempty, syntactically valid page scripts; do not execute them."""
+    available, skipped = [], []
+    for path in sorted(PAGES.glob("*.py"),
+                       key=lambda p: (page_number(p), p.name.casefold(), p.name)):
+        if path.name.startswith(("_", "test_")) or not path.is_file():
+            continue
+        try:
+            source = path.read_bytes()
+            if not source.strip():
+                raise ValueError("Empty file")
+            compile(source, str(path), "exec")  # syntax check, not execution
+            available.append(path)
+        except (OSError, ValueError, SyntaxError) as exc:
+            skipped.append((path.name, str(exc)))
+    return available, skipped
+
+
+def build_catalog(paths):
+    """Unique routes even if different files have identical titles or IDs."""
+    labels = [page_name(p).replace("_", " ").strip() or p.stem for p in paths]
+    label_counts = Counter(label.casefold() for label in labels)
+    used_routes = {"home"}
+    entries = []
+    for path, label in zip(paths, labels):
+        # Preserve the standard inferred filename-slug where possible.
+        route = re.sub(r"[^A-Za-z0-9_-]+", "_", page_name(path)).strip("_-")
+        route = route or "page"
+        candidate, suffix = route, 2
+        while candidate.casefold() in used_routes:
+            candidate = f"{route}_{suffix}"
+            suffix += 1
+        used_routes.add(candidate.casefold())
+        if label_counts[label.casefold()] > 1:
+            label = f"{label} ({path.stem})"
+        entries.append({
+            "file": path.name,
+            "title": label,
+            "group": category(path),
+            "page": st.Page(
+                str(path.relative_to(BASE)),
+                title=label,
+                url_path=candidate,
+            ),
+        })
+    return entries
+
+
+def home():
+    st.title("🌍 Global Earth Digital Twin")
+    st.write("Scientific simulation and visualization")
+    st.success("Streamlit application is running.")
+    st.metric("Registered scientific pages", len(CATALOG))
+
+    search = st.text_input(
+        "Find an application",
+        placeholder="Rainfall, landfall, satellite, wind, OMNI...",
+    ).strip().casefold()
+
+    st.subheader("Scientific applications")
+    shown = 0
+    for group in GROUP_ORDER:
+        matches = [
+            e for e in CATALOG
+            if e["group"] == group
+            and (not search or search in
+                 f"{e['title']} {e['file']} {group}".casefold())
+        ]
+        if not matches:
+            continue
+        shown += len(matches)
+        with st.expander(f"{group} ({len(matches)})", expanded=bool(search)):
+            for entry in matches:
+                st.page_link(entry["page"], label=entry["title"])
+    if shown == 0:
+        st.info("No registered page matches your search.")
+
+    if not any("landfall" in e["file"].casefold() for e in CATALOG):
+        st.info(
+            "No dedicated Landfall page was discovered. Open the Global Storm "
+            "Cyclone Monitor if installed, or upload your landfall page to pages/."
         )
 
-navigation = st.navigation({
-    "Main": [home_page],
+    with st.expander("Application diagnostics"):
+        present = {e["file"] for e in CATALOG}
+        missing = [name for name in EXPECTED if name not in present]
+        st.write(f"Valid pages: {len(CATALOG)}")
+        st.write(f"Known optional/expected pages not registered: {len(missing)}")
+        if missing:
+            st.caption("These files must be uploaded to pages/ if you want them.")
+            st.code("\n".join(missing), language="text")
+        for name, reason in SKIPPED:
+            st.warning(f"{name}: {reason}")
+        st.caption(
+            "File and syntax checks do not verify dependencies, data providers, "
+            "or individual page runtime behavior."
+        )
 
-    "Scientific Applications": scientific_pages,
+    with st.expander("Scientific libraries"):
+        for filename in ("earth_models.py", "lunar_models.py"):
+            path = BASE / filename
+            if path.is_file():
+                st.write(f"{filename}: {path.stat().st_size} bytes")
+            else:
+                st.warning(f"Missing optional library: {filename}")
 
-    "Space Radiation": [
-        st.Page(
-            "pages/136_Live_Space_Radiation.py",
-            title="Live Space Radiation"
-        ),
-        st.Page(
-            "pages/138_Solar_Proton_Flux.py",
-            title="Solar Proton Flux"
-        ),
-        st.Page(
-            "pages/139_Solar_Electron_Flux.py",
-            title="Solar Electron Flux"
-        ),
-        st.Page(
-            "pages/144_Space_Radiation_Data_Status.py",
-            title="Space Radiation Data Status"
-        ),
-    ],
-})
+    st.subheader("Google Earth Pro")
+    st.write("Open the Google Earth Pro page to download available KML/KMZ files.")
 
+
+VALID, SKIPPED = discover_pages()
+CATALOG = build_catalog(VALID)
+
+navigation_groups = {
+    "Main": [st.Page(home, title="Home", icon="🏠", default=True)]
+}
+for group in GROUP_ORDER:
+    registered = [e["page"] for e in CATALOG if e["group"] == group]
+    if registered:
+        navigation_groups[group] = registered
+
+navigation = st.navigation(navigation_groups)
 navigation.run()
 
 
