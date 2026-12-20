@@ -141,11 +141,30 @@ for filename, title in PAGE_FILES:
         )
 
 navigation = st.navigation({
-
     "Main": [home_page],
 
-    "Scientific Applications": scientific_pages
+    "Scientific Applications": scientific_pages,
 
+    "Space Radiation": [
+        st.Page(
+            "pages/136_Live_Space_Radiation.py",
+            title="Live Space Radiation"
+        ),
+        st.Page(
+            "pages/138_Solar_Proton_Flux.py",
+            title="Solar Proton Flux"
+        ),
+        st.Page(
+            "pages/139_Solar_Electron_Flux.py",
+            title="Solar Electron Flux"
+        ),
+        st.Page(
+            "pages/144_Space_Radiation_Data_Status.py",
+            title="Space Radiation Data Status"
+        ),
+    ],
 })
+
+navigation.run()
 
 navigation.run()
