@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "cycle": "2026121400",
+  "frames": {
+    "0": {
+      "file": "f000_a89a81f217c85217.npz",
+      "sha256": "a89a81f217c85217643cf73159efbfc8f079f2c8da08b6b07ee944f0e7e2c430",
+      "meta": {
+        "kind": "model",
+        "source": "NOAA NCEP GFS-Wave",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/wave/gridded/gfswave.t00z.global.0p25.f000.grib2",
+        "cycle": "2026121400",
+        "lead": 0,
+        "run_time": "2026-12-14T00:00:00Z",
+        "valid_time": "2026-12-14T00:00:00Z",
+        "retrieved_at": "2026-12-19T17:34:43.108575Z",
+        "raw_sha256": "23217723f9f02f37073dfd66f6b5610928a823db1290287aae0c29e6ff24e9a4",
+        "native_resolution_deg": 0.25,
+        "native_shape": [
+          721,
+          1440
+        ],
+        "resolution_deg": 1.0,
+        "resampling": "nearest source cell; no land-mask filling or cross-coast interpolation; 360\u00b0 normalized to 0\u00b0"
+      }
+    },
+    "12": {
+      "file": "f012_96e92c15f546fe02.npz",
+      "sha256": "96e92c15f546fe02e1e64de18cf6192f794e62506a70f48266eea24e9afe09f7",
+      "meta": {
+        "kind": "model",
+        "source": "NOAA NCEP GFS-Wave",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261214/00/wave/gridded/gfswave.t00z.global.0p25.f012.grib2",
+        "cycle": "2026121400",
+        "lead": 12,
+        "run_time": "2026-12-14T00:00:00Z",
+        "valid_time": "2026-12-14T12:00:00Z",
+        "retrieved_at": "2026-12-19T17:34:45.816527Z",
+        "raw_sha256": "81911f2cbbd93c20eda7315ae13b09a89e58ad13bcbe1bfa54a5529187ce2d70",
+        "native_resolution_deg": 0.25,
+        "native_shape": [
+          721,
+          1440
+        ],
+        "resolution_deg": 1.0,
+        "resampling": "nearest source cell; no land-mask filling or cross-coast interpolation; 360\u00b0 normalized to 0\u00b0"
+      }
+    }
+  },
+  "published_at": "2026-12-19T17:34:46.086547Z"
+}
