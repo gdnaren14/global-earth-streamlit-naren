@@ -73,14 +73,6 @@ def info(s):
     if age>(48 if daily else 12):st.warning(f"Historical/stale for a live view: model valid time is {age:.1f} hours old.")
     if age<0:st.info("Forecast valid time is in the future.")
 def page(layer=None,title=None,choices=None,default_view="Map"):
-    # Reject an inconsistent mixed-version registry before looking up a title.
-    required=([layer] if layer is not None else [])+list(choices or [])
-    missing=[k for k in required if k not in FIELDS or k not in VISIBLE]
-    if missing:
-        st.title(title or "Scientific layer not registered")
-        st.error("Missing layer definitions or color scales: "+", ".join(missing)+
-                 ". Install matching live_engine/_core/grid.py, render.py and catalogue modules.")
-        return
     st.title(title or (FIELDS[layer][1] if layer else "Global Earth live explorer"))
     is_composition=layer in COMPOSITION_FIELDS or (choices is not None and all(k in COMPOSITION_FIELDS for k in choices))
     is_ocean=layer in OCEAN_FIELDS or (choices is not None and all(k in OCEAN_FIELDS for k in choices))

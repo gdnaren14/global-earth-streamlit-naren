@@ -11,6 +11,7 @@ from ._core.grid import iso,sha256,utc_now,FIELDS,target_axes
 from ._core.store import atomic_bytes,publish,manifest,read_field
 from .data_validator import validate_store
 from .marine_catalog import OCEAN_FIELDS
+from .hydro_catalog import HYDRO_FIELDS
 from ._core.render import VISIBLE
 
 MAX_FRAMES=25
@@ -22,6 +23,7 @@ def canonical(obj):return json.dumps(obj,sort_keys=True,separators=(",",":"),all
 def hashbytes(b):return hashlib.sha256(b).hexdigest()
 def validate_fields(fields,mode,kind):
     if not fields:raise ValueError("No frame fields")
+    if set(fields)&set(HYDRO_FIELDS):raise ValueError("Hydrology period archives use the dedicated hydrological viewer")
     if not set(fields)&set(VISIBLE):raise ValueError("No displayable fields")
     if any(k!=s.field for k,s in fields.items()):raise ValueError("Mismatched frame field")
     for s in fields.values():s.validate()

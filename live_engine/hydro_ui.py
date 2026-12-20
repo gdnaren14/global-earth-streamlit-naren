@@ -65,7 +65,7 @@ def page(title,field=None):
         a,b,c=st.columns(3);a.metric("Finite cells",f"{len(finite):,}");b.metric("Display minimum",f"{finite.min():.3g} {s.meta['units']}");c.metric("Display maximum",f"{finite.max():.3g} {s.meta['units']}")
         view=st.radio("View",["Global map","Canvas globe"],horizontal=True)
         if view=="Canvas globe":embed({k:s},k)
-        else:st.plotly_chart(display_map(s),use_container_width=True)
+        else:st.plotly_chart(display_map(s),width="stretch")
         with st.expander("Sample nearest display cell"):
             lat=st.number_input("Latitude",min_value=-90.,max_value=90.,value=0.)
             lon=st.number_input("Longitude",min_value=-180.,max_value=180.,value=0.)
@@ -85,32 +85,16 @@ def basin_page():
         b=B.load(root)
         if b["kind"]!=("synthetic" if demo else "model"):raise ValueError("Basin kind mismatch")
         st.metric("Basin polygons / features",len(b["geojson"]["features"]));st.caption(b["processing"])
-        st.plotly_chart(B.figure(b),use_container_width=True);st.download_button("Download basin boundaries KML",B.kml(b),"demo_basins.kml" if demo else "basins.kml")
+        st.plotly_chart(B.figure(b),width="stretch");st.download_button("Download basin boundaries KML",B.kml(b),"demo_basins.kml" if demo else "basins.kml")
     except Exception as e:st.error(f"Basin geometry unavailable: {e}")
 def status():
     st.title("Hydrological provider and archive status")
-    st.caption("Archive inventory (manifest entries, not a live provider connection or a full checksum audit).")
-    rows=[];archives=[]
+    rows=[]
     for mode in (LOCAL,LATEST,OBS,DEMO):
-        try:
-            _,m,_=source(mode)
-            entries=m.get("layers",{})
-            count=0
-            for k in FIELDS:
-                if item:=entries.get(k):
-                    meta=item["meta"]
-                    if meta["kind"]!=m.get("kind"):raise ValueError("Archive and field kind disagree")
-                    rows.append({"Layer":k,"Archive":mode,"Kind":meta["kind"],"Source":meta["source"],"End UTC":meta["period_end"]})
-                    count+=1
-            archives.append({"Archive":mode,"Hydrology layer entries":count,"Status":"Manifest entries present" if count else "No published hydrology entries"})
-        except (OSError,ValueError,KeyError,TypeError,AttributeError) as exc:
-            # Discard incomplete information from this archive, preserving other sources.
-            rows=[r for r in rows if r["Archive"]!=mode]
-            archives.append({"Archive":mode,"Hydrology layer entries":None,"Status":"Invalid/unreadable manifest"})
-            st.warning(f"{mode}: archive manifest could not be read ({type(exc).__name__}).")
-    st.dataframe(archives,hide_index=True,use_container_width=True)
-    if rows:st.dataframe(rows,hide_index=True,use_container_width=True)
-    else:st.info("No published hydrology layers yet. Install the optional archived or synthetic data package, or acquire authorized provider data.")
+        _,m,_=source(mode)
+        for k in FIELDS:
+            if item:=m["layers"].get(k):rows.append({"Layer":k,"Archive":mode,"Kind":item["meta"]["kind"],"Source":item["meta"]["source"],"End UTC":item["meta"]["period_end"]})
+    if rows:st.dataframe(rows,hide_index=True,width="stretch")
     st.write("Provider contracts (availability requires actual acquisition/import):")
-    st.dataframe([{"Source":sid,"Class":kind,"Product":label,"Layer(s)":", ".join(mapping)} for sid,(label,url,kind,mapping) in SOURCES.items()],hide_index=True,use_container_width=True)
+    st.dataframe([{"Source":sid,"Class":kind,"Product":label,"Layer(s)":", ".join(mapping)} for sid,(label,url,kind,mapping) in SOURCES.items()],hide_index=True,width="stretch")
     st.caption("Data classes and source times differ by layer. Do not treat the archive as simultaneous or as a hazard warning.")
