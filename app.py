@@ -83,17 +83,19 @@ EXPECTED = (
     "154_OMNI_Data_Status.py",
 )
 
-# V1.0I (250–261) was not released in V1.0K.
+# V1.0I (250–261) was not released in the cumulative V1.0L package.
 
 EXPECTED_SEISMIC_IDS = (
     set(range(157, 250)) |
-    set(range(262, 282))
+    set(range(262, 292))
 )
 
 QUICK_IDS = (
     157, 158, 159, 160, 161,
     201, 262, 271, 272, 274,
-    279, 280, 281
+    279, 280, 281,
+    282, 283, 284, 285, 286,
+    287, 288, 289, 290, 291
 )
 
 SEISMIC_ASSETS = (
@@ -108,6 +110,17 @@ SEISMIC_ASSETS = (
     "live_engine/seismic_v10k/ui.py",
     "data/seismic_v10j/fixtures/reports.json",
     "data/seismic_v10k/latest/usgs_snapshot.json",
+    "live_engine/seismic_v10l/__init__.py",
+    "live_engine/seismic_v10l/terrain.py",
+    "live_engine/seismic_v10l/research.py",
+    "live_engine/seismic_v10l/graphics.py",
+    "live_engine/seismic_v10l/kml.py",
+    "live_engine/seismic_v10l/ui.py",
+    "data/seismic_v10l/fixtures/etopo_2022_region.csv",
+    "data/seismic_v10l/fixtures/terrain_provenance.json",
+    "data/seismic_v10l/fixtures/synthetic_gnss_enu.csv",
+    "google_earth/seismic_v10l/terrain_overlay.kmz",
+    "google_earth/seismic_v10l/regional_historical_depths.kml",
 )
 
 
@@ -146,13 +159,18 @@ def category(path):
 
     # Earthquake monitoring takes precedence.
 
-    if 157 <= n <= 281 or any(
+    if 157 <= n <= 291 or any(
         x in s for x in (
             "earthquake",
             "seismic",
             "seismometer",
             "seismogram",
             "tectonic",
+            "western_ghats",
+            "dharwar_craton",
+            "crustal_depth",
+            "geological_digital_twin",
+            "gnss_displacement",
         )
     ):
         return SEISMIC_GROUP
@@ -450,7 +468,7 @@ def home():
 
         st.caption(
             "Quick links to available "
-            "regional earthquake applications."
+            "regional earthquake applications, including V1.0L geology."
         )
 
         for number in QUICK_IDS:
@@ -560,7 +578,7 @@ def home():
         )
 
         st.write(
-            "V1.0K expected seismic page numbers:",
+            "V1.0L expected seismic page numbers:",
             len(EXPECTED_SEISMIC_IDS)
         )
 
