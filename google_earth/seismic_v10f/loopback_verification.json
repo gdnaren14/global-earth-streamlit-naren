@@ -1,0 +1,34 @@
+{
+  "remote_streamlit_read_path": "PASS",
+  "mode": "local_loopback_only",
+  "stations": 3,
+  "stored_snapshots": 5,
+  "duplicate_uploads": 3,
+  "cross_station_write_denied": true,
+  "reader_write_denied": true,
+  "old_rotated_token_denied": true,
+  "kml_placemarks": 3,
+  "steps": [
+    {
+      "station_id": "ANMO-REPLAY",
+      "snapshots": 1,
+      "latest_samples": 4800,
+      "duplicate_rejected": true,
+      "readback": "exact"
+    },
+    {
+      "station_id": "DEMO-HASSAN",
+      "snapshots": 2,
+      "latest_samples": 800,
+      "duplicate_rejected": true,
+      "readback": "exact"
+    },
+    {
+      "station_id": "DEMO-SAKLESHPUR",
+      "snapshots": 2,
+      "latest_samples": 800,
+      "duplicate_rejected": true,
+      "readback": "exact"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "stations": 5,
+  "picks": 10,
+  "historical_separate": 1,
+  "max_abs_pick_error_s": 0.035001277923583984,
+  "fit_rms_s": 0.009159131558174374,
+  "horizontal_error_m": 18.068410581148708,
+  "sta_lta_demo_candidates": 2
+}
