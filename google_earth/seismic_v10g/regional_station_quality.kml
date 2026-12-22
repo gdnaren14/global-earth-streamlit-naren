@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Seismic instrument quality — research / demonstration</name><description>As-of gateway UTC: 2025-01-01T00:05:00Z. Operator-declared locations and status only. Synthetic and historical are not live. Not an earthquake hazard map.</description><Style id="demo"><IconStyle><color>ffae6728</color><scale>1.05</scale></IconStyle></Style><Style id="review"><IconStyle><color>ff20a5ef</color><scale>1.05</scale></IconStyle></Style><Style id="recent"><IconStyle><color>ff53823c</color><scale>1.05</scale></IconStyle></Style><Placemark><name>IU.ANMO — historical replay (USA)</name><styleUrl>#demo</styleUrl><description>Source: historical_replay
+Basis: provider_metadata
+demonstration / historical
+Heartbeat: recent
+Sample freshness: recent
+Not verified ground motion.</description><Point><coordinates>-106.4572,34.94591,0</coordinates></Point></Placemark><Placemark><name>Chikkamagaluru — illustrative synthetic</name><styleUrl>#demo</styleUrl><description>Source: synthetic_acceleration
+Basis: illustrative_town_center
+demonstration / historical
+Heartbeat: stale
+Sample freshness: recent
+Not verified ground motion.</description><Point><coordinates>75.7754,13.3153,0</coordinates></Point></Placemark><Placemark><name>Hassan — illustrative synthetic</name><styleUrl>#demo</styleUrl><description>Source: synthetic_acceleration
+Basis: illustrative_town_center
+demonstration / historical
+Heartbeat: recent
+Sample freshness: recent
+Not verified ground motion.</description><Point><coordinates>76.0962,13.0072,0</coordinates></Point></Placemark><Placemark><name>Sakleshpur — illustrative synthetic</name><styleUrl>#demo</styleUrl><description>Source: synthetic_acceleration
+Basis: illustrative_town_center
+demonstration / historical
+Heartbeat: recent
+Sample freshness: recent
+Not verified ground motion.</description><Point><coordinates>75.787,12.943,0</coordinates></Point></Placemark></Document></kml>
