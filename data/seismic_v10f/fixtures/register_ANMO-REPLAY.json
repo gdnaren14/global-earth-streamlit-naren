@@ -1,0 +1,10 @@
+{
+  "station_id": "ANMO-REPLAY",
+  "label": "IU.ANMO \u2014 historical replay (USA)",
+  "lat": 34.94591,
+  "lon": -106.4572,
+  "stream_id": "IU.ANMO.00.BHZ",
+  "source_kind": "historical_replay",
+  "location_basis": "provider_metadata",
+  "publish_kml": true
+}

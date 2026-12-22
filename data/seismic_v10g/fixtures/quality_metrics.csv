@@ -1,0 +1,5 @@
+station_id,source_kind,windows,unique_samples,overlap_samples,missing_samples,conflict_ticks,coverage_pct,out_of_order_windows,heartbeat_status
+ANMO-REPLAY,historical_replay,1,4800,0,0,0,100.0,0,recent
+DEMO-CHIKKAMAGALURU,synthetic_acceleration,3,1180,100,20,0,98.3333,1,stale
+DEMO-HASSAN,synthetic_acceleration,2,800,400,0,0,100.0,0,recent
+DEMO-SAKLESHPUR,synthetic_acceleration,2,800,400,0,0,100.0,0,recent

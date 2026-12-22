@@ -1,0 +1,30 @@
+{
+  "mode": "local HTTP only",
+  "stations": 4,
+  "exact_readback_snapshots": 8,
+  "chikkamagaluru_synthetic": {
+    "missing_samples": 20,
+    "overlap_samples": 100,
+    "unique_samples": 1180,
+    "late_windows": 1
+  },
+  "remote_pages": [
+    228,
+    237
+  ],
+  "rtt_success": 3,
+  "retention_prune": {
+    "deleted": 4,
+    "logical_bytes_removed": 53555,
+    "remaining": 4,
+    "backup_verified": true
+  },
+  "restored_archive": {
+    "stations": 4,
+    "packets": 8,
+    "payload_bytes": 254537,
+    "integrity": "ok",
+    "payloads_checked": true,
+    "stations_disabled": true
+  }
+}

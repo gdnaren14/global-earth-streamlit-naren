@@ -1,0 +1,4 @@
+station_id,source_kind,location_basis,archive_count,sample_age_s,receipt_age_s,heartbeat_age_s
+ANMO-REPLAY,historical_replay,provider_metadata,1,130.00546216964722,22.0,12.0
+DEMO-HASSAN,synthetic_acceleration,illustrative_town_center,2,230.02500009536743,20.0,10.0
+DEMO-SAKLESHPUR,synthetic_acceleration,illustrative_town_center,2,230.02500009536743,21.0,11.0

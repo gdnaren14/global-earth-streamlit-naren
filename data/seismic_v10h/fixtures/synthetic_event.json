@@ -1,0 +1,274 @@
+{
+  "mode": "SYNTHETIC_ONLY",
+  "note": "Truth-guided picks from known synthetic arrival windows; not a blind detection benchmark.",
+  "truth": {
+    "lat": 13.12,
+    "lon": 75.91,
+    "origin_epoch": 1735689609.0,
+    "depth_km": 8.0,
+    "vp": 6.0,
+    "vs": 3.5
+  },
+  "arrivals": [
+    {
+      "station_id": "SYN-CHIKKAMAGALURU",
+      "phase": "P",
+      "truth_epoch": 1735689613.558508,
+      "pick_epoch": 1735689613.56,
+      "error_s": 0.0014920234680175781,
+      "distance_km": 26.154919717526024
+    },
+    {
+      "station_id": "SYN-CHIKKAMAGALURU",
+      "phase": "S",
+      "truth_epoch": 1735689616.8145852,
+      "pick_epoch": 1735689616.82,
+      "error_s": 0.005414724349975586,
+      "distance_km": 26.154919717526024
+    },
+    {
+      "station_id": "SYN-HASSAN",
+      "phase": "P",
+      "truth_epoch": 1735689613.1764433,
+      "pick_epoch": 1735689613.18,
+      "error_s": 0.0035567283630371094,
+      "distance_km": 23.747346334894317
+    },
+    {
+      "station_id": "SYN-HASSAN",
+      "phase": "S",
+      "truth_epoch": 1735689616.1596172,
+      "pick_epoch": 1735689616.17,
+      "error_s": 0.010382890701293945,
+      "distance_km": 23.747346334894317
+    },
+    {
+      "station_id": "SYN-SAKLESHPUR",
+      "phase": "P",
+      "truth_epoch": 1735689613.1792986,
+      "pick_epoch": 1735689613.19,
+      "error_s": 0.010701417922973633,
+      "distance_km": 23.76542278260386
+    },
+    {
+      "station_id": "SYN-SAKLESHPUR",
+      "phase": "S",
+      "truth_epoch": 1735689616.164512,
+      "pick_epoch": 1735689616.17,
+      "error_s": 0.005488157272338867,
+      "distance_km": 23.76542278260386
+    },
+    {
+      "station_id": "SYN-MUDIGERE",
+      "phase": "P",
+      "truth_epoch": 1735689613.9682567,
+      "pick_epoch": 1735689613.97,
+      "error_s": 0.001743316650390625,
+      "distance_km": 28.715999928690668
+    },
+    {
+      "station_id": "SYN-MUDIGERE",
+      "phase": "S",
+      "truth_epoch": 1735689617.5170114,
+      "pick_epoch": 1735689617.52,
+      "error_s": 0.002988576889038086,
+      "distance_km": 28.715999928690668
+    },
+    {
+      "station_id": "SYN-BELUR",
+      "phase": "P",
+      "truth_epoch": 1735689610.7295825,
+      "pick_epoch": 1735689610.74,
+      "error_s": 0.010417461395263672,
+      "distance_km": 6.610024216285493
+    },
+    {
+      "station_id": "SYN-BELUR",
+      "phase": "S",
+      "truth_epoch": 1735689611.9649987,
+      "pick_epoch": 1735689612.0,
+      "error_s": 0.035001277923583984,
+      "distance_km": 6.610024216285493
+    }
+  ],
+  "picks": [
+    {
+      "station_id": "SYN-CHIKKAMAGALURU",
+      "lat": 13.3153,
+      "lon": 75.7754,
+      "phase": "P",
+      "pick_epoch": 1735689613.56,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-CHIKKAMAGALURU",
+      "lat": 13.3153,
+      "lon": 75.7754,
+      "phase": "S",
+      "pick_epoch": 1735689616.82,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-HASSAN",
+      "lat": 13.0072,
+      "lon": 76.0962,
+      "phase": "P",
+      "pick_epoch": 1735689613.18,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-HASSAN",
+      "lat": 13.0072,
+      "lon": 76.0962,
+      "phase": "S",
+      "pick_epoch": 1735689616.17,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-SAKLESHPUR",
+      "lat": 12.943,
+      "lon": 75.787,
+      "phase": "P",
+      "pick_epoch": 1735689613.19,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-SAKLESHPUR",
+      "lat": 12.943,
+      "lon": 75.787,
+      "phase": "S",
+      "pick_epoch": 1735689616.17,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-MUDIGERE",
+      "lat": 13.1335,
+      "lon": 75.6452,
+      "phase": "P",
+      "pick_epoch": 1735689613.97,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-MUDIGERE",
+      "lat": 13.1335,
+      "lon": 75.6452,
+      "phase": "S",
+      "pick_epoch": 1735689617.52,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-BELUR",
+      "lat": 13.1635,
+      "lon": 75.8684,
+      "phase": "P",
+      "pick_epoch": 1735689610.74,
+      "uncertainty_s": 0.08
+    },
+    {
+      "station_id": "SYN-BELUR",
+      "lat": 13.1635,
+      "lon": 75.8684,
+      "phase": "S",
+      "pick_epoch": 1735689612.0,
+      "uncertainty_s": 0.08
+    }
+  ],
+  "fit": {
+    "lat": 13.119854922062066,
+    "lon": 75.90992485142925,
+    "origin_epoch": 1735689609.0093086,
+    "fixed_depth_km": 8.0,
+    "vp": 6.0,
+    "vs": 3.5,
+    "rms_residual_s": 0.009159131558174374,
+    "weighted_rms": 0.11448914447717967,
+    "condition": 9.097880119136805,
+    "boundary": false,
+    "multi_start_ambiguity": false,
+    "review_required": false,
+    "station_count": 5,
+    "pick_count": 10,
+    "residuals": [
+      {
+        "station_id": "SYN-CHIKKAMAGALURU",
+        "phase": "P",
+        "observed_epoch": 1735689613.56,
+        "predicted_epoch": 1735689613.5692291,
+        "residual_s": -0.009229199361589835,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-CHIKKAMAGALURU",
+        "phase": "S",
+        "observed_epoch": 1735689616.82,
+        "predicted_epoch": 1735689616.8263154,
+        "residual_s": -0.006315393099401767,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-HASSAN",
+        "phase": "P",
+        "observed_epoch": 1735689613.18,
+        "predicted_epoch": 1735689613.1854987,
+        "residual_s": -0.005498587592086324,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-HASSAN",
+        "phase": "S",
+        "observed_epoch": 1735689616.17,
+        "predicted_epoch": 1735689616.1684916,
+        "residual_s": 0.0015084433091896443,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-SAKLESHPUR",
+        "phase": "P",
+        "observed_epoch": 1735689613.19,
+        "predicted_epoch": 1735689613.1857765,
+        "residual_s": 0.00422365574881578,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-SAKLESHPUR",
+        "phase": "S",
+        "observed_epoch": 1735689616.17,
+        "predicted_epoch": 1735689616.1689677,
+        "residual_s": 0.0010323053851530872,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-MUDIGERE",
+        "phase": "P",
+        "observed_epoch": 1735689613.97,
+        "predicted_epoch": 1735689613.9763963,
+        "residual_s": -0.006396391745517427,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-MUDIGERE",
+        "phase": "S",
+        "observed_epoch": 1735689617.52,
+        "predicted_epoch": 1735689617.5243163,
+        "residual_s": -0.004316393783599715,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-BELUR",
+        "phase": "P",
+        "observed_epoch": 1735689610.74,
+        "predicted_epoch": 1735689610.739558,
+        "residual_s": 0.00044203253176711144,
+        "declared_uncertainty_s": 0.08
+      },
+      {
+        "station_id": "SYN-BELUR",
+        "phase": "S",
+        "observed_epoch": 1735689612.0,
+        "predicted_epoch": 1735689611.9754505,
+        "residual_s": 0.02454952817692324,
+        "declared_uncertainty_s": 0.08
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+station_id,latitude,longitude,event_id,window_start_utc,window_end_utc,component,pga_m_s2,pgv_m_s,source
+DEMO_A,13.18,75.61,SIMULATION,2025-01-01T00:00:00Z,2025-01-01T00:01:00Z,E,0.06,0.007,synthetic illustration
+DEMO_B,13.02,75.88,SIMULATION,2025-01-01T00:00:00Z,2025-01-01T00:01:00Z,E,0.035,0.004,synthetic illustration
+DEMO_C,13.25,76.02,SIMULATION,2025-01-01T00:00:00Z,2025-01-01T00:01:00Z,E,0.022,0.002,synthetic illustration

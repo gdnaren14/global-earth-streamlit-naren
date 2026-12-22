@@ -1,0 +1,10 @@
+{
+  "station_id": "DEMO-SAKLESHPUR",
+  "label": "Sakleshpur \u2014 illustrative synthetic",
+  "lat": 12.943,
+  "lon": 75.787,
+  "stream_id": "XX.SAK01.00.HNZ",
+  "source_kind": "synthetic_acceleration",
+  "location_basis": "illustrative_town_center",
+  "publish_kml": true
+}

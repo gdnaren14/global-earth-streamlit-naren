@@ -1,0 +1,1 @@
+All fixtures here are synthetic and for demonstration/testing only, not real observations. Source snapshots under snapshots/ are separate, time-stamped retrieved reports; not a complete or live catalogue.

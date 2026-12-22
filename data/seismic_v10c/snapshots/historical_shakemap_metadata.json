@@ -1,0 +1,13 @@
+{
+  "event_id": "nc21350824",
+  "event_title": "M 4.3 - 4 km SSE of San Juan Bautista, California",
+  "provider": "USGS ComCat ShakeMap",
+  "product_source": "nc",
+  "product_code": "nc21350824",
+  "updated_utc": "2017-03-17T17:50:28.382000Z",
+  "grid_url": "https://earthquake.usgs.gov/product/shakemap/nc21350824/nc/1489773028382/download/grid.xml.zip",
+  "format": "download/grid.xml.zip",
+  "retrieved_utc": "2026-12-22T04:22:22.573909Z",
+  "coverage": "Historical demonstration; not the Karnataka event",
+  "grid_node_count": 60501
+}

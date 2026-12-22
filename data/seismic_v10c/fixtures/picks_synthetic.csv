@@ -1,0 +1,7 @@
+station_id,latitude,longitude,phase,arrival_utc,source
+DEMO_A,13.18,75.61,P,2025-01-01T00:00:04Z,synthetic illustration
+DEMO_B,13.02,75.88,P,2025-01-01T00:00:07Z,synthetic illustration
+DEMO_C,13.25,76.02,P,2025-01-01T00:00:10Z,synthetic illustration
+DEMO_A,13.18,75.61,S,2025-01-01T00:00:15Z,synthetic illustration
+DEMO_B,13.02,75.88,S,2025-01-01T00:00:18Z,synthetic illustration
+DEMO_C,13.25,76.02,S,2025-01-01T00:00:21Z,synthetic illustration

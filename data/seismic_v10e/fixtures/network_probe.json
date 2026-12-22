@@ -1,0 +1,8 @@
+{
+  "host": "rtserve.earthscope.org",
+  "port": 18000,
+  "result": "DNS resolution failed in execution environment",
+  "error": "gaierror: [Errno -3] Temporary failure in name resolution",
+  "recorded_utc": "2026-12-22T04:42:55.510312+00:00",
+  "live_capture_verified": false
+}

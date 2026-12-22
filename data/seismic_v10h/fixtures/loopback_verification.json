@@ -1,0 +1,54 @@
+{
+  "mode": "localhost HTTP controlled demonstration only",
+  "stations": 6,
+  "exact_readback_snapshots": 6,
+  "remote_pages": [
+    238,
+    249
+  ],
+  "filter_and_trigger_roundtrip": "PASS",
+  "records": [
+    {
+      "station_id": "ANMO-REPLAY",
+      "source_kind": "historical_replay",
+      "samples": 4800,
+      "exact_waveform": true,
+      "trigger_candidates": 0
+    },
+    {
+      "station_id": "SYN-BELUR",
+      "source_kind": "synthetic_acceleration",
+      "samples": 4500,
+      "exact_waveform": true,
+      "trigger_candidates": 2
+    },
+    {
+      "station_id": "SYN-CHIKKAMAGALURU",
+      "source_kind": "synthetic_acceleration",
+      "samples": 4500,
+      "exact_waveform": true,
+      "trigger_candidates": 2
+    },
+    {
+      "station_id": "SYN-HASSAN",
+      "source_kind": "synthetic_acceleration",
+      "samples": 4500,
+      "exact_waveform": true,
+      "trigger_candidates": 2
+    },
+    {
+      "station_id": "SYN-MUDIGERE",
+      "source_kind": "synthetic_acceleration",
+      "samples": 4500,
+      "exact_waveform": true,
+      "trigger_candidates": 2
+    },
+    {
+      "station_id": "SYN-SAKLESHPUR",
+      "source_kind": "synthetic_acceleration",
+      "samples": 4500,
+      "exact_waveform": true,
+      "trigger_candidates": 2
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "station_id": "DEMO-HASSAN",
+  "label": "Hassan \u2014 illustrative synthetic",
+  "lat": 13.0072,
+  "lon": 76.0962,
+  "stream_id": "XX.HAS01.00.HNZ",
+  "source_kind": "synthetic_acceleration",
+  "location_basis": "illustrative_town_center",
+  "publish_kml": true
+}

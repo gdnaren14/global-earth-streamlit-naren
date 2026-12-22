@@ -1,0 +1,4 @@
+station_id,stream_id,instrument_id,calibrated_utc,valid_until_utc,input_units,output_units,method,evidence_ref
+DEMO-CHIKKAMAGALURU,XX.CKG01.00.HNZ,DEMO-INSTR-0,2024-12-31T00:05:00Z,2025-01-02T00:05:00Z,counts,m/s²,Synthetic example; no physical calibration,SYNTHETIC-CERT-0
+DEMO-HASSAN,XX.HAS01.00.HNZ,DEMO-INSTR-1,2024-12-31T00:05:00Z,2025-01-01T00:03:20Z,counts,m/s²,Synthetic example; no physical calibration,SYNTHETIC-CERT-1
+DEMO-SAKLESHPUR,XX.SAK01.00.HNZ,DEMO-INSTR-2,2024-12-31T00:05:00Z,2025-01-02T00:05:00Z,counts,m/s²,Synthetic example; no physical calibration,SYNTHETIC-CERT-2

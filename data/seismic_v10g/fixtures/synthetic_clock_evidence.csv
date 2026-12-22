@@ -1,0 +1,4 @@
+station_id,measured_utc,source,offset_ms,uncertainty_ms,lock_status,evidence_ref
+DEMO-CHIKKAMAGALURU,2025-01-01T00:04:00Z,GPS,0.5,0.2,locked,SYNTHETIC-0
+DEMO-HASSAN,2025-01-01T00:04:00Z,NTP,12,1,locked,SYNTHETIC-1
+DEMO-SAKLESHPUR,2024-12-31T22:05:00Z,GPS,2,1,unknown,SYNTHETIC-2
