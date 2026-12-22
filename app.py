@@ -1,21 +1,28 @@
+"""Global Earth Digital Twin — grouped, automatic Streamlit navigation."""
 
-"""Global Earth Digital Twin — automatic, grouped Streamlit navigation."""
 from collections import Counter
 from pathlib import Path
 import re
-
 import streamlit as st
 
 st.set_page_config(
     page_title="Global Earth Digital Twin",
     page_icon="🌍",
     layout="wide",
+    initial_sidebar_state="expanded",
 )
 
 BASE = Path(__file__).resolve().parent
 PAGES = BASE / "pages"
 
+SEISMIC_GROUP = "Earthquake & Seismic Monitoring"
+
+# ---------------------------------------------
+# Scientific application groups
+# ---------------------------------------------
+
 GROUP_ORDER = [
+    SEISMIC_GROUP,
     "Scientific Applications",
     "Live Weather & Atmosphere",
     "Rainfall, Monsoon & Hydrology",
@@ -32,8 +39,6 @@ GROUP_ORDER = [
     "Other Scientific Applications",
 ]
 
-# Known page filenames for the home diagnostics. Discovery is not limited
-# to this list. Missing files are reported but never registered.
 EXPECTED = (
     "01_Atmospheric_Circulation.py",
     "02_Astronomical_Models.py",
@@ -78,193 +83,659 @@ EXPECTED = (
     "154_OMNI_Data_Status.py",
 )
 
+# V1.0I (250–261) was not released in V1.0K.
+
+EXPECTED_SEISMIC_IDS = (
+    set(range(157, 250)) |
+    set(range(262, 282))
+)
+
+QUICK_IDS = (
+    157, 158, 159, 160, 161,
+    201, 262, 271, 272, 274,
+    279, 280, 281
+)
+
+SEISMIC_ASSETS = (
+    "data/seismic/assets/PB2002_boundaries.geojson",
+    "data/seismic/assets/PB2002_ATTRIBUTION.md",
+    "data/seismic/assets/PB2002_LICENSE.md",
+    "data/seismic/assets/intraplate_cross_section.png",
+    "data/seismic/assets/south_asia_plate_boundaries.png",
+    "data/seismic/assets/tectonic_context.png",
+    "live_engine/seismic_v10a/ui.py",
+    "live_engine/seismic_v10j/ui.py",
+    "live_engine/seismic_v10k/ui.py",
+    "data/seismic_v10j/fixtures/reports.json",
+    "data/seismic_v10k/latest/usgs_snapshot.json",
+)
+
+
+# ---------------------------------------------
+# Page identification
+# ---------------------------------------------
 
 def page_number(path):
-    match = re.match(r"^(\d+)[_ .-]", path.stem)
+
+    match = re.match(
+        r"^(\d+)[_ .-]",
+        path.stem
+    )
+
     return int(match.group(1)) if match else 99999
 
 
 def page_name(path):
-    return re.sub(r"^\d+[_ .-]+", "", path.stem)
 
+    return re.sub(
+        r"^\d+[_ .-]+",
+        "",
+        path.stem
+    )
+
+
+# ---------------------------------------------
+# Category selection
+# ---------------------------------------------
 
 def category(path):
+
     n = page_number(path)
+
     s = page_name(path).lower().replace("-", "_")
-    # Explicit mission/category names take precedence over numbered ranges.
+
+    # Earthquake monitoring takes precedence.
+
+    if 157 <= n <= 281 or any(
+        x in s for x in (
+            "earthquake",
+            "seismic",
+            "seismometer",
+            "seismogram",
+            "tectonic",
+        )
+    ):
+        return SEISMIC_GROUP
+
     if "omni" in s:
         return "NASA OMNI Space Weather"
+
     if "radlab" in s:
         return "NASA RadLab"
-    if 136 <= n <= 144 or any(x in s for x in (
-        "space_radiation", "solar_proton", "solar_electron",
-        "radiation_belt", "cosmic_ray", "south_atlantic_anomaly",
-    )):
+
+    if 136 <= n <= 144 or any(
+        x in s for x in (
+            "space_radiation",
+            "solar_proton",
+            "solar_electron",
+            "radiation_belt",
+            "cosmic_ray",
+            "south_atlantic_anomaly",
+        )
+    ):
         return "Space Radiation"
+
     if "google_earth" in s:
         return "Google Earth Pro"
+
     if "landfall" in s:
         return "Cyclones, Storms & Landfall"
-    if 74 <= n <= 90 or any(x in s for x in (
-        "satellite", "sentinel", "modis", "viirs", "landsat",
-    )):
+
+    if 74 <= n <= 90 or any(
+        x in s for x in (
+            "satellite",
+            "sentinel",
+            "modis",
+            "viirs",
+            "landsat",
+        )
+    ):
         return "Satellite & Earth Observation"
-    if 60 <= n <= 73 or any(x in s for x in (
-        "rainfall", "precipitation", "monsoon", "hydrolog",
-        "flood", "river", "drought", "runoff", "soil_moisture",
-        "groundwater", "evapotranspiration",
-    )):
+
+    if 60 <= n <= 73 or any(
+        x in s for x in (
+            "rainfall",
+            "precipitation",
+            "monsoon",
+            "hydrolog",
+            "flood",
+            "river",
+            "drought",
+            "runoff",
+            "soil_moisture",
+            "groundwater",
+            "evapotranspiration",
+        )
+    ):
         return "Rainfall, Monsoon & Hydrology"
-    if any(x in s for x in ("cyclone", "storm", "hurricane", "typhoon")):
+
+    if any(
+        x in s for x in (
+            "cyclone",
+            "storm",
+            "hurricane",
+            "typhoon"
+        )
+    ):
         return "Cyclones, Storms & Landfall"
-    if 53 <= n <= 59 or any(x in s for x in ("timeline", "playback")):
+
+    if 53 <= n <= 59 or any(
+        x in s for x in (
+            "timeline",
+            "playback"
+        )
+    ):
         return "Forecasts & Historical Timelines"
-    if 26 <= n <= 28 or 34 <= n <= 40 or any(x in s for x in (
-        "air_quality", "pm25", "pm10", "aerosol", "atmospheric_composition",
-    )):
+
+    if 26 <= n <= 28 or 34 <= n <= 40 or any(
+        x in s for x in (
+            "air_quality",
+            "pm25",
+            "pm10",
+            "aerosol",
+            "atmospheric_composition",
+        )
+    ):
         return "Air Quality & Atmospheric Composition"
-    if 41 <= n <= 52 or n in (24, 29) or any(x in s for x in (
-        "ocean", "marine", "wave", "swell", "salinity", "sea_surface",
-    )):
+
+    if 41 <= n <= 52 or n in (24, 29) or any(
+        x in s for x in (
+            "ocean",
+            "marine",
+            "wave",
+            "swell",
+            "salinity",
+            "sea_surface",
+        )
+    ):
         return "Ocean & Marine"
-    if 91 <= n <= 106 or any(x in s for x in (
-        "earthquake", "tectonic", "volcano", "tsunami", "geomagnetic",
-        "magnetic_field", "geophys", "seismic", "ionospheric",
-    )):
+
+    if 91 <= n <= 106 or any(
+        x in s for x in (
+            "volcano",
+            "tsunami",
+            "geomagnetic",
+            "magnetic_field",
+            "geophys",
+            "ionospheric",
+        )
+    ):
         return "Geophysics & Natural Hazards"
-    if n <= 21 or any(x in s for x in (
-        "astronom", "earth_rotation", "earth_orbit", "lunar_orbit",
-    )):
+
+    if n <= 21 or any(
+        x in s for x in (
+            "astronom",
+            "earth_rotation",
+            "earth_orbit",
+            "lunar_orbit",
+        )
+    ):
         return "Scientific Applications"
-    if 22 <= n <= 33 or any(x in s for x in (
-        "wind", "weather", "atmospher", "temperature", "cloud", "pressure",
-    )):
+
+    if 22 <= n <= 33 or any(
+        x in s for x in (
+            "wind",
+            "weather",
+            "atmospher",
+            "temperature",
+            "cloud",
+            "pressure",
+        )
+    ):
         return "Live Weather & Atmosphere"
+
     return "Other Scientific Applications"
 
 
+# ---------------------------------------------
+# Discover valid Python pages
+# ---------------------------------------------
+
 def discover_pages():
-    """Read only nonempty, syntactically valid page scripts; do not execute them."""
-    available, skipped = [], []
-    for path in sorted(PAGES.glob("*.py"),
-                       key=lambda p: (page_number(p), p.name.casefold(), p.name)):
-        if path.name.startswith(("_", "test_")) or not path.is_file():
+
+    available = []
+    skipped = []
+
+    for path in sorted(
+        PAGES.glob("*.py"),
+        key=lambda p: (
+            page_number(p),
+            p.name.casefold(),
+            p.name
+        ),
+    ):
+
+        if (
+            path.name.startswith(("_", ".", "test_"))
+            or not path.is_file()
+        ):
             continue
+
         try:
+
             source = path.read_bytes()
+
             if not source.strip():
                 raise ValueError("Empty file")
-            compile(source, str(path), "exec")  # syntax check, not execution
+
+            compile(source, str(path), "exec")
+
             available.append(path)
+
         except (OSError, ValueError, SyntaxError) as exc:
-            skipped.append((path.name, str(exc)))
+
+            skipped.append(
+                (path.name, str(exc))
+            )
+
     return available, skipped
 
 
+# ---------------------------------------------
+# Build navigation catalogue
+# ---------------------------------------------
+
 def build_catalog(paths):
-    """Unique routes even if different files have identical titles or IDs."""
-    labels = [page_name(p).replace("_", " ").strip() or p.stem for p in paths]
-    label_counts = Counter(label.casefold() for label in labels)
+
+    labels = [
+        page_name(p).replace("_", " ").strip()
+        or p.stem
+        for p in paths
+    ]
+
+    label_counts = Counter(
+        label.casefold()
+        for label in labels
+    )
+
     used_routes = {"home"}
+
     entries = []
+
     for path, label in zip(paths, labels):
-        # Preserve the standard inferred filename-slug where possible.
-        route = re.sub(r"[^A-Za-z0-9_-]+", "_", page_name(path)).strip("_-")
-        route = route or "page"
-        candidate, suffix = route, 2
+
+        route = re.sub(
+            r"[^A-Za-z0-9_-]+",
+            "_",
+            page_name(path)
+        ).strip("_-") or "page"
+
+        candidate = route
+        suffix = 2
+
         while candidate.casefold() in used_routes:
+
             candidate = f"{route}_{suffix}"
+
             suffix += 1
+
         used_routes.add(candidate.casefold())
+
         if label_counts[label.casefold()] > 1:
+
             label = f"{label} ({path.stem})"
+
         entries.append({
+
             "file": path.name,
+
+            "number": page_number(path),
+
             "title": label,
+
             "group": category(path),
+
             "page": st.Page(
-                str(path.relative_to(BASE)),
+                path.relative_to(BASE).as_posix(),
                 title=label,
                 url_path=candidate,
             ),
+
         })
+
     return entries
 
 
+# ---------------------------------------------
+# Home page
+# ---------------------------------------------
+
 def home():
+
     st.title("🌍 Global Earth Digital Twin")
-    st.write("Scientific simulation and visualization")
-    st.success("Streamlit application is running.")
-    st.metric("Registered scientific pages", len(CATALOG))
+
+    st.write(
+        "Scientific simulation and visualization"
+    )
+
+    st.success(
+        "Streamlit application is running."
+    )
+
+    seismic = [
+        e for e in CATALOG
+        if e["group"] == SEISMIC_GROUP
+    ]
+
+    c1, c2 = st.columns(2)
+
+    c1.metric(
+        "Registered scientific pages",
+        len(CATALOG)
+    )
+
+    c2.metric(
+        "Registered seismic pages",
+        len(seismic)
+    )
+
+    # -----------------------------------------
+    # Earthquake quick access
+    # -----------------------------------------
+
+    st.subheader(
+        "Earthquake & Seismic Monitoring"
+    )
+
+    if not seismic:
+
+        st.warning(
+            "No seismic scripts found. "
+            "Upload the seismic pages and "
+            "their matching live_engine "
+            "and data folders."
+        )
+
+    else:
+
+        st.caption(
+            "Quick links to available "
+            "regional earthquake applications."
+        )
+
+        for number in QUICK_IDS:
+
+            for entry in seismic:
+
+                if entry["number"] == number:
+
+                    st.page_link(
+                        entry["page"],
+                        label=entry["title"]
+                    )
+
+    st.caption(
+        "A blank provider catalogue is not "
+        "proof that no earthquakes occurred."
+    )
+
+    # -----------------------------------------
+    # Search scientific applications
+    # -----------------------------------------
 
     search = st.text_input(
+
         "Find an application",
-        placeholder="Rainfall, landfall, satellite, wind, OMNI...",
+
+        placeholder=(
+            "Earthquake, Hassan, rainfall, "
+            "satellite, wind, OMNI..."
+        ),
+
     ).strip().casefold()
 
     st.subheader("Scientific applications")
-    shown = 0
-    for group in GROUP_ORDER:
-        matches = [
-            e for e in CATALOG
-            if e["group"] == group
-            and (not search or search in
-                 f"{e['title']} {e['file']} {group}".casefold())
-        ]
-        if not matches:
-            continue
-        shown += len(matches)
-        with st.expander(f"{group} ({len(matches)})", expanded=bool(search)):
-            for entry in matches:
-                st.page_link(entry["page"], label=entry["title"])
-    if shown == 0:
-        st.info("No registered page matches your search.")
 
-    if not any("landfall" in e["file"].casefold() for e in CATALOG):
+    shown = 0
+
+    for group in GROUP_ORDER:
+
+        matches = [
+
+            e for e in CATALOG
+
+            if e["group"] == group
+
+            and (
+                not search
+
+                or search in (
+                    f"{e['title']} "
+                    f"{e['file']} {group}"
+                ).casefold()
+            )
+
+        ]
+
+        if matches:
+
+            shown += len(matches)
+
+            with st.expander(
+
+                f"{group} ({len(matches)})",
+
+                expanded=bool(search)
+
+            ):
+
+                for entry in matches:
+
+                    st.page_link(
+                        entry["page"],
+                        label=entry["title"]
+                    )
+
+    if shown == 0:
+
         st.info(
-            "No dedicated Landfall page was discovered. Open the Global Storm "
-            "Cyclone Monitor if installed, or upload your landfall page to pages/."
+            "No registered page matches your search."
         )
 
-    with st.expander("Application diagnostics"):
-        present = {e["file"] for e in CATALOG}
-        missing = [name for name in EXPECTED if name not in present]
-        st.write(f"Valid pages: {len(CATALOG)}")
-        st.write(f"Known optional/expected pages not registered: {len(missing)}")
-        if missing:
-            st.caption("These files must be uploaded to pages/ if you want them.")
-            st.code("\n".join(missing), language="text")
-        for name, reason in SKIPPED:
-            st.warning(f"{name}: {reason}")
+    if not any(
+        "landfall" in e["file"].casefold()
+        for e in CATALOG
+    ):
+
+        st.info(
+            "No dedicated Landfall page was "
+            "discovered. Upload it if required."
+        )
+
+    # -----------------------------------------
+    # Seismic installation diagnostics
+    # -----------------------------------------
+
+    with st.expander(
+        "Seismic installation diagnostics"
+    ):
+
+        ids = {
+            e["number"]
+            for e in seismic
+        }
+
+        missing_ids = sorted(
+            EXPECTED_SEISMIC_IDS - ids
+        )
+
+        st.write(
+            "V1.0K expected seismic page numbers:",
+            len(EXPECTED_SEISMIC_IDS)
+        )
+
+        st.write(
+            "Missing expected seismic page numbers:",
+            len(missing_ids)
+        )
+
+        if missing_ids:
+
+            st.code(
+                ", ".join(map(str, missing_ids)),
+                language="text"
+            )
+
+        st.dataframe([
+
+            {
+
+                "File": name,
+
+                "Status": "Available"
+
+                if (
+                    (BASE / name).is_file()
+                    and
+                    (BASE / name).stat().st_size > 0
+                )
+
+                else "Missing or empty",
+
+            }
+
+            for name in SEISMIC_ASSETS
+
+        ], hide_index=True)
+
         st.caption(
-            "File and syntax checks do not verify dependencies, data providers, "
+            "Files are checked for presence only; "
+            "this does not verify live observations."
+        )
+
+    # -----------------------------------------
+    # Application diagnostics
+    # -----------------------------------------
+
+    with st.expander(
+        "Application diagnostics"
+    ):
+
+        present = {
+            e["file"]
+            for e in CATALOG
+        }
+
+        missing = [
+            name for name in EXPECTED
+            if name not in present
+        ]
+
+        st.write(
+            f"Valid pages: {len(CATALOG)}"
+        )
+
+        st.write(
+            "Known optional/expected pages "
+            f"not registered: {len(missing)}"
+        )
+
+        if missing:
+
+            st.code(
+                "\n".join(missing),
+                language="text"
+            )
+
+        for name, reason in SKIPPED:
+
+            st.warning(
+                f"{name}: {reason}"
+            )
+
+        st.caption(
+            "File and syntax checks do not "
+            "verify dependencies, data providers, "
             "or individual page runtime behavior."
         )
 
-    with st.expander("Scientific libraries"):
-        for filename in ("earth_models.py", "lunar_models.py"):
+    # -----------------------------------------
+    # Scientific libraries
+    # -----------------------------------------
+
+    with st.expander(
+        "Scientific libraries"
+    ):
+
+        for filename in (
+            "earth_models.py",
+            "lunar_models.py"
+        ):
+
             path = BASE / filename
+
             if path.is_file():
-                st.write(f"{filename}: {path.stat().st_size} bytes")
+
+                st.write(
+                    f"{filename}: "
+                    f"{path.stat().st_size} bytes"
+                )
+
             else:
-                st.warning(f"Missing optional library: {filename}")
+
+                st.warning(
+                    f"Missing optional library: {filename}"
+                )
+
+    # -----------------------------------------
+    # Google Earth Pro
+    # -----------------------------------------
 
     st.subheader("Google Earth Pro")
-    st.write("Open the Google Earth Pro page to download available KML/KMZ files.")
 
+    st.write(
+        "Open the Google Earth Pro page "
+        "to download available KML/KMZ files."
+    )
+
+
+# ---------------------------------------------
+# Discover and register scientific pages
+# ---------------------------------------------
 
 VALID, SKIPPED = discover_pages()
+
 CATALOG = build_catalog(VALID)
 
 navigation_groups = {
-    "Main": [st.Page(home, title="Home", icon="🏠", default=True)]
+
+    "Main": [
+
+        st.Page(
+            home,
+            title="Home",
+            icon="🏠",
+            default=True
+        )
+
+    ]
+
 }
+
 for group in GROUP_ORDER:
-    registered = [e["page"] for e in CATALOG if e["group"] == group]
+
+    registered = [
+
+        e["page"]
+
+        for e in CATALOG
+
+        if e["group"] == group
+
+    ]
+
     if registered:
+
         navigation_groups[group] = registered
 
-navigation = st.navigation(navigation_groups)
+
+# ---------------------------------------------
+# Run Streamlit navigation
+# ---------------------------------------------
+
+navigation = st.navigation(
+    navigation_groups,
+    position="sidebar"
+)
+
 navigation.run()
-
-
