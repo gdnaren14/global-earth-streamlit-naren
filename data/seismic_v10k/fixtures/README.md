@@ -1,0 +1,1 @@
+No fabricated regional readings are bundled. The new pages reuse data/seismic_v10d/snapshots/anmo_historical.mseed, anmo_station.xml, waveform_reference.json (unrelated historical EarthScope example) and usgs_regional.json (prior USGS archive). User case references V1.0J fixtures. Public latest query is stored in data/seismic_v10k/latest/usgs_snapshot.json.

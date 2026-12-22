@@ -1,0 +1,25 @@
+{
+  "schema": "seismic-v10k-usgs-1",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+  "params": {
+    "format": "geojson",
+    "eventtype": "earthquake",
+    "minlatitude": 8,
+    "maxlatitude": 19,
+    "minlongitude": 72,
+    "maxlongitude": 81,
+    "starttime": "2026-11-22T05:58:28Z",
+    "endtime": "2026-12-22T05:58:28Z",
+    "minmagnitude": 0,
+    "limit": 2000,
+    "orderby": "time",
+    "nodata": 204
+  },
+  "http_status": 200,
+  "retrieved_utc": "2026-12-22T05:58:33.089353Z",
+  "provider_generated_utc": "2026-12-22T05:58:32Z",
+  "raw_sha256": "e3696c2887382d0d653951616f8a0fe9072970bb8391676abbc8c95a529c9f9b",
+  "raw_base64": "eyJ0eXBlIjoiRmVhdHVyZUNvbGxlY3Rpb24iLCJtZXRhZGF0YSI6eyJnZW5lcmF0ZWQiOjE3OTc5MTkxMTIwMDAsInVybCI6Imh0dHBzOi8vZWFydGhxdWFrZS51c2dzLmdvdi9mZHNud3MvZXZlbnQvMS9xdWVyeT9mb3JtYXQ9Z2VvanNvbiZldmVudHR5cGU9ZWFydGhxdWFrZSZtaW5sYXRpdHVkZT04Jm1heGxhdGl0dWRlPTE5Jm1pbmxvbmdpdHVkZT03MiZtYXhsb25naXR1ZGU9ODEmc3RhcnR0aW1lPTIwMjYtMTEtMjJUMDUlM0E1OCUzQTI4WiZlbmR0aW1lPTIwMjYtMTItMjJUMDUlM0E1OCUzQTI4WiZtaW5tYWduaXR1ZGU9MCZsaW1pdD0yMDAwJm9yZGVyYnk9dGltZSZub2RhdGE9MjA0IiwidGl0bGUiOiJVU0dTIEVhcnRocXVha2VzIiwic3RhdHVzIjoyMDAsImFwaSI6IjIuOC40IiwibGltaXQiOjIwMDAsIm9mZnNldCI6MX0sImZlYXR1cmVzIjpbXX0=",
+  "truncated_or_at_limit": false,
+  "events": []
+}
