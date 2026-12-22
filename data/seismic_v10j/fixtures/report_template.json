@@ -1,0 +1,18 @@
+[
+  {
+    "report_id": "EXAMPLE-ONLY",
+    "source": "Example template; replace with authorized provenance",
+    "source_kind": "synthetic",
+    "source_url": "",
+    "region": "Fictional template",
+    "origin_utc": "2025-01-01T00:00:00Z",
+    "latitude": 0,
+    "longitude": 0,
+    "magnitude": 0,
+    "magnitude_type": "unspecified",
+    "depth_km": 0,
+    "review_status": "not specified",
+    "reported_type": "not specified",
+    "notes": "Example only. Replace all fields; no real event claim."
+  }
+]

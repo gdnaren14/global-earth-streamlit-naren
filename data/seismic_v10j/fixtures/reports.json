@@ -1,0 +1,34 @@
+[
+  {
+    "report_id": "USER-20261222-01",
+    "source": "User-supplied reviewed bulletin (agency not independently verified)",
+    "source_kind": "user_bulletin",
+    "source_url": "",
+    "region": "Dakshina Kannada, Karnataka",
+    "origin_utc": "2026-12-22T01:50:21Z",
+    "latitude": 12.926,
+    "longitude": 75.550,
+    "magnitude": 4.0,
+    "magnitude_type": "unspecified",
+    "depth_km": 5.0,
+    "review_status": "Reviewed",
+    "reported_type": "not specified",
+    "notes": "Transcribed verbatim values from user message. The title and Reviewed label do not independently establish physical source type."
+  },
+  {
+    "report_id": "MEDIA-20261222-01",
+    "source": "Times of India (earlier media report attributed to KSNDMC)",
+    "source_kind": "media_attribution",
+    "source_url": "https://timesofindia.indiatimes.com/city/bengaluru/karnatakas-dakshina-kannada-hit-by-4-0-magnitude-earthquake-days-after-tremors-in-ladakh-and-manipur/articleshow/136937617.cms",
+    "region": "Dakshina Kannada, Karnataka",
+    "origin_utc": "2026-12-22T01:50:33Z",
+    "latitude": 12.926,
+    "longitude": 75.550,
+    "magnitude": 3.9,
+    "magnitude_type": "unspecified",
+    "depth_km": 5.0,
+    "review_status": "not specified",
+    "reported_type": "earthquake",
+    "notes": "Earlier reported values from conversation; media attribution only, not an official primary bulletin."
+  }
+]
