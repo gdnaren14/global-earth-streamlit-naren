@@ -87,7 +87,8 @@ EXPECTED = (
 
 EXPECTED_SEISMIC_IDS = (
     set(range(157, 250)) |
-    set(range(262, 292))
+    set(range(262, 292)) |
+    set(range(310, 325))
 )
 
 QUICK_IDS = (
@@ -95,7 +96,8 @@ QUICK_IDS = (
     201, 262, 271, 272, 274,
     279, 280, 281,
     282, 283, 284, 285, 286,
-    287, 288, 289, 290, 291
+    287, 288, 289, 290, 291,
+    *range(310, 325)
 )
 
 SEISMIC_ASSETS = (
@@ -121,6 +123,15 @@ SEISMIC_ASSETS = (
     "data/seismic_v10l/fixtures/synthetic_gnss_enu.csv",
     "google_earth/seismic_v10l/terrain_overlay.kmz",
     "google_earth/seismic_v10l/regional_historical_depths.kml",
+    "live_engine/seismic_mining/__init__.py",
+    "live_engine/seismic_mining/records.py",
+    "live_engine/seismic_mining/signals.py",
+    "live_engine/seismic_mining/review.py",
+    "live_engine/seismic_mining/graphics.py",
+    "live_engine/seismic_mining/exports.py",
+    "live_engine/seismic_mining/ui.py",
+    "data/seismic_mining/fixtures/mining_activity_template.csv",
+    "google_earth/seismic_mining/mining_evidence_review.kmz",
 )
 
 
@@ -159,7 +170,7 @@ def category(path):
 
     # Earthquake monitoring takes precedence.
 
-    if 157 <= n <= 291 or any(
+    if 157 <= n <= 291 or 310 <= n <= 324 or any(
         x in s for x in (
             "earthquake",
             "seismic",
@@ -171,6 +182,8 @@ def category(path):
             "crustal_depth",
             "geological_digital_twin",
             "gnss_displacement",
+            "mining_",
+            "quarry_activity",
         )
     ):
         return SEISMIC_GROUP
@@ -366,7 +379,7 @@ def build_catalog(paths):
         for label in labels
     )
 
-    used_routes = {"home"}
+    used_routes = {"home", "seismic_setup_status"}
 
     entries = []
 
@@ -468,7 +481,7 @@ def home():
 
         st.caption(
             "Quick links to available "
-            "regional earthquake applications, including V1.0L geology."
+            "regional earthquake applications, including V1.0L geology and mining evidence review."
         )
 
         for number in QUICK_IDS:
@@ -486,6 +499,8 @@ def home():
         "A blank provider catalogue is not "
         "proof that no earthquakes occurred."
     )
+
+    st.page_link(SETUP_PAGE, label="Seismic setup & data status")
 
     # -----------------------------------------
     # Search scientific applications
@@ -578,7 +593,7 @@ def home():
         )
 
         st.write(
-            "V1.0L expected seismic page numbers:",
+            "V1.0L + Mining V1.0A expected seismic page numbers:",
             len(EXPECTED_SEISMIC_IDS)
         )
 
@@ -711,9 +726,29 @@ def home():
 # Discover and register scientific pages
 # ---------------------------------------------
 
+def seismic_setup_status():
+    st.title("Earthquake & Seismic Monitoring — setup & data status")
+    present = {e["number"] for e in CATALOG if e["group"] == SEISMIC_GROUP}
+    missing = sorted(EXPECTED_SEISMIC_IDS - present)
+    st.metric("Registered seismic applications", len(present))
+    st.metric("Expected seismic applications (released packages)", len(EXPECTED_SEISMIC_IDS))
+    if missing:
+        st.warning("Missing seismic page IDs: " + ", ".join(map(str, missing)))
+        st.info("Extract the release ZIP and upload individual Python files directly into the repository root pages/ directory. Do not upload only the ZIP or a nested release folder.")
+    else:
+        st.success("All expected seismic page IDs are registered.")
+    if not PAGES.is_dir():
+        st.error("The root pages/ directory is missing.")
+    for name, reason in SKIPPED:
+        st.warning(f"Skipped {name}: {reason}")
+    st.dataframe([{"File": name, "Status": "Available" if (BASE / name).is_file() and (BASE / name).stat().st_size else "Missing or empty"} for name in SEISMIC_ASSETS], hide_index=True)
+    st.caption("Presence and syntax only; not a scientific or provider validation. Ensure Streamlit deploys main and the root app.py; reboot after committing.")
+    st.markdown("[GitHub repository](https://github.com/gdnaren14/global-earth-streamlit-naren) · [Streamlit Community Cloud](https://share.streamlit.io/)")
+
 VALID, SKIPPED = discover_pages()
 
 CATALOG = build_catalog(VALID)
+SETUP_PAGE = st.Page(seismic_setup_status, title="Seismic setup & data status", url_path="seismic_setup_status")
 
 navigation_groups = {
 
@@ -742,8 +777,9 @@ for group in GROUP_ORDER:
 
     ]
 
-    if registered:
-
+    if group == SEISMIC_GROUP:
+        navigation_groups[group] = [SETUP_PAGE, *registered]
+    elif registered:
         navigation_groups[group] = registered
 
 
