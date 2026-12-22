@@ -1,0 +1,16 @@
+# Install only on your authorized Linux VM; adjust all paths and user.
+[Unit]
+Description=Seismic research gateway
+After=network.target
+[Service]
+User=seismic
+Group=seismic
+WorkingDirectory=/opt/global-earth
+EnvironmentFile=/etc/seismic-gateway.env
+ExecStart=/opt/global-earth/.venv/bin/python -m scripts.serve_seismic_v10f --db /var/lib/seismic/archive.sqlite
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target
