@@ -1,0 +1,1 @@
+No mine locations, blasting records or locally observed waveforms are bundled. Import only authorized data in a private deployment. The CSV header is a blank intake template; UTC offsets are required. The synthetic two-tone signal is mathematical, not a model of mining or earthquakes. Existing ANMO waveform and USGS catalogue are historical, not local-event evidence.
