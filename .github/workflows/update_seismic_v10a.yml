@@ -1,0 +1,32 @@
+name: Fetch and publish Karnataka seismic data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: seismic-v10a
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate and fetch snapshots
+        run: |
+          python -m unittest discover -s tests -p test_seismic_v10a.py -v
+          python -m scripts.update_seismic_v10a
+      - name: Publish snapshots
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/seismic/latest google_earth/seismic
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Karnataka seismic observations"
+            git push
+          fi

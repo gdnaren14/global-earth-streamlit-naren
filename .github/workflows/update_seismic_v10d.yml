@@ -1,0 +1,31 @@
+name: Refresh seismic station metadata and USGS recent catalogue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: seismic-v10d-refresh
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests numpy scipy defusedxml
+      - run: python -m scripts.fetch_seismic_v10d --recent-only
+      - name: Publish metadata and rolling catalogue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seismic_v10d/snapshots/stations_regional.json data/seismic_v10d/snapshots/usgs_recent.json google_earth/seismic_v10d/stations_regional.kml google_earth/seismic_v10d/usgs_recent.kml
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh seismic metadata and USGS recent snapshot"
+            git pull --rebase
+            git push
+          fi

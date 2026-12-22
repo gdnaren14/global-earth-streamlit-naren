@@ -1,0 +1,30 @@
+name: Fetch alternative regional seismic catalogues
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '12,42 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: seismic-v10b-refresh
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m scripts.update_seismic_v10b
+      - name: Publish source snapshots and status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seismic_v10b/snapshots google_earth/seismic_v10b
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh source-separated seismic catalogues"
+            git pull --rebase
+            git push
+          fi
