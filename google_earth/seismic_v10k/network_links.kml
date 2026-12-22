@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>V1.0K public catalogue link — requires public repository</name>
+<description>Requires deployment on public main branch. No credentials. Fetch is every six hours, may be delayed, not an alert. A blank layer is not evidence of no earthquakes.</description>
+<NetworkLink>
+<name>Published regional USGS snapshot</name>
+<Link>
+<href>https://raw.githubusercontent.com/gdnaren14/global-earth-streamlit-naren/main/google_earth/seismic_v10k/usgs_regional_latest_snapshot.kml</href>
+<refreshMode>onInterval</refreshMode>
+<refreshInterval>21600</refreshInterval>
+</Link>
+</NetworkLink>
+</Document>
+</kml>
