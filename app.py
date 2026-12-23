@@ -88,7 +88,7 @@ EXPECTED = (
 EXPECTED_SEISMIC_IDS = (
     set(range(157, 250)) |
     set(range(262, 292)) |
-    set(range(310, 325))
+    set(range(310, 370))
 )
 
 QUICK_IDS = (
@@ -97,10 +97,20 @@ QUICK_IDS = (
     279, 280, 281,
     282, 283, 284, 285, 286,
     287, 288, 289, 290, 291,
-    *range(310, 325)
+    *range(310, 370)
 )
 
 SEISMIC_ASSETS = (
+    "live_engine/tectonic_v10c/ui.py",
+    "data/tectonic_v10c/templates/gnss.csv",
+    "google_earth/tectonic_v10c/deformation_reference.kmz",
+    "live_engine/tectonic_v10b/ui.py",
+    "data/tectonic_v10b/templates/authorized_events.csv",
+    "google_earth/tectonic_v10b/live_timeline_network.kml",
+    "data/tectonic_v10a/regions.json",
+    "data/tectonic_v10a/districts.json",
+    "live_engine/tectonic_v10a/ui.py",
+    "google_earth/tectonic_v10a/india_tectonic_atlas.kmz",
     "data/seismic/assets/PB2002_boundaries.geojson",
     "data/seismic/assets/PB2002_ATTRIBUTION.md",
     "data/seismic/assets/PB2002_LICENSE.md",
@@ -132,6 +142,14 @@ SEISMIC_ASSETS = (
     "live_engine/seismic_mining/ui.py",
     "data/seismic_mining/fixtures/mining_activity_template.csv",
     "google_earth/seismic_mining/mining_evidence_review.kmz",
+    "live_engine/seismic_mining_v10b/evidence.py",
+    "live_engine/seismic_mining_v10b/response.py",
+    "live_engine/seismic_mining_v10b/ui.py",
+    "live_engine/seismic_mining_v10b/exports.py",
+    "data/seismic_mining_v10b/fixtures/manifest_template.json",
+    "data/seismic_mining_v10b/fixtures/source_report_template.json",
+    "data/seismic_mining_v10b/fixtures/data_request_checklist.txt",
+    "google_earth/seismic_mining_v10b/regional_evidence_overview.kmz",
 )
 
 
@@ -170,7 +188,7 @@ def category(path):
 
     # Earthquake monitoring takes precedence.
 
-    if 157 <= n <= 291 or 310 <= n <= 324 or any(
+    if 157 <= n <= 291 or 310 <= n <= 369 or any(
         x in s for x in (
             "earthquake",
             "seismic",
@@ -436,7 +454,7 @@ def home():
     st.title("🌍 Global Earth Digital Twin")
 
     st.write(
-        "Scientific simulation and visualization"
+        "Scientific simulation and visualization · TECTONIC-V1.0C"
     )
 
     st.success(
@@ -468,6 +486,16 @@ def home():
         "Earthquake & Seismic Monitoring"
     )
 
+    for entry in seismic:
+        if entry["number"] == 369:
+            st.page_link(entry["page"], label="Open TECTONIC-V1.0C Regional Deformation Monitor")
+        elif entry["number"] == 359:
+            st.page_link(entry["page"], label="Open TECTONIC-V1.0B Regional GIS Monitor")
+        elif entry["number"] == 349:
+            st.page_link(entry["page"], label="Open TECTONIC-V1.0A integrated live explorer")
+        elif entry["number"] == 342:
+            st.page_link(entry["page"], label="Open all Karnataka districts")
+
     if not seismic:
 
         st.warning(
@@ -481,7 +509,7 @@ def home():
 
         st.caption(
             "Quick links to available "
-            "regional earthquake applications, including V1.0L geology and mining evidence review."
+            "regional earthquake applications, including the new tectonic atlas and live event explorer."
         )
 
         for number in QUICK_IDS:
@@ -593,7 +621,7 @@ def home():
         )
 
         st.write(
-            "V1.0L + Mining V1.0A expected seismic page numbers:",
+            "V1.0L + Mining V1.0B + TECTONIC-V1.0C expected seismic page numbers:",
             len(EXPECTED_SEISMIC_IDS)
         )
 
