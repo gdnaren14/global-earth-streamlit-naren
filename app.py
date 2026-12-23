@@ -16,12 +16,15 @@ BASE = Path(__file__).resolve().parent
 PAGES = BASE / "pages"
 
 SEISMIC_GROUP = "Earthquake & Seismic Monitoring"
+COASTAL_GROUP = "Coastline & Coastal Monitoring"
+COASTAL_IDS = set(range(370, 388))
 
 # ---------------------------------------------
 # Scientific application groups
 # ---------------------------------------------
 
 GROUP_ORDER = [
+    COASTAL_GROUP,
     SEISMIC_GROUP,
     "Scientific Applications",
     "Live Weather & Atmosphere",
@@ -185,6 +188,10 @@ def category(path):
     n = page_number(path)
 
     s = page_name(path).lower().replace("-", "_")
+
+    # Dedicated coastal pages are registered before generic keyword categories.
+    if n in COASTAL_IDS:
+        return COASTAL_GROUP
 
     # Earthquake monitoring takes precedence.
 
@@ -454,7 +461,7 @@ def home():
     st.title("🌍 Global Earth Digital Twin")
 
     st.write(
-        "Scientific simulation and visualization · TECTONIC-V1.0C"
+        "Scientific simulation and visualization · COASTAL-V1.0A + TECTONIC-V1.0C"
     )
 
     st.success(
@@ -481,6 +488,25 @@ def home():
     # -----------------------------------------
     # Earthquake quick access
     # -----------------------------------------
+
+    coast = [e for e in CATALOG if e["group"] == COASTAL_GROUP]
+    st.subheader(COASTAL_GROUP)
+    st.caption(f"{len(coast)} installed coastal tools • shared Natural Earth coastline")
+    for number in (384, 370, 372, 379, 381, 386, 387):
+        for entry in coast:
+            if entry["number"] == number:
+                st.page_link(entry["page"], label=entry["title"])
+    with st.expander("Coastal package status"):
+        absent = sorted(COASTAL_IDS - {e["number"] for e in coast})
+        if absent:
+            st.warning(f"Missing coastal page IDs: {absent}")
+        else:
+            st.success("All 18 coastal page scripts found.")
+        for asset in ("data/coastal_v10a/coastlines.geojson",
+                      "live_engine/coastal_v10a/ui.py",
+                      "google_earth/coastal_v10a/coastline_atlas.kmz"):
+            st.write(asset, "Available" if (BASE / asset).is_file() else "Missing")
+        st.caption("Presence check only; live data and dependencies are not tested by navigation.")
 
     st.subheader(
         "Earthquake & Seismic Monitoring"
