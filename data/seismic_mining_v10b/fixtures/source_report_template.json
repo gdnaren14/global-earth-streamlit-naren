@@ -1,0 +1,10 @@
+{
+  "report_id": "EXAMPLE-ONLY",
+  "issuer": "REPLACE_WITH_AUTHORITY_OR_REVIEWER",
+  "event_reference": "REPLACE_WITH_EVENT_ID",
+  "issued_utc": "2025-01-01T00:00:00Z",
+  "reported_source": "undetermined",
+  "method": "Replace with actual reviewed method",
+  "uncertainty": "Replace with reported uncertainty",
+  "reference": "Replace with original report reference"
+}

@@ -1,0 +1,11 @@
+SEISMIC EVIDENCE REQUEST CHECKLIST (template; no request sent)
+Requesting party: [authorized contact]
+Authority / official recipient: [agency]
+Event identifier and region: [official reference]
+Origin time and timezone: [official value]
+Research purpose and authorized use: [describe]
+Requested documents: original event bulletin, uncertainty and location method,
+authorized original waveform(s), StationXML with epoch and response, station timing/quality,
+source mechanism/review report and any releasable relevant industrial records.
+Request permission for storage and review; do not imply any cause.
+For official instructions: https://seismo.gov.in/data-portal/ and https://ksndmc.org/en/Activities/Geological

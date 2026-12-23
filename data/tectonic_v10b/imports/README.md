@@ -1,0 +1,1 @@
+No official district polygons, GSI geological layers, NCS catalogue credentials, or station telemetry are redistributed here. Use authorized downloads and session import pages. Templates contain headers only.

@@ -1,0 +1,14 @@
+{
+  "case_reference": "REPLACE_WITH_EVENT_ID",
+  "records": [
+    {
+      "file": "source_report.json",
+      "kind": "source_report",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuer": "REPLACE_WITH_AUTHORITY_OR_REVIEWER",
+      "record_reference": "REPLACE_WITH_ORIGINAL_REFERENCE",
+      "event_reference": "REPLACE_WITH_EVENT_ID",
+      "received_utc": "2025-01-01T00:00:00Z"
+    }
+  ]
+}
