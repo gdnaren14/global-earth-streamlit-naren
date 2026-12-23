@@ -1,0 +1,219 @@
+[
+  {
+    "district": "Bagalkote",
+    "lat": 16.19,
+    "lon": 75.69,
+    "plate": "IN — Indian Plate",
+    "context": "North interior; Kaladgi basin context"
+  },
+  {
+    "district": "Ballari",
+    "lat": 15.14,
+    "lon": 76.92,
+    "plate": "IN — Indian Plate",
+    "context": "Eastern interior; Dharwar shield context"
+  },
+  {
+    "district": "Belagavi",
+    "lat": 15.85,
+    "lon": 74.5,
+    "plate": "IN — Indian Plate",
+    "context": "Northwest; Deccan and Western Ghats context"
+  },
+  {
+    "district": "Bengaluru Rural",
+    "lat": 13.23,
+    "lon": 77.71,
+    "plate": "IN — Indian Plate",
+    "context": "Eastern interior; Dharwar shield context"
+  },
+  {
+    "district": "Bengaluru South (formerly Ramanagara)",
+    "lat": 12.72,
+    "lon": 77.28,
+    "plate": "IN — Indian Plate",
+    "context": "Southern interior; Dharwar shield context"
+  },
+  {
+    "district": "Bengaluru Urban",
+    "lat": 12.97,
+    "lon": 77.59,
+    "plate": "IN — Indian Plate",
+    "context": "Eastern interior; Dharwar shield context"
+  },
+  {
+    "district": "Bidar",
+    "lat": 17.91,
+    "lon": 77.52,
+    "plate": "IN — Indian Plate",
+    "context": "Northern interior; Deccan cover context"
+  },
+  {
+    "district": "Chamarajanagar",
+    "lat": 11.92,
+    "lon": 76.94,
+    "plate": "IN — Indian Plate",
+    "context": "Southern interior; shield / granulite transition context"
+  },
+  {
+    "district": "Chikkaballapur",
+    "lat": 13.44,
+    "lon": 77.73,
+    "plate": "IN — Indian Plate",
+    "context": "Eastern interior; Dharwar shield context"
+  },
+  {
+    "district": "Chikkamagaluru",
+    "lat": 13.32,
+    "lon": 75.77,
+    "plate": "IN — Indian Plate",
+    "context": "Western Dharwar Craton / Bababudan / Western Ghats context"
+  },
+  {
+    "district": "Chitradurga",
+    "lat": 14.23,
+    "lon": 76.4,
+    "plate": "IN — Indian Plate",
+    "context": "Chitradurga belt and shear-zone context"
+  },
+  {
+    "district": "Dakshina Kannada",
+    "lat": 12.91,
+    "lon": 74.86,
+    "plate": "IN — Indian Plate",
+    "context": "Coastal Western Ghats and shield context"
+  },
+  {
+    "district": "Davanagere",
+    "lat": 14.46,
+    "lon": 75.92,
+    "plate": "IN — Indian Plate",
+    "context": "Central interior; Dharwar shield context"
+  },
+  {
+    "district": "Dharwad",
+    "lat": 15.46,
+    "lon": 75.01,
+    "plate": "IN — Indian Plate",
+    "context": "Western interior; Dharwar shield context"
+  },
+  {
+    "district": "Gadag",
+    "lat": 15.43,
+    "lon": 75.63,
+    "plate": "IN — Indian Plate",
+    "context": "Central interior; Dharwar shield context"
+  },
+  {
+    "district": "Hassan",
+    "lat": 13.01,
+    "lon": 76.1,
+    "plate": "IN — Indian Plate",
+    "context": "Western Dharwar Craton / Western Ghats context"
+  },
+  {
+    "district": "Haveri",
+    "lat": 14.79,
+    "lon": 75.4,
+    "plate": "IN — Indian Plate",
+    "context": "Western interior; Dharwar shield context"
+  },
+  {
+    "district": "Kalaburagi",
+    "lat": 17.33,
+    "lon": 76.83,
+    "plate": "IN — Indian Plate",
+    "context": "North interior; sedimentary basin / shield context"
+  },
+  {
+    "district": "Kodagu",
+    "lat": 12.42,
+    "lon": 75.74,
+    "plate": "IN — Indian Plate",
+    "context": "Western Ghats; southern shield context"
+  },
+  {
+    "district": "Kolar",
+    "lat": 13.14,
+    "lon": 78.13,
+    "plate": "IN — Indian Plate",
+    "context": "Eastern Dharwar / Kolar greenstone belt context"
+  },
+  {
+    "district": "Koppal",
+    "lat": 15.35,
+    "lon": 76.15,
+    "plate": "IN — Indian Plate",
+    "context": "Interior; Dharwar shield context"
+  },
+  {
+    "district": "Mandya",
+    "lat": 12.52,
+    "lon": 76.9,
+    "plate": "IN — Indian Plate",
+    "context": "Southern interior; Dharwar shield context"
+  },
+  {
+    "district": "Mysuru",
+    "lat": 12.3,
+    "lon": 76.64,
+    "plate": "IN — Indian Plate",
+    "context": "Southern interior; Dharwar shield context"
+  },
+  {
+    "district": "Raichur",
+    "lat": 16.21,
+    "lon": 77.35,
+    "plate": "IN — Indian Plate",
+    "context": "Eastern interior; Dharwar shield context"
+  },
+  {
+    "district": "Shivamogga",
+    "lat": 13.93,
+    "lon": 75.57,
+    "plate": "IN — Indian Plate",
+    "context": "Western Dharwar / Shimoga belt context"
+  },
+  {
+    "district": "Tumakuru",
+    "lat": 13.34,
+    "lon": 77.1,
+    "plate": "IN — Indian Plate",
+    "context": "Central interior; Dharwar shield context"
+  },
+  {
+    "district": "Udupi",
+    "lat": 13.34,
+    "lon": 74.75,
+    "plate": "IN — Indian Plate",
+    "context": "Coastal Western Ghats and shield context"
+  },
+  {
+    "district": "Uttara Kannada",
+    "lat": 14.82,
+    "lon": 74.13,
+    "plate": "IN — Indian Plate",
+    "context": "Coastal Western Ghats and shield context"
+  },
+  {
+    "district": "Vijayapura",
+    "lat": 16.83,
+    "lon": 75.71,
+    "plate": "IN — Indian Plate",
+    "context": "North interior; Deccan cover context"
+  },
+  {
+    "district": "Vijayanagara",
+    "lat": 15.27,
+    "lon": 76.39,
+    "plate": "IN — Indian Plate",
+    "context": "Interior; Dharwar shield context"
+  },
+  {
+    "district": "Yadgir",
+    "lat": 16.77,
+    "lon": 77.14,
+    "plate": "IN — Indian Plate",
+    "context": "Northeast interior; shield / basin context"
+  }
+]

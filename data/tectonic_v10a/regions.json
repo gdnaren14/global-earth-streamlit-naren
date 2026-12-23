@@ -1,0 +1,178 @@
+[
+  {
+    "id": "IN-T01",
+    "name": "Northwestern Himalaya",
+    "states": "Jammu and Kashmir; Ladakh",
+    "lat": 34.1,
+    "lon": 75.0,
+    "kind": "margin"
+  },
+  {
+    "id": "IN-T02",
+    "name": "Western and Central Himalaya",
+    "states": "Himachal Pradesh; Uttarakhand",
+    "lat": 30.8,
+    "lon": 78.3,
+    "kind": "margin"
+  },
+  {
+    "id": "IN-T03",
+    "name": "Sikkim Himalaya",
+    "states": "Sikkim; northern West Bengal",
+    "lat": 27.3,
+    "lon": 88.5,
+    "kind": "margin"
+  },
+  {
+    "id": "IN-T04",
+    "name": "Eastern Himalayan region",
+    "states": "Arunachal Pradesh",
+    "lat": 28.0,
+    "lon": 95.5,
+    "kind": "margin"
+  },
+  {
+    "id": "IN-T05",
+    "name": "Indo-Burma region",
+    "states": "Nagaland; Manipur; Mizoram; adjoining areas",
+    "lat": 24.8,
+    "lon": 94.2,
+    "kind": "margin"
+  },
+  {
+    "id": "IN-T06",
+    "name": "Andaman subduction region",
+    "states": "Andaman Islands",
+    "lat": 12.0,
+    "lon": 92.7,
+    "kind": "margin"
+  },
+  {
+    "id": "IN-T07",
+    "name": "Nicobar subduction region",
+    "states": "Nicobar Islands",
+    "lat": 7.9,
+    "lon": 93.6,
+    "kind": "margin"
+  },
+  {
+    "id": "IN-T08",
+    "name": "Kachchh Rift",
+    "states": "Gujarat",
+    "lat": 23.5,
+    "lon": 69.8,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T09",
+    "name": "Cambay Rift",
+    "states": "Gujarat",
+    "lat": 22.4,
+    "lon": 72.6,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T10",
+    "name": "Narmada–Son–Tapti fault and rift systems",
+    "states": "Central and western India",
+    "lat": 22.1,
+    "lon": 77.0,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T11",
+    "name": "Deccan volcanic province and Koyna",
+    "states": "Maharashtra; adjoining states",
+    "lat": 17.4,
+    "lon": 73.75,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T12",
+    "name": "Western Dharwar Craton",
+    "states": "Karnataka",
+    "lat": 13.4,
+    "lon": 75.6,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T13",
+    "name": "Eastern Dharwar Craton",
+    "states": "Karnataka; Telangana; Andhra Pradesh",
+    "lat": 15.2,
+    "lon": 78.0,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T14",
+    "name": "Pranhita–Godavari Rift",
+    "states": "Telangana; Maharashtra; Andhra Pradesh",
+    "lat": 18.5,
+    "lon": 80.2,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T15",
+    "name": "Cuddapah Basin",
+    "states": "Andhra Pradesh",
+    "lat": 14.7,
+    "lon": 79.1,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T16",
+    "name": "Southern Granulite Terrain",
+    "states": "Tamil Nadu; Kerala; southern Karnataka",
+    "lat": 10.8,
+    "lon": 77.4,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T17",
+    "name": "Singhbhum Craton",
+    "states": "Jharkhand; Odisha",
+    "lat": 22.4,
+    "lon": 85.7,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T18",
+    "name": "Bastar Craton",
+    "states": "Chhattisgarh; adjoining areas",
+    "lat": 19.4,
+    "lon": 81.5,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T19",
+    "name": "Bundelkhand Craton",
+    "states": "Uttar Pradesh; Madhya Pradesh",
+    "lat": 25.1,
+    "lon": 79.0,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T20",
+    "name": "Aravalli–Delhi geological belt",
+    "states": "Rajasthan; adjoining areas",
+    "lat": 25.7,
+    "lon": 74.0,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T21",
+    "name": "Eastern Ghats Mobile Belt",
+    "states": "Odisha; Andhra Pradesh; adjoining areas",
+    "lat": 19.0,
+    "lon": 83.6,
+    "kind": "intraplate"
+  },
+  {
+    "id": "IN-T22",
+    "name": "Shillong Plateau",
+    "states": "Meghalaya; adjoining areas",
+    "lat": 25.55,
+    "lon": 91.5,
+    "kind": "intraplate"
+  }
+]

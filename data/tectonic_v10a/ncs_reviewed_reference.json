@@ -1,0 +1,18 @@
+{
+  "id": "aEU0QS9iS2xnMHVVUzVOVFFEMmYxdz09",
+  "title": "Dakshina Kannada, Karnataka",
+  "source": "NCS reviewed reference bulletin",
+  "time": "2026-12-22T01:50:21+00:00",
+  "lat": 12.926,
+  "lon": 75.55,
+  "mag": 4.0,
+  "depth": 5.0,
+  "mag_type": null,
+  "status": "Reviewed",
+  "event_type": null,
+  "felt": null,
+  "cdi": null,
+  "mmi": null,
+  "url": "https://riseq.seismo.gov.in/riseq/earthquake/event/aEU0QS9iS2xnMHVVUzVOVFFEMmYxdz09/Reviewed",
+  "provenance": "Values checked against the NCS official overview on 2026-12-22. Fixed bulletin snapshot; not a real-time NCS API. Open official links for current revisions and felt reports."
+}
