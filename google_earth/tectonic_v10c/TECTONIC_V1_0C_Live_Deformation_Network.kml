@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Live reported earthquakes</name><description>Run scripts/serve_tectonic.py first. Local network link; updates every five minutes when server responds.</description><NetworkLink><name>USGS reported earthquakes</name><Link><href>http://127.0.0.1:8767/live_timeline.kml</href><refreshMode>onInterval</refreshMode><refreshInterval>300</refreshInterval></Link></NetworkLink></Document></kml>
