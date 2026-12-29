@@ -1,0 +1,163 @@
+{
+  "series": [
+    {
+      "kind": "archive",
+      "source": "Open-Meteo \u2022 ERA5 historical reanalysis",
+      "requested": [
+        12.87,
+        74.98
+      ],
+      "grid": [
+        12.75,
+        75.0
+      ],
+      "times": [
+        "2025-07-01T00:00:00Z",
+        "2025-07-02T00:00:00Z",
+        "2025-07-03T00:00:00Z",
+        "2025-07-04T00:00:00Z",
+        "2025-07-05T00:00:00Z",
+        "2025-07-06T00:00:00Z",
+        "2025-07-07T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "precipitation_sum": [
+          10.6,
+          25.5,
+          15.8,
+          19.7,
+          12.6,
+          15.0,
+          6.9
+        ]
+      },
+      "units": {
+        "precipitation_sum": "mm"
+      },
+      "retrieved": "2026-12-23T15:53:06.058858+00:00",
+      "model": "ERA5 requested",
+      "label": "Netravati near Mangaluru"
+    },
+    {
+      "kind": "archive",
+      "source": "Open-Meteo \u2022 ERA5 historical reanalysis",
+      "requested": [
+        14.86,
+        74.15
+      ],
+      "grid": [
+        14.75,
+        74.25
+      ],
+      "times": [
+        "2025-07-01T00:00:00Z",
+        "2025-07-02T00:00:00Z",
+        "2025-07-03T00:00:00Z",
+        "2025-07-04T00:00:00Z",
+        "2025-07-05T00:00:00Z",
+        "2025-07-06T00:00:00Z",
+        "2025-07-07T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "precipitation_sum": [
+          15.7,
+          48.9,
+          38.1,
+          40.4,
+          34.2,
+          18.9,
+          18.1
+        ]
+      },
+      "units": {
+        "precipitation_sum": "mm"
+      },
+      "retrieved": "2026-12-23T15:53:06.058892+00:00",
+      "model": "ERA5 requested",
+      "label": "Kali near Karwar"
+    },
+    {
+      "kind": "archive",
+      "source": "Open-Meteo \u2022 ERA5 historical reanalysis",
+      "requested": [
+        14.27,
+        74.47
+      ],
+      "grid": [
+        14.25,
+        74.5
+      ],
+      "times": [
+        "2025-07-01T00:00:00Z",
+        "2025-07-02T00:00:00Z",
+        "2025-07-03T00:00:00Z",
+        "2025-07-04T00:00:00Z",
+        "2025-07-05T00:00:00Z",
+        "2025-07-06T00:00:00Z",
+        "2025-07-07T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "precipitation_sum": [
+          23.6,
+          58.6,
+          36.1,
+          40.0,
+          39.6,
+          24.8,
+          27.1
+        ]
+      },
+      "units": {
+        "precipitation_sum": "mm"
+      },
+      "retrieved": "2026-12-23T15:53:06.058916+00:00",
+      "model": "ERA5 requested",
+      "label": "Sharavathi near Honnavar"
+    },
+    {
+      "kind": "archive",
+      "source": "Open-Meteo \u2022 ERA5 historical reanalysis",
+      "requested": [
+        12.42,
+        76.69
+      ],
+      "grid": [
+        12.5,
+        76.75
+      ],
+      "times": [
+        "2025-07-01T00:00:00Z",
+        "2025-07-02T00:00:00Z",
+        "2025-07-03T00:00:00Z",
+        "2025-07-04T00:00:00Z",
+        "2025-07-05T00:00:00Z",
+        "2025-07-06T00:00:00Z",
+        "2025-07-07T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "precipitation_sum": [
+          0.1,
+          1.4,
+          1.3,
+          0.0,
+          0.5,
+          0.3,
+          0.4
+        ]
+      },
+      "units": {
+        "precipitation_sum": "mm"
+      },
+      "retrieved": "2026-12-23T15:53:06.058938+00:00",
+      "model": "ERA5 requested",
+      "label": "Cauvery near Srirangapatna"
+    }
+  ],
+  "source": "https://archive-api.open-meteo.com/v1/archive",
+  "retrieved": "2026-12-23T15:53:06.058953+00:00",
+  "note": "ERA5 model reanalysis samples; not observed gauge rainfall or basin averages"
+}

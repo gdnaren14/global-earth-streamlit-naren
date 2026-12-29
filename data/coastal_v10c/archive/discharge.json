@@ -1,0 +1,431 @@
+{
+  "series": [
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        25.3,
+        83.01
+      ],
+      "grid": [
+        25.275002,
+        83.025024
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:00:00Z",
+        "2026-12-19T00:00:00Z",
+        "2026-12-20T00:00:00Z",
+        "2026-12-21T00:00:00Z",
+        "2026-12-22T00:00:00Z",
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.517467+00:00",
+      "model": "Provider selection",
+      "label": "Ganga near Varanasi"
+    },
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        26.19,
+        91.73
+      ],
+      "grid": [
+        26.175003,
+        91.725006
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:00:00Z",
+        "2026-12-19T00:00:00Z",
+        "2026-12-20T00:00:00Z",
+        "2026-12-21T00:00:00Z",
+        "2026-12-22T00:00:00Z",
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          0.18,
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.517467+00:00",
+      "model": "Provider selection",
+      "label": "Brahmaputra near Guwahati"
+    },
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        -3.15,
+        -59.9
+      ],
+      "grid": [
+        -3.1749992,
+        -59.924995
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:00:00Z",
+        "2026-12-19T00:00:00Z",
+        "2026-12-20T00:00:00Z",
+        "2026-12-21T00:00:00Z",
+        "2026-12-22T00:00:00Z",
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          45288.78,
+          45707.81,
+          46237.1,
+          46988.4,
+          47861.99,
+          48751.87,
+          49772.71,
+          50932.06,
+          52118.48,
+          53332.52,
+          54574.79,
+          55846.05,
+          57146.86,
+          58343.49
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.517467+00:00",
+      "model": "Provider selection",
+      "label": "Amazon near Manaus"
+    },
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        29.95,
+        -90.07
+      ],
+      "grid": [
+        29.975006,
+        -90.07499
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:00:00Z",
+        "2026-12-19T00:00:00Z",
+        "2026-12-20T00:00:00Z",
+        "2026-12-21T00:00:00Z",
+        "2026-12-22T00:00:00Z",
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          12160.86,
+          13121.0,
+          14124.38,
+          14961.36,
+          15811.48,
+          16594.86,
+          17337.03,
+          17987.72,
+          18662.79,
+          19185.69,
+          19723.23,
+          20043.72,
+          20275.83,
+          20322.57
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.517467+00:00",
+      "model": "Provider selection",
+      "label": "Mississippi near New Orleans"
+    },
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        12.87,
+        74.98
+      ],
+      "grid": [
+        12.875,
+        74.975006
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:00:00Z",
+        "2026-12-19T00:00:00Z",
+        "2026-12-20T00:00:00Z",
+        "2026-12-21T00:00:00Z",
+        "2026-12-22T00:00:00Z",
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          1.33,
+          0.95,
+          0.66,
+          0.47,
+          0.33,
+          0.23,
+          0.16,
+          0.11,
+          0.08,
+          0.06,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.517467+00:00",
+      "model": "Provider selection",
+      "label": "Netravati near Mangaluru"
+    },
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        12.42,
+        76.69
+      ],
+      "grid": [
+        12.425003,
+        76.67502
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:00:00Z",
+        "2026-12-19T00:00:00Z",
+        "2026-12-20T00:00:00Z",
+        "2026-12-21T00:00:00Z",
+        "2026-12-22T00:00:00Z",
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          47.53,
+          46.75,
+          46.1,
+          45.45,
+          44.71,
+          44.19,
+          43.46,
+          42.75,
+          42.15,
+          41.56,
+          40.98,
+          40.3,
+          39.64,
+          39.09
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.517467+00:00",
+      "model": "Provider selection",
+      "label": "Cauvery near Srirangapatna"
+    },
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        16.33,
+        75.89
+      ],
+      "grid": [
+        16.325005,
+        75.875015
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:00:00Z",
+        "2026-12-19T00:00:00Z",
+        "2026-12-20T00:00:00Z",
+        "2026-12-21T00:00:00Z",
+        "2026-12-22T00:00:00Z",
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          148.62,
+          147.59,
+          146.57,
+          145.22,
+          143.88,
+          142.88,
+          141.56,
+          140.25,
+          139.28,
+          138.0,
+          137.04,
+          136.09,
+          134.52,
+          133.59
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.517467+00:00",
+      "model": "Provider selection",
+      "label": "Krishna near Almatti"
+    },
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        15.28,
+        76.36
+      ],
+      "grid": [
+        15.275002,
+        76.375
+      ],
+      "times": [
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:00:00Z",
+        "2026-12-19T00:00:00Z",
+        "2026-12-20T00:00:00Z",
+        "2026-12-21T00:00:00Z",
+        "2026-12-22T00:00:00Z",
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.517467+00:00",
+      "model": "Provider selection",
+      "label": "Tungabhadra near Hospet"
+    }
+  ],
+  "source": "https://flood-api.open-meteo.com/v1/flood",
+  "retrieved": "2026-12-23T15:53:00.518251+00:00",
+  "note": "Approximate regional model grid samples; requested coordinates may miss named river. Provider default model selection."
+}
