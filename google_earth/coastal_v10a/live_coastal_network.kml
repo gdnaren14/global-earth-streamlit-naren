@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Coastal model layer — localhost</name><NetworkLink><name>Weather at Mangaluru (model)</name><Link><href>http://127.0.0.1:8768/live.kml?kind=weather&amp;lat=12.91&amp;lon=74.85</href><refreshMode>onInterval</refreshMode><refreshInterval>900</refreshInterval></Link></NetworkLink></Document></kml>
