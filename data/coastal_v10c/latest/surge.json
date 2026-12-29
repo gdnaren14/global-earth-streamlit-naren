@@ -1,6 +1,6 @@
 {
   "source": "Open-Meteo Marine combined sea level, not surge-only",
-  "retrieved": "2026-12-29T13:41:58.515878+00:00",
+  "retrieved": "2026-12-29T19:30:15.523240+00:00",
   "series": [
     {
       "kind": "marine",
@@ -167,7 +167,7 @@
       "units": {
         "sea_level_height_msl": "m"
       },
-      "retrieved": "2026-12-29T13:41:58.515863+00:00",
+      "retrieved": "2026-12-29T19:30:15.523226+00:00",
       "model": "Provider selection",
       "label": "Arabian Sea off Mangaluru"
     }
