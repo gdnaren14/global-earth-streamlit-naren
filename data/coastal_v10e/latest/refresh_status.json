@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-12-24T02:12:39.116131+00:00",
+  "jobs": {
+    "regional_moisture": {
+      "status": "OK",
+      "points": 16,
+      "records": 1152
+    },
+    "coastal_weather": {
+      "status": "OK",
+      "points": 1,
+      "records": 72
+    },
+    "coastal_marine": {
+      "status": "OK",
+      "points": 1,
+      "records": 72
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "global_rainfall.json": "e96b68f7883314422b7013e7fac778ef459b6ba7eb6aa8a11083a8e20a201154",
+  "ghats_transect.json": "bfada71792c33d193f64bb5d5470681302d20e3a64a7243e5048a79d9e5b287c",
+  "fengal_rainfall.json": "298cc8b5225efb7695f8521d4a6a6deeec8f397d4849c34f686a190225fe729e",
+  "regional_moisture.json": "012dc1b71d5270252d2be27055c1de1d17497da5e8126f5695ce59669f62cedf",
+  "coastal_weather.json": "5f57c7f7bce3a33a45128e1ae4389e8932ffc286178943e926b3b520f030bfab",
+  "coastal_marine.json": "1887df9a578fb1ca91a5604e3ee05b39dbc341b567dcc380b09f8a91284b55b1"
+}
