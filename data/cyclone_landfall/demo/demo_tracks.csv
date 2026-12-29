@@ -1,0 +1,4 @@
+sid,name,basin,time_utc,lat,lon,wind_kt,pressure_hpa,kind,source,issue_utc,uncertainty_km
+D01,Training Bay,DEMO,2020-01-01T00:00:00Z,15,83,45,990,synthetic,Engineering fixture,,
+D01,Training Bay,DEMO,2020-01-01T06:00:00Z,15,80,55,980,synthetic,Engineering fixture,,
+D01,Training Bay,DEMO,2020-01-01T12:00:00Z,15,77,40,995,synthetic,Engineering fixture,,

@@ -1,0 +1,33 @@
+{
+  "dataset": "RGI2000 v7.0 G regions 13, 14, 15",
+  "doi": "10.5067/F6JMOVY5NAVZ",
+  "scope": "Complete RGI7 first-order Central Asia, South Asia West and South Asia East glacier records. Broader High Mountain Asia, not exclusively Himalayan range.",
+  "records": 131762,
+  "sources": {
+    "rgi.csv": {
+      "url": "https://cluster.klima.uni-bremen.de/~oggm/rgi/RGI2000-v7.0-G-global-attributes.csv",
+      "sha256": "58846e0bee2e736db4e2070ff54a922dafb6043eca12df71d7467406355f1c7c"
+    },
+    "ne_units.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_map_units.zip",
+      "sha256": "45bebe2aaf8bf42b9daf4428594925bcb11eabd32fe9dc6e0acf681438053eb5"
+    },
+    "ne_admin1.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_1_states_provinces.zip",
+      "sha256": "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+    },
+    "ne_disputed.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_disputed_areas.zip",
+      "sha256": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438"
+    }
+  },
+  "processed_utc": "2026-12-25T04:56:14.720828+00:00",
+  "inventory_sha256": "f6a801ba2fc5ae825fe6bc903f770fd733b49840078df22b75d092b28588562c",
+  "geometry_sha256": "9272fb5c82e173c0e20c586d9b07329affea8f2bd44e30f94d805072147b6632",
+  "assignment": "Center-point intersect with Natural Earth 1:10m default map units, admin1 and disputed areas (geometry used before simplifying for display). Not glacier outline area intersection or legal sovereignty. Unassigned retained. RGI date is outline source date; not current glacier condition.",
+  "counts_by_rgi": {
+    "13": 75613,
+    "14": 37562,
+    "15": 18587
+  }
+}
