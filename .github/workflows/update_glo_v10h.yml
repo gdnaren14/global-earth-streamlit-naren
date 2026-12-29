@@ -1,0 +1,32 @@
+name: GLO V1.0H basin and flood data refresh
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 8 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: glo-v10h-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements_glo_v10h.txt
+      - run: python scripts/update_glo_v10h.py
+      - run: python -m unittest discover -s tests -p 'test_glo_v10h.py'
+      - name: Commit validated snapshots
+        run: |
+          git config user.name "Earth data workflow"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/glo_live_v10h/latest
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh GLO V1.0H basin data"
+            git pull --rebase
+            git push
+          fi
