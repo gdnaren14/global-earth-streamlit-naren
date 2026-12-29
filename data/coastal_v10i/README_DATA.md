@@ -1,0 +1,13 @@
+# COASTAL-V1.0I scientific data manifest
+
+All dates and times are UTC. Separate historical remote sensing, gridded elevation, forecast model output and educational calculations. No synthetic observation fallback.
+
+| Product | Coverage and source | Limitations |
+|---|---|---|
+| Historical Landsat shoreline regressions | Sabour et al. (2020), DOI 10.1088/1748-9326/ab968f; https://zenodo.org/records/3751980 ; CC BY 4.0. 52,033 transects, 67 sites, 45 countries; 7,087 strong-linear; 837 Indian rows (Sundarbans only). | Historical 1984–2016, site-specific start/end; selected Natural World Heritage sites. The provider classifies linearity; negative slope means recession, not proof of erosion cause. |
+| ETOPO 2022 | NOAA NCEI, https://www.ncei.noaa.gov/products/etopo-global-relief-model ; sample via NOAA ERDDAP (exact URL and raw SHA in archive), stride 4 on 15 arcsecond grid, 151 × 121 actual coordinate centres. | Metres positive up; ~1 arcminute sampled relief, not navigation or a beach-scale DEM. |
+| Marine forecast | https://open-meteo.com/en/docs/marine-weather-api ; 8 requested offshore locations, actual returned grid coordinates; 576 hourly rows, 25–27 Dec 2026 UTC at acquisition. | Model output, not observations. Period is mean period; approximate energy flux. See timestamp, stale status, source terms and attribution. |
+| Sentinel-2 L2A | Contains modified Copernicus Sentinel data (2019, 2025), retrieved from Element84 Earth Search and public Sentinel COGs; exact item IDs/assets and timestamps in crop JSON; 831 × 544 common UTM 43N at 20 m. | Nearest sampled full resolution B03/B08/SCL tiles. SCL pixel class 6 water default, classes 4/5/6 valid. Strict NDWI using catalog scale and offset produces negative offshore reflectances; no arbitrary offset substitution. Strict NDWI may have no comparable rows. No tide correction, atmospheric reprocessing, subpixel shoreline fit or ground verification. |
+| Coastlines | Natural Earth public domain 1:50m (https://www.naturalearthdata.com/), inherited H contextual geometry. | Generalized coastline, not erosion evidence. |
+
+Archive envelopes store canonical JSON SHA256 and source response SHA256. Crop NPZ uses SHA256 in sidecar. Source metadata includes exact original STAC assets and acquisition URLs. Scientific provenance describes acquisition, not a warranty of provider accuracy. Historical layers remain historical. Valid local latest wave data take precedence over bundled archive. Refresh failure leaves prior data, expired forecasts explicitly flagged. Data provider access and usage terms may change. Respect Open-Meteo attribution and usage terms when deploying (https://open-meteo.com/en/terms).

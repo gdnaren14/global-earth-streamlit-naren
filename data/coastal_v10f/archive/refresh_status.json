@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-24T16:21:07.317237+00:00",
+  "kind": "Acquired for release; data not necessarily current",
+  "status": {
+    "nino": {
+      "rows": 918,
+      "valid_through": "2026-06-01"
+    },
+    "dmi": {
+      "rows": 1877,
+      "valid_through": "2026-05-01"
+    },
+    "rmm": {
+      "rows": 17876,
+      "valid_through": "2024-02-24"
+    },
+    "oisst": {
+      "rows": 778,
+      "valid_through": "2026-11-09"
+    },
+    "weather": {
+      "rows": 1440,
+      "valid_through": "2026-12-26T23:00"
+    },
+    "marine": {
+      "rows": 1440,
+      "valid_through": "2026-12-26T23:00"
+    },
+    "ersst_history": {
+      "rows": 72,
+      "valid_through": "2025-12-01"
+    },
+    "rain_history": {
+      "rows": 2192,
+      "valid_through": "2025-12-31"
+    },
+    "fengal_sst": {
+      "rows": 4,
+      "valid_through": "2024-11-30"
+    }
+  }
+}

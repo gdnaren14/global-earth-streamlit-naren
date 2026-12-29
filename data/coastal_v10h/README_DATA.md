@@ -1,0 +1,8 @@
+# COASTAL-V1.0H data
+archive/ contains checksum-wrapped snapshots with source URLs, acquisition UTC, original provider SHA-256, local station datum and provider-valid time as applicable. latest/ is produced by the updater; checksum-invalid records fail explicitly. An acquisition failure leaves prior valid files in place. A valid timestamp is not the retrieval timestamp. PSMSL RLR station catalogue includes historical/retired stations. No realtime Indian measurement included. Uploaded CSVs are session-local, user-supplied data, not persisted or published.
+
+NOAA CO-OPS: six US gauges (6-minute observations 2026-12-22–24 UTC, astronomical predictions through 2026-12-27). Historical verified hourly observations and astronomical tide predictions 2012-10-26–2012-11-02 at The Battery. All requested datum MSL and metric units (station-local). Keep flags and preliminary status. NOAA source docs: https://api.tidesandcurrents.noaa.gov/api/dev/responseHelp.html.
+
+PSMSL: RLR monthly complete archive retrieved 2026-12-25 UTC, normalized catalogue and selected station series. Source and citation: Permanent Service for Mean Sea Level (PSMSL), 2026, Tide Gauge Data, https://psmsl.org/data/obtaining/ ; Holgate et al. (2013), New Data Systems and Products at the Permanent Service for Mean Sea Level, Journal of Coastal Research 29(3), 493–504, doi:10.2112/JCOASTRES-D-12-00175.1. Individual station metadata and benchmark documentation must be consulted.
+
+NOAA CoastWatch RADS: daily mapped SLA valid 2026-12-23; global stride ~4°, Northern Indian Ocean stride ~0.5°. Global and regional grids overlap. No absolute tide-gauge datum transforms. Natural Earth coastline public domain (https://www.naturalearthdata.com/).

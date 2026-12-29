@@ -1,0 +1,8 @@
+profile_id,time_utc,lat,lon,depth_m,temperature_C,source
+SYNTHETIC,2025-01-01T00:00:00Z,12,72,0,29,Synthetic teaching example NOT observational
+SYNTHETIC,2025-01-01T00:00:00Z,12,72,25,28.5,Synthetic teaching example NOT observational
+SYNTHETIC,2025-01-01T00:00:00Z,12,72,50,27,Synthetic teaching example NOT observational
+SYNTHETIC,2025-01-01T00:00:00Z,12,72,75,25,Synthetic teaching example NOT observational
+SYNTHETIC,2025-01-01T00:00:00Z,12,72,100,23,Synthetic teaching example NOT observational
+SYNTHETIC,2025-01-01T00:00:00Z,12,72,125,21,Synthetic teaching example NOT observational
+SYNTHETIC,2025-01-01T00:00:00Z,12,72,150,19,Synthetic teaching example NOT observational

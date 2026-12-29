@@ -1,0 +1,11 @@
+{
+  "nino.json": "8459cc6d151a86186f1decbd721a2ee7919250195221ed9db7e4a62dce80b5b3",
+  "dmi.json": "a7666f886e82034fd0db5f15bc8ec9c06ee211cc312ffc571d82b44bd25da790",
+  "rmm.json": "a48df4007fbaf9ab03155fbe76cc6ba8de6fc3251fad6f160b4c249dedfaef5f",
+  "oisst.json": "607c4b0446e3fd23a86637945b3c8641c01b5ddfe9511cfeda619b8b17fd3b50",
+  "marine.json": "ce342e53bf737f45af0937a55bf4606ca1258b206c5f7a3579940ef1058abd1a",
+  "weather.json": "2714fe2ca31f0667856f2be7b33c2073a251f676c61b48cfaf6135b0b4010bb2",
+  "ersst_history.json": "50888fc212cf5d20cdb018054b2e2278bee3868d482bd9bee9ee98c9b6bf3ebf",
+  "rain_history.json": "a40de728101926c2fa017ef85b3fa1189b72958c68c0125469d8669154843db1",
+  "fengal_sst.json": "ca87e161b7d3dedf95e59cd8830e344581d30e6057e80f95a8985e5b41e26614"
+}

@@ -1,0 +1,41 @@
+{
+  "heritage_meta.json": {
+    "url": "https://zenodo.org/api/records/3751980",
+    "retrieved_utc": "2026-12-25T02:44:50.200375+00:00",
+    "bytes": 10780
+  },
+  "heritage.csv": {
+    "url": "https://zenodo.org/records/3751980/files/2020_transects_data_shorelines_linearity_geomorphology_final.csv?download=1",
+    "retrieved_utc": "2026-12-25T02:45:07.330293+00:00",
+    "bytes": 11823362
+  },
+  "wave.json": {
+    "url": "https://marine-api.open-meteo.com/v1/marine?latitude=12.8%2C13.33%2C14.45%2C14.84%2C15.39%2C9.9%2C19.1%2C13.0&longitude=74.46%2C74.3%2C74.05%2C73.8%2C73.5%2C75.7%2C72.3%2C80.7&hourly=wave_height%2Cwave_direction%2Cwave_period%2Cswell_wave_height%2Cswell_wave_direction%2Cswell_wave_peak_period&forecast_days=3&timezone=GMT&cell_selection=sea",
+    "retrieved_utc": "2026-12-25T02:44:51.825210+00:00",
+    "bytes": 31052
+  },
+  "sediment2.json": {
+    "url": "https://waterservices.resolve.usgs.gov/nwis/dv/?format=json&sites=07373420&startDT=2016-01-01&endDT=2016-12-31&parameterCd=00060,80155,80154&siteStatus=all",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  "sediment3.json": {
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/daily/items?monitoring_location_id=USGS-07373420&parameter_code=80155&datetime=2016-01-01/2016-12-31&limit=1000&f=json",
+    "retrieved_utc": "2026-12-25T02:44:51.680947+00:00",
+    "bytes": 1309
+  },
+  "sediment4.json": {
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/daily/items?monitoring_location_id=USGS-07373420&parameter_code=00060&datetime=2016-01-01/2016-12-31&limit=1000&f=json",
+    "retrieved_utc": "2026-12-25T02:44:51.591199+00:00",
+    "bytes": 1309
+  },
+  "stac.json": {
+    "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=74.76%2C12.82%2C74.91%2C13.00&datetime=2025-12-01T00%3A00%3A00Z%2F2025-12-31T23%3A59%3A59Z&limit=20",
+    "retrieved_utc": "2026-12-25T02:44:52.275223+00:00",
+    "bytes": 167934
+  },
+  "stac2.json": {
+    "url": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=74.76%2C12.82%2C74.91%2C13.00&datetime=2019-12-01T00%3A00%3A00Z%2F2019-12-31T23%3A59%3A59Z&limit=20",
+    "retrieved_utc": "2026-12-25T02:44:52.508957+00:00",
+    "bytes": 257430
+  }
+}

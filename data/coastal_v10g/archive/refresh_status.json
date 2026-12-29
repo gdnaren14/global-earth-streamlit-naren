@@ -1,0 +1,66 @@
+{
+  "utc": "2026-12-24T16:35:51.152060+00:00",
+  "providers": {
+    "currents": {
+      "rows": 7992,
+      "last_time": "2026-12-26T23:00",
+      "state": "acquired"
+    },
+    "coastal": {
+      "rows": 840,
+      "last_time": "2026-12-28T23:00",
+      "state": "acquired"
+    },
+    "sla": {
+      "rows": 11419,
+      "last_time": "2026-12-23T00:00:00Z",
+      "state": "acquired"
+    },
+    "mhw": {
+      "rows": 30348,
+      "last_time": "2026-12-21T12:00:00Z",
+      "state": "acquired complete seven-day series after retry",
+      "initial_missing_dates": [
+        "2026-12-15",
+        "2026-12-18"
+      ]
+    },
+    "salinity_climatology": {
+      "rows": 8306,
+      "last_time": "climatology_1991-2020-12",
+      "state": "acquired"
+    },
+    "upwelling": {
+      "rows": 20,
+      "last_time": "2025-12-15",
+      "state": "acquired"
+    },
+    "salinity": {
+      "state": "SMAP rejected; WOA climatology provided separately",
+      "error": "SMAP file time is inconsistent with requested day; rejected"
+    }
+  },
+  "repeat_refresh": {
+    "utc": "2026-12-24T16:36:57.808099+00:00",
+    "providers": {
+      "sla": {
+        "state": "failed; prior data retained if present",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "coastal": {
+        "state": "success",
+        "valid_through": "2026-12-28T23:00",
+        "rows": 840
+      },
+      "mhw": {
+        "state": "success",
+        "valid_through": "2026-12-21T12:00:00Z",
+        "rows": 30348
+      },
+      "salinity": {
+        "state": "failed; prior data retained if present",
+        "error": "SMAP file time is inconsistent with requested day; rejected"
+      }
+    }
+  }
+}
