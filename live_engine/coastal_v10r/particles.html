@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}body{margin:0;font:13px system-ui;color:#dcebf2;background:#101e29} .head{display:flex;gap:10px;align-items:center;padding:9px 12px;flex-wrap:wrap} button{background:#234354;border:1px solid #527586;color:white;border-radius:5px;padding:5px 10px;cursor:pointer} canvas{display:block;width:100%;height:auto}label{display:flex;align-items:center;gap:6px} small{display:block;padding:7px 12px;color:#a8c2ce}
+</style></head><body><div class="head"><strong id="label"></strong><button id="pause">Pause</button><button id="reset">Reset particles</button><label>Animation speed <input id="rate" type="range" min="0.3" max="2" value="1" step="0.1"></label></div><canvas id="map" width="1000" height="510"></canvas><small>Frozen model field, visually accelerated motion. Trails are not real parcel trajectories or navigation guidance. Missing-neighbor cells stop particles.</small>
+<script>
+const D=__DATA__;const canvas=document.getElementById('map'),ctx=canvas.getContext('2d');const W=canvas.width,H=canvas.height,ys=D.y,xs=D.x,ny=ys.length,nx=xs.length,w=xs[0],e=xs[nx-1],s=ys[0],n=ys[ny-1];const dx=xs[1]-xs[0],dy=ys[1]-ys[0];
+document.getElementById('label').textContent=D.title;
+const px=x=>(x-w)/(e-w)*W,py=y=>(n-y)/(n-s)*H;let paused=false,particles=[],last=0,seed=173;
+const rnd=()=>((seed=(Math.imul(1664525,seed)+1013904223)>>>0)/4294967296);
+function sample(y,x){let j=Math.floor((x-w)/dx),i=Math.floor((y-s)/dy);if(i<0||j<0||i>=ny-1||j>=nx-1)return null;let fx=(x-xs[j])/dx,fy=(y-ys[i])/dy,Wt=[(1-fx)*(1-fy),fx*(1-fy),(1-fx)*fy,fx*fy],a=[D.u[i][j],D.u[i][j+1],D.u[i+1][j],D.u[i+1][j+1]],b=[D.v[i][j],D.v[i][j+1],D.v[i+1][j],D.v[i+1][j+1]];if(a.some(z=>z===null||!Number.isFinite(z))||b.some(z=>z===null||!Number.isFinite(z)))return null;return [Wt.reduce((t,v,k)=>t+v*a[k],0),Wt.reduce((t,v,k)=>t+v*b[k],0)];}
+const bg=document.createElement('canvas');bg.width=W;bg.height=H;let bx=bg.getContext('2d');bx.fillStyle='#102530';bx.fillRect(0,0,W,H);
+function color(speed){let k=Math.max(0,Math.min(1,speed/D.max));return 'hsl('+String(204-165*k)+' 66% '+String(19+17*k)+'%)'}
+for(let i=0;i<ny;i++)for(let j=0;j<nx;j++){let u=D.u[i][j],v=D.v[i][j];if(u===null||v===null)continue;bx.fillStyle=color(Math.hypot(u,v));bx.fillRect(px(xs[j]-dx/2),py(ys[i]+dy/2),W*dx/(e-w)+1,H*dy/(n-s)+1)}
+bx.strokeStyle='#adc0bd';bx.lineWidth=0.9;bx.beginPath();for(const line of D.coast){for(let i=0;i<line.length;i++){const [x,y]=line[i];if(i)bx.lineTo(px(x),py(y));else bx.moveTo(px(x),py(y));}}bx.stroke();
+bx.fillStyle='#c7d9de';bx.font='12px system-ui';for(let i=0;i<5;i++){let x=w+(e-w)*i/4;bx.fillText(x.toFixed(0)+'°E',Math.min(W-42,Math.max(3,px(x))),H-8)}for(let i=1;i<4;i++){let y=s+(n-s)*i/4;bx.fillText(y.toFixed(0)+'°',5,py(y))}
+function spawn(){for(let t=0;t<50;t++){let x=w+rnd()*(e-w),y=s+rnd()*(n-s);if(sample(y,x))return {x,y,age:Math.floor(rnd()*75)}}return null}
+function reset(){ctx.drawImage(bg,0,0);particles=Array.from({length:D.count},spawn).filter(Boolean);}
+reset();document.getElementById('pause').onclick=()=>{paused=!paused;document.getElementById('pause').textContent=paused?'Play':'Pause'};document.getElementById('reset').onclick=()=>{seed=173;reset()};
+function tick(t){requestAnimationFrame(tick);if(paused||t-last<35)return;last=t;ctx.globalAlpha=.20;ctx.drawImage(bg,0,0);ctx.globalAlpha=1;ctx.lineWidth=1.15;let rate=Number(document.getElementById('rate').value),dt=D.dt*rate;
+for(let i=0;i<particles.length;i++){let p=particles[i],uv=sample(p.y,p.x);if(!uv||p.age++>85){particles[i]=spawn()||p;continue}let yy=p.y+uv[1]*dt/111195,xx=p.x+uv[0]*dt/(111195*Math.max(.25,Math.cos(p.y*Math.PI/180)));if(!sample(yy,xx)){particles[i]=spawn()||p;continue}let k=Math.min(1,Math.hypot(uv[0],uv[1])/D.max);ctx.strokeStyle='hsla('+String(184-140*k)+',90%,78%,.83)';ctx.beginPath();ctx.moveTo(px(p.x),py(p.y));ctx.lineTo(px(xx),py(yy));ctx.stroke();p.x=xx;p.y=yy;}}
+requestAnimationFrame(tick);
+</script></body></html>
