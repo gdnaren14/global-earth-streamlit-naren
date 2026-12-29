@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-29T08:17:00.655558+00:00",
+  "providers": {
+    "nino": {
+      "state": "success",
+      "rows": 918,
+      "last_time": "2026-06-01"
+    },
+    "dmi": {
+      "state": "success",
+      "rows": 1877,
+      "last_time": "2026-05-01"
+    },
+    "rmm": {
+      "state": "success",
+      "rows": 17876,
+      "last_time": "2024-02-24"
+    },
+    "oisst": {
+      "state": "success",
+      "rows": 778,
+      "last_time": "2026-11-14"
+    },
+    "weather": {
+      "state": "success",
+      "rows": 1440,
+      "last_time": "2026-12-31T23:00"
+    },
+    "marine": {
+      "state": "success",
+      "rows": 1440,
+      "last_time": "2026-12-31T23:00"
+    }
+  }
+}
