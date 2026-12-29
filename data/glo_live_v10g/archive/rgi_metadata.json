@@ -1,0 +1,18 @@
+{
+  "source": "RGI 6.2 South Asia West (14) and East (15)",
+  "source_url": "https://cluster.klima.uni-bremen.de/~oggm/rgi/rgi62.zip",
+  "inner_archives": [
+    "14_rgi62_SouthAsiaWest.zip",
+    "15_rgi62_SouthAsiaEast.zip"
+  ],
+  "source_sha256": {
+    "rgi14.zip": "3b296341bd6579da9de63afceb6118c6099089b0fd6ff7f2650c4ee81de35cdf",
+    "rgi15.zip": "d1ebf621fffdfbfc227242fa22f5d4df2914731474b88320ff351b638760fbc3"
+  },
+  "sha256": "e9d6e30a54245d7eee615c3fc6073c72c8288eb5ae6ab30255b59433e2f43843",
+  "counts": {
+    "optical": 76,
+    "velocity": 1155
+  },
+  "definition": "Full reference polygons intersecting study windows; invalid polygons repaired, non-polygon geometries omitted. Older extents, not current outlines."
+}

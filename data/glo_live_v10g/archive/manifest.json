@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "imja_reference.json": "8fa315940d2621d50b84edffea794018475c8caf08b48865c5b5896f6043c13a",
+    "rgi_metadata.json": "e45a1b4522108765e2b905ac049660fc9e6f0d4184c1739b8194197fce1203e8",
+    "imja_reference.geojson": "f2773bf1bd523d76c9005a1b81bd592c916dc1e24d09779b1cf9916498f21755",
+    "imja_dem.npz": "184290f311c74e2d898a4213e1a9d79d5b6134b927a1cb510d5b29afd972fee6",
+    "basin_provenance.json": "c1b97c58a02dd0950f6aed16251645c15b6b9173babaac8b4c4af7e26eb61267",
+    "river_catalogue.json": "7d9d0f356e2ae4e3c534af482cc02f572ffe81efb387f06604a660d6e6a61d69",
+    "osm_provenance.json": "19859720e4d6ca1447305716544d6c71b133c88b8f15c54b663995d3097de60b",
+    "imja_dem.json": "6a5dd1b29f1ebeaf7592f92a985f9f631a5189bb01e9340333ad6313cb7ee7f6",
+    "basins.geojson": "6ec72ee391a6a8eaa2e2dd6fe3187417c701fb1b121e74e00bf92c192875d871",
+    "rgi_local.geojson": "518375802565cf84e0c80013f01628849dc4ed22ab5b63db91345c696fba0c95",
+    "osm_features.geojson.gz": "d77b03827ae25a384e68a17b80b1b3cd5bea4a4a0c77475dc2de9b229ceaa8cf",
+    "glof_events.csv.gz": "f6de357b613287fa1ee7d639b91687104f5109c2228b2fbf95ef7d8e87d75fcb"
+  }
+}
