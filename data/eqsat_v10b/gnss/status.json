@@ -1,19 +1,17 @@
 {
-  "checked_utc": "2026-12-25T11:02:27.664440+00:00",
+  "checked_utc": "2026-12-29T05:09:31.943519+00:00",
   "stations": [
     {
       "station": "IISC",
-      "status": "unavailable",
-      "error_type": "HTTPError",
-      "http_status": 503,
-      "last_solution": null
+      "status": "fetched",
+      "last_solution": "2026-12-12",
+      "retrieved_utc": "2026-12-29T05:09:31.155005+00:00"
     },
     {
       "station": "AREQ",
-      "status": "unavailable",
-      "error_type": "HTTPError",
-      "http_status": 503,
-      "last_solution": null
+      "status": "fetched",
+      "last_solution": "2026-12-12",
+      "retrieved_utc": "2026-12-29T05:09:31.938180+00:00"
     }
   ]
 }
