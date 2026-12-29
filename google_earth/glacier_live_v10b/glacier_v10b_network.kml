@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Glacier catalogue automatic network link</name><description>Requires the public repository and committed workflow outputs; metadata only.</description><NetworkLink><name>Latest glacier catalogue</name><Link><href>https://raw.githubusercontent.com/gdnaren14/global-earth-streamlit-naren/main/google_earth/glacier_live_v10b/live_catalogue.kml</href><refreshMode>onInterval</refreshMode><refreshInterval>3600</refreshInterval></Link></NetworkLink></Document></kml>
