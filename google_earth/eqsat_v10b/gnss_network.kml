@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>GNSS daily station status — EQSAT-LIVE-V1.0B</name><description>Public GitHub snapshot link. Daily GNSS final solutions are not a real-time earthquake warning.</description><NetworkLink><name>Daily GNSS station status</name><Link><href>https://raw.githubusercontent.com/gdnaren14/global-earth-streamlit-naren/main/google_earth/eqsat_v10b/gnss_stations.kml</href><refreshMode>onInterval</refreshMode><refreshInterval>3600</refreshInterval></Link></NetworkLink></Document></kml>

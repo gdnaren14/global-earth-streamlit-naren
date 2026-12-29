@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>EQSAT review queue network link</name><description>Refreshes published metadata; not realtime warnings.</description><NetworkLink><name>Satellite candidate pairs</name><Link><href>https://raw.githubusercontent.com/gdnaren14/global-earth-streamlit-naren/main/google_earth/eqsat_v10c/review_queue.kml</href><refreshMode>onInterval</refreshMode><refreshInterval>3600</refreshInterval></Link></NetworkLink></Document></kml>
