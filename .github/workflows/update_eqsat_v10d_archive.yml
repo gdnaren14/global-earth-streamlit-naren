@@ -1,0 +1,30 @@
+name: Index earthquake displacement archive
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: eqsat-v10d-index
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/update_eqsat_v10d_archive.py
+      - name: Publish local archive index
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/eqsat_v10d/latest/archive_index.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh geodetic local archive index"
+          git pull --rebase origin main
+          git push origin HEAD:main

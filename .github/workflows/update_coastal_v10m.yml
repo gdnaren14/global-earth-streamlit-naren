@@ -1,0 +1,44 @@
+name: Refresh marine biodiversity and conservation
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '38 4 * * *'
+    - cron: '18 5 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: coastal-v10m-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-coastal-v10m.txt
+      - name: Refresh provider snapshots
+        id: refresh
+        continue-on-error: true
+        run: |
+          if [ "${{ github.event.schedule }}" = "38 4 * * *" ]; then
+            python scripts/update_coastal_v10m.py --reef-only
+          elif [ "${{ github.event.schedule }}" = "18 5 * * 1" ]; then
+            python scripts/update_coastal_v10m.py --historical-only
+          else
+            python scripts/update_coastal_v10m.py
+          fi
+      - name: Publish validated snapshot updates
+        if: always()
+        run: |
+          git config user.name coastal-data-bot
+          git config user.email coastal-data-bot@users.noreply.github.com
+          if [ -d data/coastal_v10m/latest ]; then git add data/coastal_v10m/latest/; fi
+          git add google_earth/coastal_v10m/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh marine biodiversity snapshots"
+          git push
+      - name: Report total acquisition failure
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

@@ -1,0 +1,44 @@
+name: Refresh marine pollution research archives
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+    - cron: '47 3 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: coastal-v10k-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-coastal-v10k.txt
+      - name: Refresh sources
+        id: refresh
+        continue-on-error: true
+        run: |
+          if [ "${{ github.event.schedule }}" = "17 3 * * *" ]; then
+            python scripts/update_coastal_v10k.py --sar-only
+          elif [ "${{ github.event.schedule }}" = "47 3 * * 1" ]; then
+            python scripts/update_coastal_v10k.py --micro-only
+          else
+            python scripts/update_coastal_v10k.py
+          fi
+      - name: Publish verified snapshots and status
+        if: always()
+        run: |
+          git config user.name "coastal-data-bot"
+          git config user.email "coastal-data-bot@users.noreply.github.com"
+          if [ -d data/coastal_v10k/latest ]; then git add data/coastal_v10k/latest/; fi
+          git add google_earth/coastal_v10k/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh marine pollution research archives"
+          git push
+      - name: Surface total acquisition failure
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

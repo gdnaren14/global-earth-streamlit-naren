@@ -1,0 +1,32 @@
+name: Update Indian coastal states weather and marine data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: coastal-v10s-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-coastal-v10s.txt
+      - run: python scripts/update_coastal_v10s.py
+        env:
+          OPEN_METEO_ENABLED: ${{ vars.OPEN_METEO_ENABLED }}
+      - run: python -m unittest discover -s tests -p test_coastal_v10s.py
+      - name: Publish validated snapshots
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/coastal_v10s/ google_earth/coastal_v10s/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh COASTAL-V1.0S provider data"
+          git push

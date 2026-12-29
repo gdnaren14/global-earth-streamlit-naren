@@ -1,0 +1,38 @@
+name: Refresh coastal observations and tides
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 0,6,12,18 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: coastal-v10h-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'numpy>=1.26' 'pandas>=2' 'netCDF4>=1.6.5,<2'
+      - name: Acquire station and satellite snapshots
+        id: acquire
+        continue-on-error: true
+        run: python -m scripts.update_coastal_v10h
+      - name: Rebuild portable Google Earth layers
+        id: export
+        continue-on-error: true
+        run: python -m scripts.build_coastal_v10h_exports
+      - name: Publish validated snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/coastal_v10h/latest/ google_earth/coastal_v10h/
+          git diff --cached --quiet || git commit -m "Refresh COASTAL-V1.0H observations"
+          git push
+      - name: Report complete acquisition or export failure
+        if: steps.acquire.outcome == 'failure' || steps.export.outcome == 'failure'
+        run: exit 1

@@ -1,0 +1,36 @@
+name: Refresh coastal climate and ocean data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '21 1,7,13,19 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: coastal-v10f-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install "numpy>=1.26" "pandas>=2" "netCDF4>=1.6.5,<2"
+      - name: Acquire and validate providers
+        id: acquisition
+        continue-on-error: true
+        run: python -m scripts.update_coastal_v10f
+      - name: Regenerate Google Earth KMZ layers
+        run: python -m scripts.build_coastal_v10f_exports
+      - name: Publish snapshots and status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/coastal_v10f/latest/ google_earth/coastal_v10f/
+          git diff --cached --quiet || git commit -m "Refresh COASTAL-V1.0F data"
+          git push
+      - name: Flag complete acquisition failure
+        if: steps.acquisition.outcome == 'failure'
+        run: exit 1

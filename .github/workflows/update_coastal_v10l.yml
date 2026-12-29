@@ -1,0 +1,44 @@
+name: Refresh fisheries and ocean productivity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '26 4 * * *'
+    - cron: '56 4 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: coastal-v10l-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-coastal-v10l.txt
+      - name: Refresh provider snapshots
+        id: refresh
+        continue-on-error: true
+        run: |
+          if [ "${{ github.event.schedule }}" = "26 4 * * *" ]; then
+            python scripts/update_coastal_v10l.py --ocean-only
+          elif [ "${{ github.event.schedule }}" = "56 4 * * 1" ]; then
+            python scripts/update_coastal_v10l.py --annual-only
+          else
+            python scripts/update_coastal_v10l.py
+          fi
+      - name: Publish verified data and exports
+        if: always()
+        run: |
+          git config user.name coastal-data-bot
+          git config user.email coastal-data-bot@users.noreply.github.com
+          if [ -d data/coastal_v10l/latest ]; then git add data/coastal_v10l/latest/; fi
+          git add google_earth/coastal_v10l/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh fisheries and ocean research snapshots"
+          git push
+      - name: Report total acquisition failure
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

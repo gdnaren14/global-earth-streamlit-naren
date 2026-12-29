@@ -1,0 +1,30 @@
+name: Publish advanced glacier observation status
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '59 3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: glacier-v10b-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements_glacier_v10b.txt
+      - run: python scripts/update_glacier_v10b.py
+      - name: Commit status and catalogue only
+        run: |
+          git config user.name 'glacier-monitor[bot]'
+          git config user.email 'glacier-monitor[bot]@users.noreply.github.com'
+          git add data/glacier_live_v10b/latest/status.json google_earth/glacier_live_v10b/live_catalogue.kml
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh glacier publication metadata'
+            git pull --rebase
+            git push
+          fi
