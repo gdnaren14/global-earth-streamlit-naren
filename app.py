@@ -15,15 +15,31 @@ st.set_page_config(
 BASE = Path(__file__).resolve().parent
 PAGES = BASE / "pages"
 
+EQSAT_GROUP = "Earthquake Satellite & GNSS Monitoring"
+LIVE_EQ_GROUP = "Live Earthquake Event Monitoring"
+GLACIER_GROUP = "Himalayan & High Mountain Asia Glacier Inventory"
+GLACIER_LIVE_GROUP = "Global & Himalayan Glacier Monitoring"
 SEISMIC_GROUP = "Earthquake & Seismic Monitoring"
 COASTAL_GROUP = "Coastline & Coastal Monitoring"
-COASTAL_IDS = set(range(370, 388))
+COASTAL_IDS = set(range(370, 608))
+INDIA_S_GROUP = "Indian Coastal States & Island Territories"
+OCEAN_R_GROUP = "Indian Ocean Dynamic Weather & Circulation"
+OCEAN_Q_GROUP = "Indian Ocean, Bay of Bengal & Arabian Sea"
+CRYO_Q_GROUP = "Mountain Cryosphere & Snow Monitoring"
 
 # ---------------------------------------------
 # Scientific application groups
 # ---------------------------------------------
 
 GROUP_ORDER = [
+    LIVE_EQ_GROUP,
+    EQSAT_GROUP,
+    GLACIER_LIVE_GROUP,
+    GLACIER_GROUP,
+    INDIA_S_GROUP,
+    OCEAN_R_GROUP,
+    OCEAN_Q_GROUP,
+    CRYO_Q_GROUP,
     COASTAL_GROUP,
     SEISMIC_GROUP,
     "Scientific Applications",
@@ -43,6 +59,113 @@ GROUP_ORDER = [
 ]
 
 EXPECTED = (
+    "710_Global_Glacier_Inventory.py",
+    "711_Himalayan_Glacier_Inventory_Monitor.py",
+    "712_Indian_Himalayan_State_Glaciers.py",
+    "713_Global_Glacier_Mass_Change.py",
+    "714_Himalayan_Annual_Mass_Change.py",
+    "715_Glacier_Optical_Radar_Acquisitions.py",
+    "716_ICESat2_Glacier_Altimetry.py",
+    "717_Glacier_Snow_Cover_Acquisitions.py",
+    "718_ITS_LIVE_Glacier_Velocity.py",
+    "719_Glacier_Outline_and_Lake_Change.py",
+    "720_Glacier_Elevation_Change.py",
+    "721_Glacier_Monitoring_Data_Status.py",
+    "722_Sentinel2_Glacier_Boundary_Candidates.py",
+    "723_Landsat_Glacier_Retreat_Comparison.py",
+    "724_Glacier_NDSI_Snow_Mapping.py",
+    "725_Himalayan_Snowline_Elevation.py",
+    "726_Glacier_Accumulation_Ablation_Proxy.py",
+    "727_Glacier_Velocity_RGI_Mask.py",
+    "728_ICESat2_ATL06_Elevation.py",
+    "729_ICESat2_Glacier_Elevation_Change.py",
+    "730_HMA_Glacial_Lake_Inventory.py",
+    "731_Glacial_Lake_Growth_Analysis.py",
+    "732_Glacial_Lake_Outburst_Research_Screening.py",
+    "733_Glacier_Advanced_Data_Status.py",
+    "734_Himalayan_Glacial_Lake_Satellite_Monitor.py",
+    "735_Sentinel1_SAR_Lake_Mapping.py",
+    "736_Sentinel2_Lake_Boundary_Candidates.py",
+    "737_Glacial_Lake_Water_Level.py",
+    "738_Lake_Storage_Volume_Scenario.py",
+    "739_Moraine_Dammed_Lake_Evidence.py",
+    "740_GLOF_Hypothetical_Hydrograph.py",
+    "741_Himalayan_Local_Catchment.py",
+    "742_Himalayan_Snowmelt_Runoff.py",
+    "743_Himalayan_River_Discharge.py",
+    "744_Hydrological_Scenario_Sensitivity.py",
+    "745_Integrated_Himalayan_Cryosphere.py",
+    "746_Indus_Basin_Glacier_Water_Resources.py",
+    "747_Ganga_Basin_Glacier_Water_Resources.py",
+    "748_Brahmaputra_Basin_Glacier_Water_Resources.py",
+    "749_Sutlej_Basin_Hydrology.py",
+    "750_Chenab_and_Jhelum_Basins.py",
+    "751_Yamuna_Basin_Hydrology.py",
+    "752_Nepal_Himalayan_River_Basins.py",
+    "753_Tibetan_Plateau_Drainage.py",
+    "754_Bhutan_Glacier_Fed_Rivers.py",
+    "755_Himalayan_Snow_Water_Equivalent.py",
+    "756_Satellite_Precipitation_and_Runoff_Integration.py",
+    "757_Integrated_Himalayan_Water_Resources.py",
+
+    "682_Sentinel1_Product_Discovery.py",
+    "683_NISAR_Product_Discovery.py",
+    "684_LiCSAR_Frame_Selection.py",
+    "685_Satellite_Download_Manager.py",
+    "686_Satellite_Acquisition_Scheduling.py",
+    "687_Regional_Deformation_Queue.py",
+    "688_Karnataka_Satellite_Monitoring.py",
+    "689_Himalayan_Satellite_Monitoring.py",
+    "690_Global_Deformation_Event_Archive.py",
+    "691_GNSS_InSAR_Fusion.py",
+    "692_Deformation_Change_Screening.py",
+    "693_Satellite_Monitoring_Data_Status.py",
+
+    "670_Persistent_Scatterer_InSAR.py",
+    "671_Small_Baseline_Subset_InSAR.py",
+    "672_MintPy_Time_Series.py",
+    "673_LiCSAR_LiCSBAS_Integration.py",
+    "674_Long_Term_LOS_Velocity.py",
+    "675_Himalayan_Tectonic_Deformation.py",
+    "676_Western_Ghats_Deformation.py",
+    "677_Mining_Ground_Subsidence_Research.py",
+    "678_Reservoir_Seismicity_Research.py",
+    "679_Post_Seismic_Deformation.py",
+    "680_Global_Displacement_Archive.py",
+    "681_Integrated_Geodetic_Digital_Twin.py",
+
+    "658_ESA_SNAP_Processing.py",
+    "659_SAR_Image_Registration.py",
+    "660_Interferogram_Coherence.py",
+    "661_Topographic_Phase_Correction.py",
+    "662_Interferometric_Phase_Unwrapping.py",
+    "663_Atmospheric_Phase_Correction.py",
+    "664_NISAR_Ionospheric_Correction.py",
+    "665_Ascending_Descending_Displacement.py",
+    "666_GNSS_InSAR_Comparison.py",
+    "667_Three_Dimensional_Ground_Displacement.py",
+    "668_Karnataka_Historical_Deformation.py",
+    "669_Post_Earthquake_Satellite_Queue.py",
+
+    "646_Earthdata_Authentication.py",
+    "647_Sentinel1_Product_Acquisition.py",
+    "648_NISAR_Interferogram_Acquisition.py",
+    "649_InSAR_Phase_Visualization.py",
+    "650_InSAR_Coherence_Quality.py",
+    "651_InSAR_LOS_Displacement.py",
+    "652_Bhoonidhi_Product_Integration.py",
+    "653_GNSS_Station_Displacement.py",
+    "654_Karnataka_Deformation_Monitoring.py",
+    "655_Peru_Deformation_Monitoring.py",
+    "656_Pre_Post_Optical_Comparison.py",
+    "657_Google_Earth_Deformation_Overlays.py",
+
+    "640_Earthquake_Satellite_Monitor.py",
+    "641_Satellite_SAR_Catalogue.py",
+    "642_Satellite_Optical_Imagery_Catalogue.py",
+    "643_Satellite_InSAR_Product_Catalogue.py",
+    "644_Satellite_Earthquake_Data_Status.py",
+    "645_Earthquake_Satellite_GNSS_Registry.py",
     "01_Atmospheric_Circulation.py",
     "02_Astronomical_Models.py",
     "03_Earth_Rotation.py",
@@ -189,6 +312,24 @@ def category(path):
 
     s = page_name(path).lower().replace("-", "_")
 
+    if 710 <= n <= 757:
+        return GLACIER_LIVE_GROUP
+    if 640 <= n <= 693:
+        return EQSAT_GROUP
+    if 620 <= n <= 622:
+        return LIVE_EQ_GROUP
+    if 623 <= n <= 625:
+        return GLACIER_GROUP
+
+    # Dedicated regional groups take precedence over generic coastal pages.
+    if 596 <= n <= 607:
+        return INDIA_S_GROUP
+    if 584 <= n <= 595:
+        return OCEAN_R_GROUP
+    if 581 <= n <= 583:
+        return OCEAN_Q_GROUP
+    if 569 <= n <= 580:
+        return CRYO_Q_GROUP
     # Dedicated coastal pages are registered before generic keyword categories.
     if n in COASTAL_IDS:
         return COASTAL_GROUP
@@ -461,7 +602,7 @@ def home():
     st.title("🌍 Global Earth Digital Twin")
 
     st.write(
-        "Scientific simulation and visualization · COASTAL-V1.0A + TECTONIC-V1.0C"
+        "Scientific simulation and visualization · COASTAL-V1.0S + TECTONIC-V1.0C + EQG-V1.0A + EQSAT-LIVE-V1.0E"
     )
 
     st.success(
@@ -482,17 +623,31 @@ def home():
 
     c2.metric(
         "Registered seismic pages",
-        len(seismic)
+        len(seismic) + sum(e["group"] in (LIVE_EQ_GROUP, EQSAT_GROUP) for e in CATALOG)
     )
 
     # -----------------------------------------
     # Earthquake quick access
     # -----------------------------------------
 
-    coast = [e for e in CATALOG if e["group"] == COASTAL_GROUP]
+    st.subheader("Live earthquake events and Himalayan glacier inventory")
+    for entry in CATALOG:
+        if 620 <= entry["number"] <= 625:
+            st.page_link(entry["page"], label=entry["title"])
+
+    st.subheader(GLACIER_LIVE_GROUP)
+    for entry in CATALOG:
+        if entry["group"] == GLACIER_LIVE_GROUP:
+            st.page_link(entry["page"], label=entry["title"])
+
+    st.subheader(EQSAT_GROUP)
+    for entry in CATALOG:
+        if entry["group"] == EQSAT_GROUP:
+            st.page_link(entry["page"], label=entry["title"])
+    coast = [e for e in CATALOG if e["number"] in COASTAL_IDS]
     st.subheader(COASTAL_GROUP)
-    st.caption(f"{len(coast)} installed coastal tools • shared Natural Earth coastline")
-    for number in (384, 370, 372, 379, 381, 386, 387):
+    st.caption(f"{len(coast)} installed coastal-program tools • shared Natural Earth coastline")
+    for number in (607,606,605,604,603,602,601,600,599,598,597,596,595,594,593,592,591,590,589,588,587,586,585,584,583,582,581,580,579,578,577,576,575,574,573,572,571,570,569,568, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 556, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 544, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 532, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 520, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 508, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 460,449,450,451,452,453,454,455,456,457,458,459,448, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 436, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 424, 413, 414, 416, 417, 419, 420, 421, 422, 423, 412, 401, 403, 404, 406, 407, 408, 409, 410, 411, 400, 384, 370, 372, 379, 381, 386, 387):
         for entry in coast:
             if entry["number"] == number:
                 st.page_link(entry["page"], label=entry["title"])
@@ -501,9 +656,45 @@ def home():
         if absent:
             st.warning(f"Missing coastal page IDs: {absent}")
         else:
-            st.success("All 18 coastal page scripts found.")
+            st.success("All 238 coastal page scripts found.")
         for asset in ("data/coastal_v10a/coastlines.geojson",
                       "live_engine/coastal_v10a/ui.py",
+                      "live_engine/coastal_v10b/ui.py",
+                      "live_engine/coastal_v10c/ui.py",
+                      "live_engine/coastal_v10d/ui.py",
+                      "live_engine/coastal_v10e/ui.py",
+                      "live_engine/coastal_v10f/ui.py",
+                      "live_engine/coastal_v10g/ui.py",
+                      "live_engine/coastal_v10h/ui.py",
+                      "data/coastal_v10h/README_DATA.md",
+                      "live_engine/coastal_v10i/ui.py",
+                      "live_engine/coastal_v10j/ui.py",
+                      "live_engine/coastal_v10s/ui.py",
+                      "data/coastal_v10s/README_DATA.md",
+                      "live_engine/coastal_v10r/ui.py",
+                      "data/coastal_v10r/README_DATA.md",
+                      "live_engine/coastal_v10q/ui.py",
+                      "data/coastal_v10q/README_DATA.md",
+                      "live_engine/coastal_v10p/ui.py",
+                      "data/coastal_v10p/README_DATA.md",
+                      "live_engine/coastal_v10o/ui.py",
+                      "data/coastal_v10o/README_DATA.md",
+                      "live_engine/coastal_v10n/ui.py",
+                      "data/coastal_v10n/README_DATA.md",
+                      "live_engine/coastal_v10m/ui.py",
+                      "data/coastal_v10m/README_DATA.md",
+                      "live_engine/coastal_v10l/ui.py",
+                      "data/coastal_v10l/README_DATA.md",
+                      "live_engine/coastal_v10k/ui.py",
+                      "data/coastal_v10k/README_DATA.md",
+                      "data/coastal_v10j/README_DATA.md",
+                      "data/coastal_v10i/README_DATA.md",
+                      "data/coastal_v10g/README_DATA.md",
+                      "data/coastal_v10f/README_DATA.md",
+                      "data/coastal_v10e/README_DATA.md",
+                      "data/coastal_v10d/README_DATA.md",
+                      "data/coastal_v10c/README_DATA.md",
+                      "data/coastal_v10b/provenance.json",
                       "google_earth/coastal_v10a/coastline_atlas.kmz"):
             st.write(asset, "Available" if (BASE / asset).is_file() else "Missing")
         st.caption("Presence check only; live data and dependencies are not tested by navigation.")
