@@ -1,0 +1,20 @@
+{
+  "source": "s3://copernicus-dem-30m/Copernicus_DSM_COG_10_N27_00_E086_00_DEM/Copernicus_DSM_COG_10_N27_00_E086_00_DEM.tif",
+  "id": "Copernicus_DSM_COG_10_N27_00_E086_00_DEM",
+  "vertical_reference": "EGM2008 orthometric DSM reference; not lake stage",
+  "crs": "EPSG:32645",
+  "pixel_m": 90,
+  "bounds": [
+    483210,
+    3075030,
+    499050,
+    3091680
+  ],
+  "shape": [
+    185,
+    176
+  ],
+  "source_sha256": "4dfc87a0dec44a8a037164ddade45dd24bb53187176b5a14175c265bd6d20e76",
+  "sha256": "184290f311c74e2d898a4213e1a9d79d5b6134b927a1cb510d5b29afd972fee6",
+  "retrieved_utc": "2026-12-25T12:05:10.824045+00:00"
+}

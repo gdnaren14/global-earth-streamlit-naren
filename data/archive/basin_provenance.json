@@ -1,0 +1,8 @@
+{
+  "source": "https://data.hydrosheds.org/file/hydrobasins/standard/hybas_as_lev06_v1c.zip",
+  "sha256": "7131e675b93e4e0d1185fa597c966026c8fc25cb4616ab0622505fa3caf2ce2c",
+  "reference": "Lehner and Grill (2013), HydroBASINS v1c standard Asia level 6; derived upstream unions; https://doi.org/10.1002/hyp.9740",
+  "license": "https://www.hydrosheds.org/products/hydrobasins",
+  "rgi": "RGI Consortium, RGI 7.0, DOI 10.5067/F6JMOVY5NAVZ; centroid-assigned whole glacier reference area, approximately year 2000",
+  "caution": "Study catchments are source sub-basin downstream endpoint networks, not exact anchor gauge catchments or official named river basin/treaty boundaries. Cross-border geography, no jurisdiction claims."
+}

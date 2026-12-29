@@ -1,0 +1,9 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=86.79,27.84,86.94,27.93",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "license": "ODbL 1.0 https://www.openstreetmap.org/copyright",
+  "retrieved_utc": "2026-12-25T20:10:00.739499+00:00",
+  "raw_sha256": "7984a13722fb15670c3db77c76cf261cd74dad963e344a2168ccc26a5f8e7416",
+  "features": 686,
+  "scope": "Mapped ways and tagged nodes clipped to rectangle; no relations; not complete infrastructure inventory."
+}
