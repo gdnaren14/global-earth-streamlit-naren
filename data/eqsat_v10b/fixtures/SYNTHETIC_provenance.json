@@ -1,0 +1,18 @@
+{
+  "threshold": 0.4,
+  "reference_row": 10,
+  "reference_col": 10,
+  "reference_phase_rad": -0.023797775344794984,
+  "reference_samples": 25,
+  "component": 1,
+  "wavelength_m": 0.24,
+  "phase_to_los_sign": 1,
+  "positive_los_definition": "Increasing radar range (away from sensor), per analyst-verified convention",
+  "valid_pixels": 6488,
+  "total_pixels": 8000,
+  "valid_fraction": 0.811,
+  "data_class": "SYNTHETIC",
+  "source": "SYNTHETIC training fixture \u2014 not a satellite observation",
+  "epsg": 32643,
+  "interpretation": "Training example only; not actual earthquake deformation"
+}

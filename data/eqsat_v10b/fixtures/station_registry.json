@@ -1,0 +1,14 @@
+{
+  "IISC": {
+    "name": "Bengaluru, Karnataka, India",
+    "lat": 13.021,
+    "lon": 77.57,
+    "region": "Karnataka"
+  },
+  "AREQ": {
+    "name": "Arequipa, Peru",
+    "lat": -16.466,
+    "lon": -71.493,
+    "region": "Peru"
+  }
+}

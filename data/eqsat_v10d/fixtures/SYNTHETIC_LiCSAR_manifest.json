@@ -1,0 +1,50 @@
+{
+  "confirmed_same_grid_frame_sign_reference_components": true,
+  "source": "SYNTHETIC LiCSAR-format inputs \u2014 not satellite observations",
+  "wavelength_m": 0.0555,
+  "phase_to_away_sign": 1,
+  "coherence_scale": 255,
+  "zero_phase_nodata": false,
+  "reference_pixel": [
+    0,
+    0
+  ],
+  "pairs": [
+    {
+      "earlier": "2024-01-01",
+      "later": "2024-02-18",
+      "phase": "SYNTHETIC_20240101_20240218.geo.unw.tif",
+      "coherence": "SYNTHETIC_20240101_20240218.geo.cc.tif"
+    },
+    {
+      "earlier": "2024-02-18",
+      "later": "2024-04-06",
+      "phase": "SYNTHETIC_20240218_20240406.geo.unw.tif",
+      "coherence": "SYNTHETIC_20240218_20240406.geo.cc.tif"
+    },
+    {
+      "earlier": "2024-04-06",
+      "later": "2024-05-24",
+      "phase": "SYNTHETIC_20240406_20240524.geo.unw.tif",
+      "coherence": "SYNTHETIC_20240406_20240524.geo.cc.tif"
+    },
+    {
+      "earlier": "2024-05-24",
+      "later": "2024-07-11",
+      "phase": "SYNTHETIC_20240524_20240711.geo.unw.tif",
+      "coherence": "SYNTHETIC_20240524_20240711.geo.cc.tif"
+    },
+    {
+      "earlier": "2024-07-11",
+      "later": "2024-08-28",
+      "phase": "SYNTHETIC_20240711_20240828.geo.unw.tif",
+      "coherence": "SYNTHETIC_20240711_20240828.geo.cc.tif"
+    },
+    {
+      "earlier": "2024-08-28",
+      "later": "2024-10-15",
+      "phase": "SYNTHETIC_20240828_20241015.geo.unw.tif",
+      "coherence": "SYNTHETIC_20240828_20241015.geo.cc.tif"
+    }
+  ]
+}

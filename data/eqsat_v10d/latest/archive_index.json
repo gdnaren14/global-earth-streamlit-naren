@@ -1,0 +1,104 @@
+{
+  "indexed_utc": "2026-12-25T11:25:48+00:00",
+  "status": "Local file index \u2014 no remote image ingestion or validation",
+  "providers": [
+    {
+      "provider": "COMET LiCSAR",
+      "type": "Sentinel-1 geocoded interferogram products",
+      "url": "https://comet.nerc.ac.uk/comet-lics-portal/",
+      "status": "External portal; manual frame selection"
+    },
+    {
+      "provider": "NASA ASF DAAC",
+      "type": "SAR and NISAR catalogue / products",
+      "url": "https://search.asf.alaska.edu/",
+      "status": "External portal; data access may require Earthdata login"
+    },
+    {
+      "provider": "Copernicus Data Space",
+      "type": "Sentinel-1 products",
+      "url": "https://dataspace.copernicus.eu/",
+      "status": "External portal; account may be required"
+    },
+    {
+      "provider": "MintPy",
+      "type": "Local processing and import documentation",
+      "url": "https://mintpy.readthedocs.io/en/stable/",
+      "status": "External engine; not a satellite data server"
+    },
+    {
+      "provider": "LiCSBAS",
+      "type": "Local time series processing",
+      "url": "https://github.com/yumorishita/LiCSBAS2",
+      "status": "External engine; not executed"
+    }
+  ],
+  "files": [
+    {
+      "file": "google_earth/eqsat_v10d/SYNTHETIC_global_velocity.kmz",
+      "region": "global",
+      "source": "SYNTHETIC Demonstration grid \u2014 not actual observations",
+      "data_class": "SYNTHETIC",
+      "first_date": "2024-01-01",
+      "last_date": "2026-10-05",
+      "kind": "velocity",
+      "sha256": "005bd156dd1735d0c64144e777969596719e7dfc54df2ffe4c432abf3f3c6905",
+      "bytes": 3118
+    },
+    {
+      "file": "google_earth/eqsat_v10d/SYNTHETIC_himalaya_velocity.kmz",
+      "region": "himalaya",
+      "source": "SYNTHETIC Himalayan research window \u2014 not actual observations",
+      "data_class": "SYNTHETIC",
+      "first_date": "2024-01-01",
+      "last_date": "2026-10-05",
+      "kind": "velocity",
+      "sha256": "c20d8855310425602c69e7a29a1727d00f150b06d7e6b9dd9d73814d54e3aabf",
+      "bytes": 3131
+    },
+    {
+      "file": "google_earth/eqsat_v10d/SYNTHETIC_western_ghats_velocity.kmz",
+      "region": "western_ghats",
+      "source": "SYNTHETIC Western Ghats / Karnataka research window \u2014 not actual observations",
+      "data_class": "SYNTHETIC",
+      "first_date": "2024-01-01",
+      "last_date": "2026-10-05",
+      "kind": "velocity",
+      "sha256": "da86e107c4e78dcfe42fd077d4505ec24a5294f6048d3e73373196db9adf14ad",
+      "bytes": 3146
+    },
+    {
+      "file": "google_earth/eqsat_v10d/SYNTHETIC_mining_velocity.kmz",
+      "region": "mining",
+      "source": "SYNTHETIC Hypothetical mining research window \u2014 not actual observations",
+      "data_class": "SYNTHETIC",
+      "first_date": "2024-01-01",
+      "last_date": "2026-10-05",
+      "kind": "velocity",
+      "sha256": "00226ea50e756bb12071cde381f02f7fa430ef1fb56e5b22351b4fac63bf116d",
+      "bytes": 3136
+    },
+    {
+      "file": "google_earth/eqsat_v10d/SYNTHETIC_reservoir_velocity.kmz",
+      "region": "reservoir",
+      "source": "SYNTHETIC Hypothetical reservoir research window \u2014 not actual observations",
+      "data_class": "SYNTHETIC",
+      "first_date": "2024-01-01",
+      "last_date": "2026-10-05",
+      "kind": "velocity",
+      "sha256": "f386ac4fec8020a66dbd70d55889f6e1a4e312778f8844d2a339560074dddb55",
+      "bytes": 3134
+    },
+    {
+      "file": "google_earth/eqsat_v10d/SYNTHETIC_peru_velocity.kmz",
+      "region": "peru",
+      "source": "SYNTHETIC Peru research window \u2014 not actual observations",
+      "data_class": "SYNTHETIC",
+      "first_date": "2024-01-01",
+      "last_date": "2026-10-05",
+      "kind": "velocity",
+      "sha256": "7591a25f0808eb6b1aaa799998efd45821c9b2f83a68c1f9c40bc77b46eda010",
+      "bytes": 3121
+    }
+  ]
+}

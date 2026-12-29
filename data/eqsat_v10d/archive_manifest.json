@@ -1,0 +1,56 @@
+[
+  {
+    "file": "google_earth/eqsat_v10d/SYNTHETIC_global_velocity.kmz",
+    "region": "global",
+    "source": "SYNTHETIC Demonstration grid \u2014 not actual observations",
+    "data_class": "SYNTHETIC",
+    "first_date": "2024-01-01",
+    "last_date": "2026-10-05",
+    "kind": "velocity"
+  },
+  {
+    "file": "google_earth/eqsat_v10d/SYNTHETIC_himalaya_velocity.kmz",
+    "region": "himalaya",
+    "source": "SYNTHETIC Himalayan research window \u2014 not actual observations",
+    "data_class": "SYNTHETIC",
+    "first_date": "2024-01-01",
+    "last_date": "2026-10-05",
+    "kind": "velocity"
+  },
+  {
+    "file": "google_earth/eqsat_v10d/SYNTHETIC_western_ghats_velocity.kmz",
+    "region": "western_ghats",
+    "source": "SYNTHETIC Western Ghats / Karnataka research window \u2014 not actual observations",
+    "data_class": "SYNTHETIC",
+    "first_date": "2024-01-01",
+    "last_date": "2026-10-05",
+    "kind": "velocity"
+  },
+  {
+    "file": "google_earth/eqsat_v10d/SYNTHETIC_mining_velocity.kmz",
+    "region": "mining",
+    "source": "SYNTHETIC Hypothetical mining research window \u2014 not actual observations",
+    "data_class": "SYNTHETIC",
+    "first_date": "2024-01-01",
+    "last_date": "2026-10-05",
+    "kind": "velocity"
+  },
+  {
+    "file": "google_earth/eqsat_v10d/SYNTHETIC_reservoir_velocity.kmz",
+    "region": "reservoir",
+    "source": "SYNTHETIC Hypothetical reservoir research window \u2014 not actual observations",
+    "data_class": "SYNTHETIC",
+    "first_date": "2024-01-01",
+    "last_date": "2026-10-05",
+    "kind": "velocity"
+  },
+  {
+    "file": "google_earth/eqsat_v10d/SYNTHETIC_peru_velocity.kmz",
+    "region": "peru",
+    "source": "SYNTHETIC Peru research window \u2014 not actual observations",
+    "data_class": "SYNTHETIC",
+    "first_date": "2024-01-01",
+    "last_date": "2026-10-05",
+    "kind": "velocity"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "threshold": 0.45,
+  "reference_row": 10,
+  "reference_col": 10,
+  "reference_phase_rad": -10.666370614359177,
+  "reference_samples": 1,
+  "component": 1,
+  "wavelength_m": 0.0555,
+  "phase_to_los_sign": 1,
+  "positive_los_definition": "Increasing radar range (away from sensor), per analyst-verified convention",
+  "valid_pixels": 5658,
+  "total_pixels": 6048,
+  "valid_fraction": 0.935515873015873,
+  "source": "SYNTHETIC prepared compatible radar arrays \u2014 NOT Karnataka observations",
+  "registration": {
+    "row_shift": -2,
+    "col_shift": 3,
+    "correlation": 1.0000000000000002,
+    "runner_up_margin": 0.9589582851729668,
+    "overlap": 5670,
+    "ambiguous": false
+  },
+  "unwrap": {
+    "valid_pixels": 5658,
+    "components": 1,
+    "edge_inconsistencies": 0,
+    "valid_edges": 11165,
+    "warning": "Local unwrapping, not SNAPHU; unresolved phase alias may remain"
+  },
+  "corrections": [
+    {
+      "type": "topographic",
+      "sign_subtracted": 1
+    },
+    {
+      "type": "tropospheric",
+      "sign_subtracted": 1
+    },
+    {
+      "type": "ionospheric",
+      "sign_subtracted": 1
+    }
+  ],
+  "warning": "Prepared compatible raster approximation; local unwrapping and residual phase may be ambiguous. No earthquake attribution."
+}

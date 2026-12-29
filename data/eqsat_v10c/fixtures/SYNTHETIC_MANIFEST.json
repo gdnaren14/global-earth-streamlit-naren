@@ -1,0 +1,36 @@
+{
+  "prepared_confirmed": true,
+  "common_grid_confirmed": true,
+  "source": "SYNTHETIC prepared radar pair; no satellite measurements",
+  "acquisition_dates": [
+    "synthetic before",
+    "synthetic after"
+  ],
+  "epsg": 32643,
+  "wavelength_m": 0.0555,
+  "phase_to_los_sign": 1,
+  "reference_pixel": [
+    10,
+    10
+  ],
+  "corrections": [
+    {
+      "type": "topographic",
+      "array": "topo",
+      "already_applied": false,
+      "sign_subtracted": 1
+    },
+    {
+      "type": "tropospheric",
+      "array": "tropo",
+      "already_applied": false,
+      "sign_subtracted": 1
+    },
+    {
+      "type": "ionospheric",
+      "array": "iono",
+      "already_applied": false,
+      "sign_subtracted": 1
+    }
+  ]
+}

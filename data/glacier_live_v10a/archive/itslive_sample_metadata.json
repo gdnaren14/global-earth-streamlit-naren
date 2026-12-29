@@ -1,0 +1,31 @@
+{
+  "id": "S2C_MSIL1C_20261219T053241_N0513_R105_T44SLB_20261219T071925_X_S2B_MSIL1C_20261224T053239_N0513_R105_T44SLB_20261224T071507_G0120V02_P079",
+  "source_url": "https://its-live-data.s3.amazonaws.com/velocity_image_pair/sentinel2/v02/N30E070/S2C_MSIL1C_20261219T053241_N0513_R105_T44SLB_20261219T071925_X_S2B_MSIL1C_20261224T053239_N0513_R105_T44SLB_20261224T071507_G0120V02_P079.nc",
+  "retrieved": "2026-12-25T11:40:52.744453+00:00",
+  "bytes": 2170671,
+  "sha256": "7657ae96d235e3808ad86eccb41d58a37e82f3225faa78059e86432ff64737f5",
+  "date1": "20261219T05:32:41.",
+  "date2": "20261224T05:32:39.",
+  "source": "NASA MEaSUREs ITS_LIVE project. Processed by ASF DAAC HyP3 2026 using the hyp3_autorift plugin version 0.28.4 running autoRIFT version 2.1.1. Contains modified Copernicus Sentinel data 2026, processed by ESA",
+  "references": "When using this data, please acknowledge the source (see global source attribute) and cite:\n* Gardner, A. S., Moholdt, G., Scambos, T., Fahnestock, M., Ligtenberg, S., van den Broeke, M.,\n  and Nilsson, J., 2018. Increased West Antarctic and unchanged East Antarctic ice discharge over\n  the last 7 years. The Cryosphere, 12, p.521. https://doi.org/10.5194/tc-12-521-2018\n* Lei, Y., Gardner, A. and Agram, P., 2021. Autonomous Repeat Image Feature Tracking (autoRIFT)\n  and Its Application for Tracking Ice Displacement. Remote Sensing, 13(4), p.749.\n  https://doi.org/10.3390/rs13040749\n\nAdditionally, DOI's are provided for the software used to generate this data:\n* autoRIFT: https://doi.org/10.5281/zenodo.4025445\n* HyP3 autoRIFT plugin: https://doi.org/10.5281/zenodo.4037016\n* HyP3 processing environment: https://doi.org/10.5281/zenodo.3962581",
+  "stac_properties": {
+    "created": "2026-12-24T16:20:47Z",
+    "date_dt": 5.0,
+    "updated": "2026-12-24T16:20:47Z",
+    "version": "002",
+    "datetime": "2026-12-21T17:32:40Z",
+    "latitude": 33.0276,
+    "platform": "S2C",
+    "longitude": 79.2644,
+    "proj:code": "EPSG:32644",
+    "scene_1_id": "S2C_MSIL1C_20261219T053241_N0513_R105_T44SLB_20261219T071925",
+    "scene_2_id": "S2B_MSIL1C_20261224T053239_N0513_R105_T44SLB_20261224T071507",
+    "end_datetime": "2026-12-24T05:32:39Z",
+    "mid_datetime": "2026-12-21T17:32:40Z",
+    "scene_1_frame": "T44SLB",
+    "scene_2_frame": "T44SLB",
+    "start_datetime": "2026-12-19T05:32:41Z",
+    "sat:orbit_state": "N/A",
+    "percent_valid_pixels": 79
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-12-25T11:02:27.664440+00:00",
+  "stations": [
+    {
+      "station": "IISC",
+      "status": "unavailable",
+      "error_type": "HTTPError",
+      "http_status": 503,
+      "last_solution": null
+    },
+    {
+      "station": "AREQ",
+      "status": "unavailable",
+      "error_type": "HTTPError",
+      "http_status": 503,
+      "last_solution": null
+    }
+  ]
+}
