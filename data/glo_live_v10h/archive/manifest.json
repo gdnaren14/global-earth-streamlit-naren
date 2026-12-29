@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "basin_glaciers.csv.gz": "10aa6e3592cd414b28a4e3a36d20611cbf4f810aace4d3ab376381299671ffda",
+    "gdacs_history.json": "c8d3b39840425d4856d25c0c8bb6bb2cba99d30633d3a1437aefc5e9653f05d7",
+    "basin_provenance.json": "c1b97c58a02dd0950f6aed16251645c15b6b9173babaac8b4c4af7e26eb61267",
+    "flood_legend.png": "58458a7108ebc4651cfaa77d9333e744145f9f5f6f6de183cbb171ba1691c8b9",
+    "flood_2025-08-15.png": "a48a1983df005245f8602d3fba05e3b2539ff0a6e5866f33a15580f7bdc90019",
+    "river_grid_selection.json": "93edfe20cb48862529a8b25a8203248daa0e1c7e27b536bdc26ca8f89775fa5b",
+    "discharge_reference.json": "edf8a1ae399e3b8ad5f34fe148eaffc73fdb86f1a5afc79faf36df0bd4905664",
+    "case_studies.csv": "ea59ab5ef7a55321f4855e2ea3994ed16dd692af5c41439b9e63b431925266d7",
+    "basins.geojson": "6ec72ee391a6a8eaa2e2dd6fe3187417c701fb1b121e74e00bf92c192875d871",
+    "weather_reference.json": "4411ba79e628b499413debcca11fba1308073b9ae24b78035e07c0faa17fae4e"
+  }
+}

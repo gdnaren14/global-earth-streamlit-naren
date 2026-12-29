@@ -1,0 +1,4 @@
+case_id,reference_date,name,region,source,source_url,interpretation
+2022_indus,2022-08-31,Pakistan flooding,Indus river region,NASA Landsat report,https://science.nasa.gov/earth/earth-observatory/devastating-floods-in-pakistan-150279/,Historical satellite reported event; reference date is not onset
+2023_teesta,2023-10-04,South Lhonak lake outburst,Sikkim and Teesta region,ISRO NRSC,https://www.isro.gov.in/Satellite_studies_South_Lhonak_Lake.html,Satellite lake-change study; not an inundation polygon
+2024_nepal,2024-09-28,Late September floods and landslides,Nepal,Copernicus GloFAS report,https://global-flood.emergency.copernicus.eu/news/181-floods-and-landslides-in-nepal-late-september-2024/,Reported rainfall and flooding period; not a complete event catalogue
