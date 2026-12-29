@@ -1,0 +1,431 @@
+{
+  "us_mpa": {
+    "kind": "NOAA MPA Inventory 2023 service: US publicly designated administrative sites, source reference coordinates; not site extents",
+    "license": "Public domain; not for navigation",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.148669+00:00",
+        "sha256": "38fe53493197e9b95f71923289fe190409a91e6c8c4b7cb52f18359767eea838",
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/NOAA_MPA_Inventory_2023/FeatureServer/0/query?where=1%3D1&outFields=FID%2CSite_ID%2CSite_Name%2CState%2CAreaMar%2CIUCNcat%2CLatitude%2CLongitude&returnGeometry=false&f=json&resultRecordCount=2000"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.148709+00:00",
+        "sha256": "e6d4cb336af1d51224ff8dd50d8835db937e32fb177d6eb466dd2bb70845ba5d",
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/NOAA_MPA_Inventory_2023/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.148750+00:00",
+        "sha256": "7599d7959beb2e1f5eb5377225a336234935ba726d5e73e1bd3aab620398c87b",
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/NOAA_MPA_Inventory_2023/FeatureServer/0?f=json"
+      }
+    ],
+    "unit": "km² marine area",
+    "valid_through": "2023 inventory"
+  },
+  "obis_karnataka": {
+    "contributor_query": "https://api.obis.org/v3/dataset?geometry=POLYGON%28%2869+11%2C76+11%2C76+17%2C69+17%2C69+11%29%29&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:20.985880+00:00",
+        "sha256": "2bbd36c2e594fa9a1d9a01c5203c6597adb5b45a6c36ab315daecc62e1f1ba47",
+        "url": "https://api.obis.org/v3/occurrence/grid/3?geometry=POLYGON%28%2869+11%2C76+11%2C76+17%2C69+17%2C69+11%29%29&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:25:20.985914+00:00",
+        "sha256": "22c89e2f0de64a11aa51241ee739111ff16ee50823297a5ef8222c917dd0876e",
+        "url": "https://api.obis.org/v3/statistics?geometry=POLYGON%28%2869+11%2C76+11%2C76+17%2C69+17%2C69+11%29%29&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.459539+00:00",
+        "sha256": "50f315a0ec43ce182b4733c0264993d11d8969573993ebcb5ef72e2f5add0ccd",
+        "url": "https://api.obis.org/v3/dataset?geometry=POLYGON%28%2869+11%2C76+11%2C76+17%2C69+17%2C69+11%29%29&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 113,
+      "missing_rights": 2,
+      "records": 56991,
+      "returned_dataset_count": 113
+    }
+  },
+  "fsi_karnataka": {
+    "kind": "Forest Survey of India ISFR 2023, Table 3.4 (transcribed official raster assessment)",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25",
+        "table": "3.4",
+        "transcribed_csv_sha256": "b935c76c1608dc14e73a1ed30fa69da2ff1045b7df6e88b7f52b36c81a99f327",
+        "url": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf#page=131"
+      }
+    ],
+    "valid_through": "2023 assessment"
+  },
+  "obis_turtle": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Chelonioidea&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.010122+00:00",
+        "sha256": "3b977ca179de19808947839caa3e1b886d16244dce4b1498af1f9247224a4186",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?scientificname=Chelonioidea&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.774895+00:00",
+        "sha256": "84ae6fbd0efacc721855f28972b2bde7494e21c2e2ffb594d4e12862073fe252",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Chelonioidea&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 785,
+      "missing_rights": 3,
+      "records": 420497,
+      "returned_dataset_count": 785
+    }
+  },
+  "turtle_decades": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Chelonioidea&enddate=2020-12-31",
+    "kind": "OBIS Chelonioidea historical occurrence record totals per decade; not population trends or individual migration tracks",
+    "license": "Noncommercial research only, retain OBIS contributor credit",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.047951+00:00",
+        "sha256": "59a0d24f175c959b8e125783812687f7433e68a3159263bdf8d421f1a05111c4",
+        "url": "https://api.obis.org/v3/statistics/years?scientificname=Chelonioidea&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.774895+00:00",
+        "sha256": "84ae6fbd0efacc721855f28972b2bde7494e21c2e2ffb594d4e12862073fe252",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Chelonioidea&enddate=2020-12-31"
+      }
+    ],
+    "unit": "records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 785,
+      "missing_rights": 3,
+      "records": 420497,
+      "returned_dataset_count": 785
+    }
+  },
+  "obis_cetacea": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Cetacea&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:20.996845+00:00",
+        "sha256": "64154f6b093ad44a0ceda610fca44269ca8ad1f3bcde88a360eb0d5c4eb8619a",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?scientificname=Cetacea&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.662411+00:00",
+        "sha256": "e0cad6d85ecddfefa6519d7139d951fc607bec63198d9337231bdf64a141ac4e",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Cetacea&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 1273,
+      "missing_rights": 5,
+      "records": 1914245,
+      "returned_dataset_count": 1273
+    }
+  },
+  "obis_india": {
+    "contributor_query": "https://api.obis.org/v3/dataset?geometry=POLYGON%28%2865+4%2C98+4%2C98+26%2C65+26%2C65+4%29%29&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:20.975186+00:00",
+        "sha256": "cc3c8950da8b3af6f82daedd1b77a369a71a62ce1e7da574c478b406d9861641",
+        "url": "https://api.obis.org/v3/occurrence/grid/3?geometry=POLYGON%28%2865+4%2C98+4%2C98+26%2C65+26%2C65+4%29%29&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:25:20.975222+00:00",
+        "sha256": "f34ecc66d947bb08255f7b9bdbd73d567750e35d226ccf71401a245980a3a168",
+        "url": "https://api.obis.org/v3/statistics?geometry=POLYGON%28%2865+4%2C98+4%2C98+26%2C65+26%2C65+4%29%29&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.385270+00:00",
+        "sha256": "bccb13c44be6b4de5b2b67dafef3f7849f3015c1db4810cc2e08d17035fbb29b",
+        "url": "https://api.obis.org/v3/dataset?geometry=POLYGON%28%2865+4%2C98+4%2C98+26%2C65+26%2C65+4%29%29&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 251,
+      "missing_rights": 2,
+      "records": 436661,
+      "returned_dataset_count": 251
+    }
+  },
+  "obis_seagrass_cym": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Cymodoceaceae&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.044615+00:00",
+        "sha256": "a0ab8b0d9e327fb33b512649b7a6d7bf842f2a7f6ef4f38769a0cc062cb93937",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?scientificname=Cymodoceaceae&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.815018+00:00",
+        "sha256": "5757f1644974d043b1b4862c56fd58da5d9ff7416e3ae7d0ed13e7c6b99deb26",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Cymodoceaceae&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 81,
+      "missing_rights": 0,
+      "records": 87483,
+      "returned_dataset_count": 81
+    }
+  },
+  "reef_stations": {
+    "kind": "NOAA CRW Regional Virtual Stations (regional satellite heat-stress summaries; not reef polygons)",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T02:56:13.368285+00:00",
+        "sha256": "b2b15cd365aa6dfd0eb9c627afd5fcca40c4657e6c2f97e1600206ba4577e1db",
+        "url": "https://coralreefwatch.noaa.gov/product/vs/CRW_RVS_Name_and_Marker_Location.xlsx"
+      },
+      {
+        "retrieved_utc": "2026-12-25T02:55:41.242360+00:00",
+        "sha256": "d7572d963b41ab139b71226eff34f43b9b6aa381d3787e76c7d55cdab50e4345",
+        "url": "https://www.coralreefwatch.noaa.gov/product/vs/data.php"
+      }
+    ],
+    "valid_through": "2026-12-23"
+  },
+  "gmw_v4": {
+    "kind": "Global Mangrove Watch v4.0.19 2020 remapped baseline (NOT comparable to v3 as change)",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T02:55:40.296661+00:00",
+        "sha256": "f940b2cfd6de4abffaf0105ea699e4d9f1d05a4586dd67bdd3d3189a57f94e58",
+        "url": "https://zenodo.org/records/12756047/files/gmw_v4019_mng_national_extents.xlsx?download=1"
+      }
+    ],
+    "valid_through": "2020"
+  },
+  "obis_seagrass_pos": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Posidoniaceae&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.046629+00:00",
+        "sha256": "6a3129aecf6ae242c9faec67abff0e57168e318b518b361b4930ab8e44b144a1",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?scientificname=Posidoniaceae&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.819279+00:00",
+        "sha256": "8da06810a2379998a79792164de03bc7e7637e42f2d0954732f38ceabf83b76e",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Posidoniaceae&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 35,
+      "missing_rights": 0,
+      "records": 17210,
+      "returned_dataset_count": 35
+    }
+  },
+  "obis_global": {
+    "contributor_query": "https://api.obis.org/v3/dataset?enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:20.945558+00:00",
+        "sha256": "aa44d050726f6ccb406d9d1a4aad3ffcdfef2a71fa5ca10ed13631fb156bd6d8",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:25:20.945632+00:00",
+        "sha256": "fe752565f3de323a0959a00d9322186c447e8fea3238a8ad2765ae807cebc5fc",
+        "url": "https://api.obis.org/v3/statistics?enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.254208+00:00",
+        "sha256": "c9caa57cb3e6a68af894061edeaef713c8f69fc8b618513dff9f3c64c32f59ba",
+        "url": "https://api.obis.org/v3/dataset?enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 6175,
+      "missing_rights": 12,
+      "records": 167456213,
+      "returned_dataset_count": 6221
+    }
+  },
+  "gmw_history": {
+    "kind": "Global Mangrove Watch v3.0, published extent estimates and confidence limits (11 mapped epochs)",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T02:56:12.918756+00:00",
+        "sha256": "3daf4467f7f5b9649b4cfa9317b64317006f08309dd505f3d86ff0cc6256d629",
+        "url": "https://zenodo.org/records/6894273/files/gmw_v3_country_statistics_ha.xlsx?download=1"
+      }
+    ],
+    "valid_through": "2020"
+  },
+  "obis_seagrass_hal": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Halophila&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.047287+00:00",
+        "sha256": "67b426d55530541489af57980f1ceda19c79ea4074be4369edbbac8e67106e8a",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?scientificname=Halophila&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.821593+00:00",
+        "sha256": "36c5dde71bc38e5667ccbbe64386d8a3d7537690a29e039c340367c88d430da4",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Halophila&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 8,
+      "missing_rights": 0,
+      "records": 502,
+      "returned_dataset_count": 8
+    }
+  },
+  "mpa_coverage": {
+    "kind": "World Bank WDI ER.MRN.PTMR.ZS: marine protected areas (% of territorial waters), source Protected Planet WDPA/WD-OECM",
+    "license": "CC BY 4.0",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.073691+00:00",
+        "sha256": "ec95f177edfadc6b5cb7762b747620f984ff4ad136323d43dbf18cec859b65a7",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS?format=json&date=1990:2026&per_page=20000"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.074599+00:00",
+        "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+        "url": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+      }
+    ],
+    "unit": "%",
+    "valid_through": "2025"
+  },
+  "obis_seagrass_zoster": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Zosteraceae&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.042071+00:00",
+        "sha256": "8eaab3934e35955ab469d9849da1873036259a443430c6b2b1c741121409efda",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?scientificname=Zosteraceae&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.805239+00:00",
+        "sha256": "9cc7b0cb4a025c04959a6ebc73c6c20f5348092679a4873fb1ce34977096b19d",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Zosteraceae&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 130,
+      "missing_rights": 3,
+      "records": 78099,
+      "returned_dataset_count": 130
+    }
+  },
+  "obis_coral": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Scleractinia&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:20.989434+00:00",
+        "sha256": "aefdc68a52e10f86961c6c658fc1d8dc0999310a1995efb831b5f5aadef702bd",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?scientificname=Scleractinia&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.513623+00:00",
+        "sha256": "d711602bbe392e04024190aab87331ba2d8903a61f8ccf06a66b5e63d9505d36",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Scleractinia&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 449,
+      "missing_rights": 4,
+      "records": 1014778,
+      "returned_dataset_count": 449
+    }
+  },
+  "obis_fish": {
+    "contributor_query": "https://api.obis.org/v3/dataset?scientificname=Actinopterygii&enddate=2020-12-31",
+    "kind": "OBIS aggregated historical occurrence-record counts, not animal locations/density or abundance",
+    "license": "Research/noncommercial: OBIS aggregate includes CC BY-NC source datasets; contributor credits must be retained.",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.024196+00:00",
+        "sha256": "fe0d85359be46f2845dd4910942674c1131e18438204ecd5d1a36d13128c50f2",
+        "url": "https://api.obis.org/v3/occurrence/grid/2?scientificname=Actinopterygii&enddate=2020-12-31"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:27:54.965321+00:00",
+        "sha256": "b60d78daa9aaa51ae77f5199718680ae213e88497238260600e72b61963746e9",
+        "url": "https://api.obis.org/v3/dataset?scientificname=Actinopterygii&enddate=2020-12-31"
+      }
+    ],
+    "unit": "occurrence records",
+    "valid_through": "2020-12-31",
+    "contributors": {
+      "declared_dataset_total": 1569,
+      "missing_rights": 9,
+      "records": 49059499,
+      "returned_dataset_count": 1563
+    }
+  },
+  "ca_mpa": {
+    "kind": "NOAA MPA Inventory 2023 California administrative polygons, generalized for visualization at 0.005°; source area not recomputed",
+    "license": "Public domain; not for navigation or regulatory boundary determination",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.181812+00:00",
+        "sha256": "f4a5270dae572618e7b0651797ecbbb2f566ea6174d23e11099a4a1fcbd4216b",
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/NOAA_MPA_Inventory_2023/FeatureServer/0/query?where=State%3D%27CA%27&outFields=FID%2CSite_ID%2CSite_Name%2CState%2CAreaMar%2CIUCNcat&returnGeometry=true&outSR=4326&maxAllowableOffset=0.01&f=geojson&resultRecordCount=2000"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.182174+00:00",
+        "sha256": "b1ced02a8ac5becfe414e6d4a8b3f7fbcb16492c464c6000e95200b18026194d",
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/NOAA_MPA_Inventory_2023/FeatureServer/0/query?where=State%3D%27CA%27&returnCountOnly=true&f=json"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:25:21.182236+00:00",
+        "sha256": "7599d7959beb2e1f5eb5377225a336234935ba726d5e73e1bd3aab620398c87b",
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/NOAA_MPA_Inventory_2023/FeatureServer/0?f=json"
+      }
+    ],
+    "unit": "km² marine area",
+    "valid_through": "2023 inventory"
+  }
+}
