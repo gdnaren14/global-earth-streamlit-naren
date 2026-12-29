@@ -1,0 +1,13 @@
+COASTAL-V1.0E measured verification
+Baseline: released COASTAL-V1.0D cumulative Streamlit ZIP.
+Scope: CH025–CH036, package source, root navigation, new data acquisition and geographic exports.
+New scientific tests 34/34 passed. Cumulative regression 934/934 passed.
+Streamlit AppTest defaults 12/12 passed; root navigation 252 page scripts registered, 67 coastal IDs (370–436). Three initial UI failures caused by button/state key overlap were corrected before rerun.
+10/10 UI interaction checks passed using saved authentic provider responses via mocked API controls and synthetic authorized-upload fixture.
+6/6 actual initial public API requests succeeded: 5840 global (16 x 365), 2920 Ghats (8 x 365), 48 FENGAL (4 x 12) daily ERA5 precipitation records, all finite; 1152 regional GFS hourly point records (16 x 72), 72 coastal weather, 72 offshore marine point records. 3/3 repeated model refresh jobs successful. 8808 daily and 1296 hourly POINT-TIME records, not independent observations.
+Both forecast model datasets and marine model data valid 2026-12-24 00:00 to 2026-12-26 23:00 UTC; exact source query URLs, requested/returned coordinates and source UTC request timestamps in JSON. SHA-256 manifests checked. Provider issue time not established.
+FENGAL case study: 87 historical IBTrACS main-track rows in prior acquired public source archive (North Indian 2015–2024 selected columns). No continuity interpolation or causal cyclone rainfall claim.
+Mass balance tests for runoff and urban conceptual models; complete calendar day/rolling-window coverage tested; below-ground pressure-level mask and partial pressure integral checked against independent numerical expression; exact-hour pairing and missing-day handling tested.
+No real IMD measurements downloaded or redistributed. CSV and synthetic NetCDF4 import validated (fill values, reversed latitude/longitude dimension order, date decoding, units). Source-specific data license/access and validation remain external.
+No live GitHub push, native Google Earth Pro GUI, actual Streamlit Cloud, calibrated flash-flood or urban inundation, official monsoon detection, full-column IVT validation or operational hazard assessment. Model forecasts are not gauge observations.
+Packaging: three ZIP integrity/unique-entry checks passed, 252 cumulative page scripts, all untouched V1.0D entry bytes unchanged. Independent Google Earth source extracted into a fresh directory, rebuilt successfully. Nine generated KMZs and one synthetic IMD CSV CLI export parsed and contain placemarks; atlas resolves all nine sibling KMZs. This is structural source verification, not Google Earth Pro native rendering.

@@ -1,0 +1,26 @@
+COASTAL-V1.0B verification — 2026-12-23
+Environment: Python 3.12, Streamlit 1.69.0 test runner, CPU maps, local HTTP server.
+No Cloud deployment or native Google Earth Pro GUI testing was performed.
+
+PASS — cumulative unittest discovery: 849 tests (includes 13 V1.0B regressions).
+PASS — V1.0B scoped unit tests after final GroundOverlay/legend update: 13/13.
+PASS — new Streamlit entry pages 388–400: 13/13; root navigation 216 scientific pages, 31 coastal page scripts.
+PASS — 6/6 Streamlit interaction tests: weather and monsoon animation, water-level fetch, NASA map fetch, basin fetch (test fixtures), real archive crossing analysis. These are test interactions, not live observations.
+PASS — provider access:
+  NASA GIBS IMERG precipitation rate PNG: 68,695 bytes, 2025-08-15.
+  NASA GIBS VIIRS three-day flood image: 29,473 bytes, 2025-08-15.
+  NASA GIBS GHRSST MUR25 SST image: 14,539 bytes, 2025-08-15.
+  HydroBASINS Asia level 3: 45 valid features; all nine region files downloaded/parsed
+  (Africa 49, Arctic 19, Asia 45, Australasia 47, Europe 50, Greenland 4,
+   North America 29, South America 31, Siberia 18; total 292).
+  Open-Meteo marine combined sea-level height: 72 hourly timestamps.
+  Model forecast sample grid: 960 rows (20 points × 48 timestamps).
+  ERA5 sampled daily archive: 80 rows (20 points × 4 dates).
+UNAVAILABLE — NOAA OISST numeric ERDDAP request returned HTTP 503. Retry or use authorized CSV; separate NASA SST rendered imagery succeeded.
+PASS — scheduled refresh script: rain, flood, SST, UTC product date 2026-12-21; 3/3 manifest SHA256 matches. Workflow file provided, not executed on user's GitHub.
+PASS — actual India ADM2 735 polygon features; 88 approximate coastline-proximity candidates (0.10°). Provider metadata lists 736; count of downloaded geometry is 735, not a verified official register.
+PASS — historical IBTrACS subset 4,080 source rows, 116 parsed non-spur track groups, zero rejected/conflicting fixes.
+  2020–2024 start years, extent 65E,5N,100E,30N: 55 tracks examined, 53 geometry-estimated sea-to-land transitions, 0 skipped intervals. These are not official cyclone landfall counts.
+PASS — ETOPO regional archived numerical terrain 8,181 cells.
+PASS — Google Earth exports: 7 KMZ ZIP integrity/XML parses and 1 NetworkLink XML parse; local HTTP gateway returns valid KMZ with legend under mocked archived provider response.
+NOTE — Metadata, unit checks and smoke tests are not a validation of physical storm-surge, inundation or forecast skill. No emergency or navigation use.

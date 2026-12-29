@@ -1,0 +1,68 @@
+COASTAL-V1.0G — VERIFICATION REPORT
+Release context: 2026-12-24
+Baseline: local COASTAL_V1_0F_Cumulative_Streamlit.zip
+Execution: Python 3.12, local Linux CPU, scientific Python dependencies.
+
+PASS: 48/48 new unit tests, including dateline-vector omission; independent
+Google Earth package extraction, export regeneration and 48-test run.
+PASS: 1015/1015 cumulative unittest cases.
+PASS: 12/12 new Streamlit page initial runs, 17/17 interaction reruns
+(including model-hour controls, NOAA/forecast selection, historical date,
+eddy threshold, global maps, persistence map, salinity fallback/import UI,
+water-level thresholds, missing-data handling, and mocked refresh control).
+PASS: home navigation, 276 scientific pages, 91 coastal scripts, 183 seismic
+pages; all 276 page scripts compiled; no duplicate ZIP entries.
+PASS: 958 unchanged V1.0F ZIP entries verified byte-for-byte.
+PASS: all 3 ZIP CRC checks. 13 KMZ files with doc.kml, valid coordinate
+ranges and geometric placemarks; 13 local and 13 live atlas links checked.
+PASS: independent source regeneration of all 13 KMZ layers.
+PASS: preview PNG rendered and visually inspected.
+
+Archive provenance (not real-time measurements)
+- Open-Meteo marine model: 7992 hourly rows, 111 sites, Dec 24-26 UTC.
+  First-hour usable velocity/direction: 106 points. Missing fields omitted.
+- Coastal marine model: 840 hourly rows, 7 sites, Dec 24-28 UTC.
+  6 sites with usable sea levels; Kandla Gulf approach unavailable.
+- NOAA RADS: Dec 23 UTC, 11419 sample rows (2227 global, 9192 regional),
+  2221 usable global geostrophic vectors, 2208 exported after removing
+  13 dateline-crossing display vectors. SLA eddy screening: 123 candidate
+  extrema at relief >=0.008 m, 75 at relief >=0.02 m. Not confirmed eddies.
+- NOAA CRW: seven daily dates Dec 15-21 UTC, 30348 sampled cell-days.
+  Latest regional map 2311 points; latest global 2029. At least five
+  consecutive positive-category days: 1479 regional, 811 global samples.
+  Overlapping grids: counts must not be combined to infer ocean coverage.
+- NOAA WOA23 December climate normal 1991-2020: 8306 sampled rows, returned
+  depth 1.25 m, regional map 550. No present-day salinity inference.
+- NOAA OISST: 2025-07-15 and 2025-12-15, 20 points / 10 paired contrasts.
+- Live SMAP: REJECTED; inconsistent decoded time on retrieved file.
+  Climatology clearly separate. No Copernicus data obtained.
+
+Real refresh check (separate cache, four provider jobs):
+  2 success: coastal, marine heatwave (full seven-day series after retry).
+  2 failed: RADS HTTP 503; SMAP invalid timestamp, prior data not replaced.
+  Initial acquisitions separately succeeded for currents, SLA, WOA, OISST.
+  No synthetic replacement of missing values.
+
+KMZ geometry placemark inventory
+  global_geostrophic_currents       2208
+  arabian_sea_currents                470
+  bay_of_bengal_currents              283
+  somali_current                      213
+  equatorial_indian_ocean_currents    559
+  sea_level_anomaly                  9192
+  eddy_height_candidates               75
+  marine_model_currents               106
+  coastal_upwelling_sst                 20
+  marine_heatwave_daily_category     2311
+  marine_heatwave_5day_streak         1479
+  woa_salinity_climatology             550
+  coastal_model_peak_water_levels        6
+
+Limitations: no native Google Earth Pro desktop GUI test, live GitHub Actions
+or actual Streamlit Cloud deployment test. Source publication requires repo
+write access; native Earth overlays are sampled data layers, not animated
+particle flow. Existing baseline home warns about missing optional root
+earth_models.py and lunar_models.py. Previous page scripts were compiled and
+regression suite run, not every prior interactive page exercised.
+Coastal thresholds are descriptive model-window comparisons, not operational
+flood, surge, navigation or safety guidance.

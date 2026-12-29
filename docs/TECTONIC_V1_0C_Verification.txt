@@ -1,0 +1,11 @@
+TECTONIC-V1.0C Verification
+25/25 new scientific/data tests passed.
+Known synthetic regression: GNSS slopes 2, -3, 0.5 mm/year; known gradient strain exx=.02, eyy=.04, exy=.01 microstrain/year and rotation=-.02 microrad/year; recovered within numerical tolerance. These are tests, not measured Karnataka values.
+LOS validation, DEM grid checks, NOAA archive SHA-checked read, STAC mocked response parsing, fault proximity, time-window coverage, KML/KMZ passed.
+No real-time STAC or USGS connection verified; no actual raw Sentinel-1 interferogram processing, live GNSS, authorized observation records or NCS data credentials. Full Streamlit/browser/Google Earth Pro runtime and actual GitHub deployment untested. Code and scientific fixture tests executed.
+
+Cumulative A/B/C suite: 76/76 tests passed in extracted cumulative ZIP.
+Navigation filename audit: 183 scripts, 0 inferred URL-path collisions.
+Google Earth source package: standalone build of reference KMZ and server CLI passed.
+Loopback HTTP smoke tests: 4/4 (HTML, JSON, KML, invalid request), mocked event fetch.
+All three archives passed ZIP CRC verification.

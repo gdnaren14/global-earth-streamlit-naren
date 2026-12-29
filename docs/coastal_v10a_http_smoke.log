@@ -1,0 +1,6 @@
+127.0.0.1 - - [23/Dec/2026 19:16:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 19:16:18] "GET /coastline.kml HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 19:16:18] "GET /data?kind=weather&lat=12.91&lon=74.85 HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 19:16:18] "GET /live.kml?kind=rain&lat=12.91&lon=74.85 HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 19:16:18] "GET /data?kind=unknown HTTP/1.1" 400 -
+HTTP routes: 5/5 PASS

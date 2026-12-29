@@ -1,0 +1,10 @@
+COASTAL-V1.0M verification — 2026-12-25 IST
+Baseline COASTAL_V1_0L_Cumulative_Streamlit.zip.
+New unit/integrity/analysis/attribution tests: 68 passed.
+Cumulative regression: 1,381 passed (includes new tests).
+Streamlit AppTest: 12/12 new pages, 12 interactive reruns, home 348 registered pages, 163 coastal.
+Actual provider refresh checks: global, India-region, Karnataka-region OBIS historical cutoff 2020-12-31, WDI annual coverage 2025, NOAA CRW 2026-12-23: all five succeeded. Source periods are not retrieval dates.
+Actual acquisition: 11 OBIS grid queries and 11 matching contributor-query responses; record-count sums all reconcile. Global provider dataset total 6175 vs 6221 unique returned; fish 1569 vs 1563 returned. Some rights/citations absent; metadata retained, noncommercial research only; review source terms before reuse.
+World Bank WDI 2,236 available records (reported economy/World aggregates), NOAA US MPA 981 reference sites and CA 197 polygons, 139 required topology repair before display simplification. Provider counts reconcile. Dated NOAA CRW, GMW and FSI inherited verified archives with original source hashes. 
+Google Earth 13 KMZ layers, 5162 geographic placemarks, two KML network indexes; aggregate grid or administrative boundary polygons/points, not individual animal data.
+Limits: indexed observations != species richness/population abundance; regional windows != state/country borders. No recent wildlife data, tracked routes or nesting locations. CA boundaries generalized, not legal or for navigation. No actual deployment to GitHub/Streamlit Cloud or desktop Google Earth launch. 

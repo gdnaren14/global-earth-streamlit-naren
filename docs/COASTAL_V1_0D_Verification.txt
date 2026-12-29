@@ -1,0 +1,13 @@
+COASTAL-V1.0D measured verification
+Development scope: CH013–CH024, root navigation and independent Google Earth exporters.
+Baseline: released COASTAL-V1.0C cumulative ZIP (228 page scripts).
+Tests: 28 V1.0D engine tests; cumulative 900/900 unit tests PASS, including 28/28 V1.0D tests.
+12 new Streamlit default page entries rendered via AppTest; 240 root navigation pages registered.
+5 dynamic control checks using saved provider responses/mocks passed (flow terminal view, curve slider, CMR query, ERA5 fetch and VIIRS fetch).
+Scientific input: archived NOAA ETOPO 2022 81×101 sample (8181 cells; checksum matched). Positive land 6289; 142 unresolved interior pits. 960 computed directed links at >=200 km² upstream area. Terminal area and cell-count conservation, strictly downhill edges and watershed upstream totals verified.
+Largest modeled contributing area in this grid (not official catchment): 19045.74326974858 km²; sample outlet cell 14.808333333333335° N, 78.20833333333331° E.
+Actual data retrieval: 5/5 archive jobs success (4 NASA CMR collections × 12 metadata records; 6 ERA5 histories × 365 dates, 2190 values all present). 4/4 repeated public metadata refresh jobs success. NASA VIIRS 2025-08-15 WMS Karnataka region requested; provider returned valid 700×500 PNG (3158 bytes), no coverage or observed event asserted. Older actual VIIRS imagery bundled from V1.0B.
+Actual archived metadata and rainfall timestamps recorded in JSON in UTC. CMR is catalogue-only; no authenticated payloads were downloaded.
+All storage curve, water balance, generic uniform channel inputs and CSV import fixtures are synthetic test examples; no site-calibration or operational forecasting. Satellite numeric SAR/HLS and SWOT imports verified with synthetic explicit-schema fixtures, not real product payloads. No native HDF/GeoTIFF/shapefile product parser, no real-time dam operation or validated flood prediction.
+Local Streamlit only; no GitHub push, actual Streamlit Cloud deployment, native Google Earth Pro GUI run or GitHub Actions cloud cycle performed.
+Packaging: 3 ZIP CRC checks passed; cumulative package has 240 page files; all untouched V1.0C entry contents byte-identical. Standalone Google Earth ZIP freshly extracted and source rebuild succeeded. All six generated KMZs plus two synthetic user-import CLI KMZs parsed as XML/ZIP; overlay images verified, atlas contains six resolving local references. This is structural validation, not a native GUI or scientific accuracy test.

@@ -1,0 +1,23 @@
+COASTAL-V1.0P verification report — 25 December 2026
+Baseline: COASTAL-V1.0O cumulative Streamlit release.
+PASS 74/74 new scientific and data-validation unit tests.
+PASS 1605/1605 cumulative regression tests.
+PASS 12/12 new Streamlit AppTest pages, 18/18 interactive reruns, including
+mocked manual provider refresh and selection changes.
+PASS Home navigation: 384 page scripts, 199 coastal, 183 seismic.
+PASS real source acquisition: NSIDC v4 extent, PIOMAS, WGMS AMCE, EPA age,
+NASA workbook. Seven OISST native provider files previously acquired
+during V1.0O re-used and independently compared.
+PASS 283,608 finite OISST values checked against native source and all
+sampled masks exact; value tolerance 0.000501 for fraction, Celsius.
+PASS 31,880 NSIDC extent and 34,428 PIOMAS source rows exact.
+PASS 23,460 WGMS native grid numeric values (4692 cells × 5 fields,
+absolute rounding tolerance 0.0000000501), 1,446 global and regional rows exact.
+PASS 426 NASA original table records (213 per sheet) exact;
+33 EPA/NSIDC age-year records exact.
+PASS 13 KMZ layers generated, 2 network/list KML index files, 45,053
+geographic placemarks including six aggregate geographic reference markers.
+Age NetCDF import tested with format fixture; no live authenticated NSIDC weekly
+grid obtained. NASA ice sheet archive through 2022-09; PIOMAS through 2026-02-28.
+No current ice thickness grid, live GRACE, automated Copernicus auth, deployed
+Streamlit Cloud testing or desktop Google Earth rendering. User GitHub unchanged.

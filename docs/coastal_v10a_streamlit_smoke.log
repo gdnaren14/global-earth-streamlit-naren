@@ -1,0 +1,19 @@
+370_Coastline_Atlas.py PASS initial
+371_Coastal_Distance_Explorer.py PASS initial
+372_Coastal_Rainfall_Forecast.py PASS initial + fetch fixture
+373_Coastal_Precipitation_Accumulation.py PASS initial + fetch fixture
+374_Coastal_Weather_Dashboard.py PASS initial + fetch fixture
+375_Coastal_Wind_Pressure.py PASS initial + fetch fixture
+376_Coastal_Cloud_Temperature_Humidity.py PASS initial + fetch fixture
+377_Coastal_Waves_and_Swell.py PASS initial + fetch fixture
+378_Coastal_Sea_Surface_Temperature_and_Currents.py PASS initial + fetch fixture
+379_Coastal_River_Discharge.py PASS initial + fetch fixture
+380_Coastal_Rainfall_River_Discharge_Comparison.py PASS initial + fetch fixture
+381_Coastal_Reported_Cyclones_and_Floods.py PASS initial + fetch fixture
+382_Coastal_Historical_Cyclone_Tracks.py PASS initial
+383_Coastal_Cyclone_Track_Proximity.py PASS initial
+384_Integrated_Coastal_Observatory.py PASS initial + fetch fixture
+385_Coastal_Soil_Moisture_Evapotranspiration.py PASS initial + fetch fixture
+386_Global_Coastal_Weather_Sample_Map.py PASS initial + fetch fixture
+387_Coastal_Historical_Rainfall_Monsoon.py PASS initial + fetch fixture
+Streamlit entry tests: 18/18; fixture fetch interactions: 14; failures: 0

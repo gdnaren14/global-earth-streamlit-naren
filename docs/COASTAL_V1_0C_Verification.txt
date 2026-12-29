@@ -1,0 +1,24 @@
+COASTAL-V1.0C — Verification report (23 December 2026)
+Python 3.12, Streamlit 1.69.0 test runner, CPU-based Matplotlib maps.
+No deployment into user's GitHub/Streamlit Cloud; Google Earth Pro native GUI not executed.
+
+PASS: 872 cumulative unit tests (849 prior + 23 new).
+PASS: 23/23 V1.0C regression tests after final parser/snapshot improvements.
+PASS: 12/12 new Streamlit page entries, root navigation 228 scientific page scripts and 43 coastal scripts.
+PASS: 5/5 new fetch-control Streamlit interaction tests, using archived provider output or explicitly synthetic schema/geometry fixtures.
+PASS: Actual Natural Earth source geometry: 1,455 1:10m river/lake-centerline features and 230 reservoir polygons; 115 include dam-name metadata (not dam positions). 
+PASS: HydroBASINS Asia level 3 source ZIP download and 45 parsed valid features. Level 6 retrieval HTTP 403 (not live-verified).
+PASS: Actual GloFAS via Open-Meteo: 8 requested geographic lookup locations x 14 daily labels = 112 sample records. Dec 16–29, 2026 UTC. Returned coordinates retained; may miss named river reach.
+PASS: Model ensemble: 7 daily forecasts, central/mean/median/p25/p75, default API model. Original Ganga-region sample low; refreshed Amazon-region sample nonzero. No correspondence to a surveyed gauge inferred.
+PASS: Actual ERA5 historical model point precipitation: 4 Karnataka/Western Ghats lookup locations x 7 dates = 28 records, July 1–7, 2025.
+PASS: Actual Open-Meteo marine combined water level: 72 hourly labels; Mangaluru offshore selected model grid. Not a storm-surge-only forecast.
+PASS: Scheduled refresh script (local execution): discharge, ensemble, combined marine level fields; 3/3 manifest SHA256 verified. GitHub Actions workflow provided but not executed on user's repository.
+PASS: Historical reservoir table: 12 published monthly 2025 Lake Powell elevation values, feet, provisional and datum unspecified in table. Source citation in README_DATA.md.
+UNAVAILABLE: USBR RISE live API HTTP 503; adapter schema fixture only. USGS reservoir attempt HTTP 503. India reservoir and storage observations require authorized file.
+UNAVAILABLE: Global Dam Watch direct metadata HTTP 403; authorized normalized CSV point import supported. Bundled reservoir polygons are not exact dam positions.
+ACCESS REQUIRED: NASA numerical IMERG: no authenticated source file downloaded. Real VIIRS/GIBS archive reused from V1.0B. HDF5/NetCDF4 rectilinear parser tested with synthetic packed array, missing-value mask, axis order and units; source data required for scientific use.
+PASS: Soil bucket / linear routing conservation and nonnegative discharge tests; no hydrological calibration or prediction skill.
+PASS: Flood geometry area/overlap tests with synthetic test polygons; no real flood extent area claimed from rendered image.
+PASS: Tide/surge compatible-source CSV schema and arithmetic tests only. No surge-only live feed or hydrodynamic solver verified.
+PASS: 10 KMZ archives + 1 NetworkLink KML parse and integrity checks. Local HTTP gateway fixture response returned valid KMZ.
+All outputs are research references, not emergency advice, release decisions, or safety warnings.

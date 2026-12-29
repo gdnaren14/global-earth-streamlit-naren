@@ -1,0 +1,29 @@
+COASTAL-V1.0O verification report
+Generated 25 December 2026
+Release based on COASTAL-V1.0N cumulative archive.
+
+PASS: 71/71 new automated tests.
+PASS: 1531/1531 cumulative automated tests.
+PASS: 12/12 newly added Streamlit pages (AppTest).
+PASS: 13/13 interactive reruns, including mocked refresh control.
+PASS: Home navigation, 372 registered page scripts, 183 seismic page scripts,
+      187 coastal page scripts. Duplicate inferred IOD URL discovered during
+      initial integration and resolved by renaming page 552.
+PASS: NOAA daily CRW/OISST source HTTP acquisition (latest matched valid day
+      2026-12-23 UTC); 7 archive days 2026-12-17 through 2026-12-23.
+PASS: NOAA CPC/PSL indices refresh; CPC through 2026-10 center month,
+      DMI through 2026-07. Independent provider valid timestamps retained.
+PASS: NASA POWER historical precipitation refresh through 2025-12.
+      GPCP timed out; uses four Central India sites, not all-India rainfall.
+PASS: All five daily fields and masks compared against native source files
+      for each of seven days. 723,877 finite samples, SST and anomaly absolute
+      error <= 0.005001 C (rounding), categorical/integer fields exact.
+      1–4 day duration candidate states distinguished from established >=5 days;
+      provider uncertainty retained.
+PASS: 45 complete JJAS seasons aligned (1981–2025).
+PASS: 11 generated KMZ layers and 2 KML link index files.
+      Expected geographic placemarks: 65,574; sampled points + region polygons.
+      Not a continuous raster or a forecast.
+LIMITATIONS: No deployment to the user's GitHub or Streamlit Cloud,
+      no Google Earth Pro desktop render or network-link test on user's device.
+      Historical data preliminary where stated; sample resolution differs by region.

@@ -1,0 +1,44 @@
+COASTAL-V1.0A — Verification and release acceptance
+===================================================
+Dataset checks: PASSED
+Natural Earth 1:110m coastline: 134 lines, 4,994 segments, inherited verified archive.
+Natural Earth 1:50m coastline: 1,428 features, 1,429 line components, 58,987 segments.
+Natural Earth 1:50m rivers/lake centerlines: 462 features, 895 line components.
+Natural Earth 1:50m land: 1,420 polygon/multipolygon features.
+All four actual GeoJSON files hashed and structurally checked (SHA256SUMS).
+Data attribution and limitations included. 50m products retrieved from official Natural Earth project source.
+Scientific/dataset tests: 46/46 passed in both patch and extracted cumulative archive.
+- Great-circle point/arc distance, antimeridian, vectorized distance, real coastline vertices.
+- Strict coordinate/time/shape/unit-presence validation, explicit null and failure behavior.
+- Preceding-hour precipitation aggregation with complete-day checks; leap-month aggregation.
+- Mocked multi-location forecasts, GDACS RSS, IBTrACS track import and sampled shoreline distance.
+- KML/KMZ including detailed shore/river geometry, timestamped samples, escaping and refresh.
+Previously released regression suites: 76/76 tectonic, 42/42 earlier cyclone/landfall, both passed from extracted cumulative ZIP.
+Combined 164/164 tests across these three suites. Other inherited seismic suites not rerun in this release.
+Streamlit 1.69.0 local AppTest:
+- All 18 new page wrappers opened without exceptions.
+- 14/14 fetch interactions passed with explicit synthetic fixtures (not measurement).
+- Root grouped navigation home executed in extracted cumulative archive with no exceptions.
+- Page 372 fetched actual provider data and rendered precipitation metrics without exception.
+Navigation filename audit: 203 page scripts, 0 potential duplicate inferred URL slugs.
+183 prior seismic + 18 new coastal + 2 restored earlier LIVE-V1.9B cyclone pages.
+Local server HTTP routes: 5/5 passed with mocked provider responses.
+JavaScript syntax check: passed (Node).
+Google Earth independent source archive: reference KMZ rebuild and local HTTP smoke tests passed.
+Live provider smoke tests: 7/7 validated real responses, see log.
+Live check time 2026-12-23 UTC. Actual response validation is not ground-truth verification.
+Browser-level UI rendering: NOT VERIFIED; installed Chromium launcher points to missing executable.
+Google Earth Pro desktop and public Streamlit Cloud deployment: NOT VERIFIED.
+No unsafe provider fallback, no actual measured local storms or gauge observations claimed.
+Global page is a multi-point model sample map, not a fully gridded field or warning product.
+No raw coastline survey accuracy, definitive landfall determination, flood inundation or forecasting hazard inference claimed.
+All four deliverable archives CRC integrity passed.
+
+Live provider smoke-test details:
+weather_full | PASS | 1 grid(s); 24 times; nonnull counts {'precipitation': 24, 'rain': 24, 'showers': 24, 'precipitation_probability': 24, 'temperature_2m': 24, 'relative_humidity_2m': 24, 'wind_speed_10m': 24, 'wind_gusts_10m': 24, 'wind_direction_10m': 24, 'pressure_msl': 24, 'cloud_cover': 24}; retrieved 2026-12-23T13:43:00.695844+00:00
+soil | PASS | 1 grid(s); 24 times; nonnull counts {'soil_moisture_0_to_1cm': 24, 'et0_fao_evapotranspiration': 24}; retrieved 2026-12-23T13:43:01.016570+00:00
+weather_multi | PASS | 2 grid(s); 24 times; nonnull counts {'precipitation': 24}; retrieved 2026-12-23T13:43:01.661718+00:00
+marine | PASS | 1 grid(s); 24 times; nonnull counts {'wave_height': 24, 'wave_period': 24, 'wave_direction': 24, 'swell_wave_height': 24, 'swell_wave_period': 24, 'swell_wave_direction': 24, 'sea_surface_temperature': 24, 'ocean_current_velocity': 24, 'ocean_current_direction': 24}; retrieved 2026-12-23T13:43:01.007957+00:00
+river | PASS | 1 grid(s); 3 times; nonnull counts {'river_discharge': 3}; retrieved 2026-12-23T13:43:05.491644+00:00
+archive | PASS | 1 grid(s); 3 times; nonnull counts {'precipitation_sum': 3}; retrieved 2026-12-23T13:43:06.024357+00:00
+gdacs | PASS | 7 mapped reports; retrieved 2026-12-23T13:43:11.060859+00:00

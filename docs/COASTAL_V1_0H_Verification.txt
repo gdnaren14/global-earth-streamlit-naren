@@ -1,0 +1,73 @@
+COASTAL-V1.0H — VERIFICATION
+Release date: 2026-12-25
+Baseline: recovered saved COASTAL_V1_0G_Cumulative_Streamlit.zip.
+Test environment: local Linux CPU Python 3.12, scientific Python and Streamlit.
+
+PASS 53/53 H-only unit tests (in independent Google Earth source extraction).
+PASS 1068/1068 cumulative unittest cases, including all 1015 baseline tests.
+PASS all 288 Python page scripts compile, coastal IDs 370–472 unique (103).
+PASS 1012 unchanged prior ZIP entries byte-for-byte; root app.py updated.
+PASS 12/12 page-startup tests, 17/17 interaction reruns and home navigation.
+     Home: 288 registered scientific pages, 103 coastal, 183 seismic pages.
+     UI interactions used archived data and mocked refresh-button behavior.
+PASS all three ZIP integrity and duplicate-entry tests.
+PASS 11 KMZ layers: doc.kml present, finite valid coordinate bounds, points.
+     Both offline and online atlas KML checked for 11 links.
+PASS independent archive extraction, rebuilt all 11 layers and reran tests.
+PASS generated and visually reviewed 4-panel scientific preview.
+
+ACTUAL PROVIDER DATA ACQUISITION
+NOAA CO-OPS: six US stations (9414290 San Francisco, 8518750 The Battery,
+1612340 Honolulu, 8724580 Key West, 8665530 Charleston, 9447130 Seattle).
+Each: 720 observations at 6 minute cadence Dec 22–24 UTC (4320 total);
+1440 astronomical tide samples Dec 22–27 (8640 total).
+All 4320 archived observations matched their same-station/datum tide instants.
+NOAA historical hourly The Battery Oct 26–Nov 2 2012: 192 observations and
+192 predictions, paired maximum residual 2.790 m. Not pure storm surge.
+PSMSL: complete catalogue 1653 historical station locations; 29 Indian
+(mainland and island) records, all 29 supplied data. 12 selected other
+historical series, 41 total, 29124 usable monthly records.
+Cape Town 1195 selected but no usable series; no synthetic replacement.
+Panambur 1423, 462 monthly observations 1976-05 to 2024-12.
+30 complete flag-000 years 1977–2024, arithmetic monthly means,
+exploratory OLS relative sea-level trend +2.493693 mm/year, no corrected
+uncertainty/land motion attribution. Missing years are not plotted as values.
+NOAA RADS: 11419 samples, 2227 global and 9192 Northern Indian Ocean,
+valid date Dec 23 2026. Product SLA, not gauge/terrestrial datum.
+Actual repeat refresh in separate cache: San Francisco, Battery and RADS
+all succeeded; same-day updater then tested with San Francisco on Dec 25:
+507 observation records, valid through 02:36 UTC, 1440 predictions.
+Archive retains reproducible complete prior days, not this partial current day.
+IOC legacy Mangalore query returned [] (no data). No authenticated Indian
+real-time feeds, no Copernicus access, no fabricated current local values.
+
+GOOGLE EARTH LAYER INVENTORY (placemarks)
+global_tide_gauge_catalog             1653
+indian_tide_gauge_catalog                29
+mangaluru_panambur_rlr                    1
+noaa_latest_observations                  6
+noaa_tide_prediction_window_peaks         6
+noaa_latest_tidal_residual                6
+noaa_short_window_observed_peaks          6
+historical_2012_residual_peak             1
+relative_sea_level_trends                32
+radar_altimetry_global                 2227
+radar_altimetry_regional               9192
+
+LIMITATIONS
+Native Google Earth Pro desktop, deployed Streamlit Cloud and actual GitHub
+Actions run have not been exercised; no changes made to user's remote repo.
+Prior pages compile and regression tests pass, but not all 288 UI workflows
+were individually exercised. V1.0G baseline includes optional missing root
+earth_models.py and lunar_models.py warnings.
+NOAA gauge coverage here is six US stations, not global realtime coverage.
+PSMSL catalog includes historical sites and is not a live availability map.
+Prediction = astronomical tide, not meteorological total water level forecast.
+Altimetry SLA and station RLR/local MSL datums are not interchangeable.
+Forecast verification with genuine issued local-datum model forecast requires
+authorized user CSV; included tide baseline and historical residual are actual
+provider records. The connectivity scenario has no real mapped terrain and
+is not a flood forecast; user-provided DEM option checks rectangular geometry
+only, with user responsible for correct datum and sea seed placement.
+No real-world navigation, inundation warnings, surge prediction or evacuation
+decisions from these research tools.

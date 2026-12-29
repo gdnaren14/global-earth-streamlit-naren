@@ -1,0 +1,7 @@
+weather_full | PASS | 1 grid(s); 24 times; nonnull counts {'precipitation': 24, 'rain': 24, 'showers': 24, 'precipitation_probability': 24, 'temperature_2m': 24, 'relative_humidity_2m': 24, 'wind_speed_10m': 24, 'wind_gusts_10m': 24, 'wind_direction_10m': 24, 'pressure_msl': 24, 'cloud_cover': 24}; retrieved 2026-12-23T13:43:00.695844+00:00
+soil | PASS | 1 grid(s); 24 times; nonnull counts {'soil_moisture_0_to_1cm': 24, 'et0_fao_evapotranspiration': 24}; retrieved 2026-12-23T13:43:01.016570+00:00
+weather_multi | PASS | 2 grid(s); 24 times; nonnull counts {'precipitation': 24}; retrieved 2026-12-23T13:43:01.661718+00:00
+marine | PASS | 1 grid(s); 24 times; nonnull counts {'wave_height': 24, 'wave_period': 24, 'wave_direction': 24, 'swell_wave_height': 24, 'swell_wave_period': 24, 'swell_wave_direction': 24, 'sea_surface_temperature': 24, 'ocean_current_velocity': 24, 'ocean_current_direction': 24}; retrieved 2026-12-23T13:43:01.007957+00:00
+river | PASS | 1 grid(s); 3 times; nonnull counts {'river_discharge': 3}; retrieved 2026-12-23T13:43:05.491644+00:00
+archive | PASS | 1 grid(s); 3 times; nonnull counts {'precipitation_sum': 3}; retrieved 2026-12-23T13:43:06.024357+00:00
+gdacs | PASS | 7 mapped reports; retrieved 2026-12-23T13:43:11.060859+00:00

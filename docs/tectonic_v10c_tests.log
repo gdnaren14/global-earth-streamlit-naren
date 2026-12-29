@@ -1,0 +1,30 @@
+test_archived_terrain (test_tectonic_v10c.Tests.test_archived_terrain) ... ok
+test_bad_bbox (test_tectonic_v10c.Tests.test_bad_bbox) ... ok
+test_bad_dates (test_tectonic_v10c.Tests.test_bad_dates) ... ok
+test_collection_discovery (test_tectonic_v10c.Tests.test_collection_discovery) ... ok
+test_dem (test_tectonic_v10c.Tests.test_dem) ... ok
+test_dem_missing (test_tectonic_v10c.Tests.test_dem_missing) ... ok
+test_duplicate (test_tectonic_v10c.Tests.test_duplicate) ... ok
+test_export (test_tectonic_v10c.Tests.test_export) ... ok
+test_fault (test_tectonic_v10c.Tests.test_fault) ... ok
+test_gnss (test_tectonic_v10c.Tests.test_gnss) ... ok
+test_gnss_duplicate (test_tectonic_v10c.Tests.test_gnss_duplicate) ... ok
+test_gnss_short (test_tectonic_v10c.Tests.test_gnss_short) ... ok
+test_gnss_vector (test_tectonic_v10c.Tests.test_gnss_vector) ... ok
+test_historic (test_tectonic_v10c.Tests.test_historic) ... ok
+test_incomplete_windows (test_tectonic_v10c.Tests.test_incomplete_windows) ... ok
+test_insar (test_tectonic_v10c.Tests.test_insar) ... ok
+test_insar_coherence (test_tectonic_v10c.Tests.test_insar_coherence) ... ok
+test_insar_interval (test_tectonic_v10c.Tests.test_insar_interval) ... ok
+test_los_layers (test_tectonic_v10c.Tests.test_los_layers) ... ok
+test_observation (test_tectonic_v10c.Tests.test_observation) ... ok
+test_search (test_tectonic_v10c.Tests.test_search) ... ok
+test_strain_collinear (test_tectonic_v10c.Tests.test_strain_collinear) ... ok
+test_strain_known_gradient (test_tectonic_v10c.Tests.test_strain_known_gradient) ... ok
+test_water (test_tectonic_v10c.Tests.test_water) ... ok
+test_windows (test_tectonic_v10c.Tests.test_windows) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.075s
+
+OK

@@ -1,0 +1,51 @@
+test_accumulation (test_coastal_v10a.TestAnalysis.test_accumulation) ... ok
+test_accumulation_gap (test_coastal_v10a.TestAnalysis.test_accumulation_gap) ... ok
+test_accumulation_missing (test_coastal_v10a.TestAnalysis.test_accumulation_missing) ... ok
+test_daily_compare (test_coastal_v10a.TestAnalysis.test_daily_compare) ... ok
+test_daily_incomplete (test_coastal_v10a.TestAnalysis.test_daily_incomplete) ... ok
+test_daily_preceding_hour (test_coastal_v10a.TestAnalysis.test_daily_preceding_hour) ... ok
+test_monthly_leap (test_coastal_v10a.TestAnalysis.test_monthly_leap) ... ok
+test_monthly_partial (test_coastal_v10a.TestAnalysis.test_monthly_partial) ... ok
+test_50m_distance_at_vertex (test_coastal_v10a.TestCoast.test_50m_distance_at_vertex) ... ok
+test_all_data_hashes (test_coastal_v10a.TestCoast.test_all_data_hashes) ... ok
+test_arc_endpoint (test_coastal_v10a.TestCoast.test_arc_endpoint) ... ok
+test_arc_projection (test_coastal_v10a.TestCoast.test_arc_projection) ... ok
+test_coast_vertex (test_coastal_v10a.TestCoast.test_coast_vertex) ... ok
+test_coords_invalid (test_coastal_v10a.TestCoast.test_coords_invalid) ... ok
+test_dateline (test_coastal_v10a.TestCoast.test_dateline) ... ok
+test_equator_distance (test_coastal_v10a.TestCoast.test_equator_distance) ... ok
+test_extra_datasets (test_coastal_v10a.TestCoast.test_extra_datasets) ... ok
+test_file_hash (test_coastal_v10a.TestCoast.test_file_hash) ... ok
+test_real_coast (test_coastal_v10a.TestCoast.test_real_coast) ... ok
+test_vectorized_distance (test_coastal_v10a.TestCoast.test_vectorized_distance) ... ok
+test_bad_schema (test_coastal_v10a.TestEvents.test_bad_schema) ... ok
+test_dtd_rejected (test_coastal_v10a.TestEvents.test_dtd_rejected) ... ok
+test_gdacs (test_coastal_v10a.TestEvents.test_gdacs) ... ok
+test_ibtracs (test_coastal_v10a.TestEvents.test_ibtracs) ... ok
+test_invalid_feed (test_coastal_v10a.TestEvents.test_invalid_feed) ... ok
+test_antimeridian_split (test_coastal_v10a.TestExports.test_antimeridian_split) ... ok
+test_detailed_kml (test_coastal_v10a.TestExports.test_detailed_kml) ... ok
+test_kmz (test_coastal_v10a.TestExports.test_kmz) ... ok
+test_map_dataset (test_coastal_v10a.TestExports.test_map_dataset) ... ok
+test_map_escaping (test_coastal_v10a.TestExports.test_map_escaping) ... ok
+test_network_refresh (test_coastal_v10a.TestExports.test_network_refresh) ... ok
+test_timed_kml (test_coastal_v10a.TestExports.test_timed_kml) ... ok
+test_api_parameters (test_coastal_v10a.TestSeries.test_api_parameters) ... ok
+test_archive_invalid (test_coastal_v10a.TestSeries.test_archive_invalid) ... ok
+test_archive_parameters (test_coastal_v10a.TestSeries.test_archive_parameters) ... ok
+test_invalid_time_axis (test_coastal_v10a.TestSeries.test_invalid_time_axis) ... ok
+test_invalid_variable (test_coastal_v10a.TestSeries.test_invalid_variable) ... ok
+test_marine_parameters (test_coastal_v10a.TestSeries.test_marine_parameters) ... ok
+test_missing_units (test_coastal_v10a.TestSeries.test_missing_units) ... ok
+test_multiple_points (test_coastal_v10a.TestSeries.test_multiple_points) ... ok
+test_nan_rejected (test_coastal_v10a.TestSeries.test_nan_rejected) ... ok
+test_no_fallback (test_coastal_v10a.TestSeries.test_no_fallback) ... ok
+test_non_utc_rejected (test_coastal_v10a.TestSeries.test_non_utc_rejected) ... ok
+test_parse_null (test_coastal_v10a.TestSeries.test_parse_null) ... ok
+test_river_parameters (test_coastal_v10a.TestSeries.test_river_parameters) ... ok
+test_wrong_count (test_coastal_v10a.TestSeries.test_wrong_count) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 1.949s
+
+OK

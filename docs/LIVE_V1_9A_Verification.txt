@@ -1,0 +1,30 @@
+LIVE-V1.9A: Local verification
+test_bad_coordinates (test_landfall_v19a.TestLandfall.test_bad_coordinates) ... ok
+test_conflicts (test_landfall_v19a.TestLandfall.test_conflicts) ... ok
+test_dateline (test_landfall_v19a.TestLandfall.test_dateline) ... ok
+test_demo (test_landfall_v19a.TestLandfall.test_demo) ... ok
+test_empty_active_and_invalid (test_landfall_v19a.TestLandfall.test_empty_active_and_invalid) ... ok
+test_forecast_issue (test_landfall_v19a.TestLandfall.test_forecast_issue) ... ok
+test_forecast_uncertainty (test_landfall_v19a.TestLandfall.test_forecast_uncertainty) ... ok
+test_gap (test_landfall_v19a.TestLandfall.test_gap) ... ok
+test_hole (test_landfall_v19a.TestLandfall.test_hole) ... ok
+test_ibtracs (test_landfall_v19a.TestLandfall.test_ibtracs) ... ok
+test_kml (test_landfall_v19a.TestLandfall.test_kml) ... ok
+test_mask_invalid (test_landfall_v19a.TestLandfall.test_mask_invalid) ... ok
+test_offshore (test_landfall_v19a.TestLandfall.test_offshore) ... ok
+test_outgoing (test_landfall_v19a.TestLandfall.test_outgoing) ... ok
+test_region (test_landfall_v19a.TestLandfall.test_region) ... ok
+test_snapshot_corruption (test_landfall_v19a.TestLandfall.test_snapshot_corruption) ... ok
+test_straight_crossing (test_landfall_v19a.TestLandfall.test_straight_crossing) ... ok
+test_two_crossings (test_landfall_v19a.TestLandfall.test_two_crossings) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.011s
+
+OK
+Compilation: PASS
+KML and KMZ XML parsing: PASS
+Streamlit UI runtime: NOT RUN (Streamlit and Plotly not installed).
+GitHub Actions/provider access: NOT RUN (external providers not reachable in this environment).
+Actual Google Earth Pro rendering: NOT RUN.
+No current weather observations bundled. Synthetic training cases only.

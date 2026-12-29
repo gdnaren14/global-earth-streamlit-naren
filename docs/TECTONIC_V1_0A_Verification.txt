@@ -1,0 +1,10 @@
+TECTONIC-V1.0A verification
+22/22 Python tests passed (scientific/data helpers, fixture provider parsing, HTTP server, KML/KMZ, NCS reference, page wrappers).
+Live endpoint tests used mocked USGS data; not live earthquake observations. NCS reference facts verified from the official public bulletin.
+PB2002 data: 241 boundary records, 52 plate codes, 11 Indian Plate records, 5 neighbors.
+22 curated Indian monitoring regions and 31 Karnataka district references. District points and geology context are not surveyed polygons.
+15 TECT page wrappers (335 through 349). Python compile checks passed.
+JavaScript syntax check passed; mock DOM/Canvas coordinate, event selection, zoom, layer checks passed.
+Full browser rendering could not be tested: the available Chromium launcher lacks the browser executable. Streamlit runtime could not be tested: Streamlit is not installed in this executor. No Google Earth Pro desktop test, GitHub push, or Streamlit deployment performed. No live USGS connection verified here.
+The separate NCS reviewed record is a fixed snapshot of the supplied official link. No authenticated/live NCS API or felt report retrieval implemented.
+Country explorer covers regional association tags for the Indian Plate only, not worldwide administrative polygon clipping. Global plate code/name explorer includes all 52 codes.

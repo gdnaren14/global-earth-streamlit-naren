@@ -1,0 +1,10 @@
+TECTONIC-V1.0B — verification
+29/29 new Python tests passed, including 3 local HTTP endpoint tests.
+GIS: structural validation, WGS84 bounds, closed rings, holes, multi-polygons, boundary/overlap handling; authorized CSV schema and timestamp validation.
+Authorized connector, station metadata and MMI contour acquisition tested using mocked provider responses; no external provider live connection or actual authorization verified.
+JavaScript syntax and mock DOM playback/coordinate/polygon/zoom controls verified.
+No official district polygons, GSI fault geometry or NCS credentials bundled; no local fault or lithology inferred. Source import required.
+Streamlit runtime unavailable in this environment; no direct browser visual or Google Earth Pro desktop test, no GitHub push/deployment. 
+Station metadata/sample freshness does not prove real-time station operational status. Cross-section is regional event projection, not a geological tomography product.
+Cumulative package: 51/51 TECTONIC tests passed (22 V1.0A + 29 V1.0B). 173 numbered seismic pages, 0 potential duplicate slugs in package audit. Earlier non-tectonic tests not rerun.
+Google Earth standalone package: static reference exports regenerate and server import/CLI works without Streamlit.

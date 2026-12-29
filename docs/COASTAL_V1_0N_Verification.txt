@@ -1,0 +1,35 @@
+COASTAL-V1.0N | Engineering verification | 2026-12-25 (IST)
+=========================================================
+Release: CH133–CH144 / pages 533–544.
+BASELINE: COASTAL-V1.0M cumulative source; app navigation expanded.
+TEST ENVIRONMENT: local Python with NumPy, Pandas, NetCDF4, Matplotlib and Streamlit.
+This is not a deployed production acceptance or a scientific model validation by a provider.
+
+ACQUISITION
+PASS — WOA23 annual 1965–2022 nitrate, phosphate, silicate and dissolved oxygen grids.
+PASS — GLODAPv2.2016b surface chemistry subset via EMODnet ERDDAP; standardized pH, TA, DIC.
+PASS — NOAA PMEL station CSV, 25,733 accepted observations, 13 stations; timestamps 2024-01-01T00:17:00Z – 2025-08-21T18:17:00Z.
+PASS — operational HTTP refresh executed; returned provider time 2025-08-21T18:17:00Z; NOT current 2026 measurements.
+PASS — 6,142 chemistry-empty rows and 68 conflicting station-time-location keys excluded.
+PASS — independent exact-coordinate comparison with raw WOA and GLODAP NetCDF slices, masks matched, 305,580 finite values matched within configured rounding tolerance.
+PASS — time stamps, units, range checks, checksum fallback and no source-date rollback.
+
+SCIENTIFIC SOFTWARE
+PASS — 79 new unittest cases (including 28 individual field checks).
+PASS — 1460 cumulative tests in final regression, 19.126 seconds, zero failures/errors.
+PASS — same-record water/air pairing, upward-positive unit conversion, zero exchange.
+PASS — H+ activity ratio; bounded input validation.
+PASS — arbitrary-stock box transfer conservation, non-negativity, zero-transfer and invalid-outflow tests.
+PASS — Arabian Sea native grid profile and cross-section consistency.
+
+STREAMLIT
+PASS — all 12 page scripts executed via Streamlit AppTest, no page exceptions or error elements.
+PASS — 13 interactive reruns: field, region, depth, pH, carbon variable, gas transfer, carbon cycle, nutrient depth, oxygen transect, mocked refresh, integrated explorer.
+PASS — home AppTest 360 registered scientific pages, 183 seismic pages, all 175 coastal page scripts found.
+PASS — navigation uses existing automatic unique-route logic.
+Limit: other legacy pages preserved and prior regression executed; not all 360 pages individually executed. Actual Streamlit Cloud deployment not performed.
+
+GOOGLE EARTH
+PASS — generated 11 KMZ layers, geospatial coordinate and XML validation, two network indexes.
+PASS — station KML includes individual observation timestamps; grid climatology KML has no fictitious timestamp.
+Limit: Google Earth Pro desktop GUI not executed; remote links will work only after upload to the specified public GitHub main branch.

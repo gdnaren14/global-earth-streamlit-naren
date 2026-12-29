@@ -1,0 +1,32 @@
+test_error_and_bounds (test_tectonic_http.HTTPTest.test_error_and_bounds) ... 127.0.0.1 - - [22/Dec/2026 20:13:18] "GET /events HTTP/1.1" 503 -
+127.0.0.1 - - [22/Dec/2026 20:13:18] "GET /events?days=999 HTTP/1.1" 400 -
+ok
+test_events_and_live_kml (test_tectonic_http.HTTPTest.test_events_and_live_kml) ... 127.0.0.1 - - [22/Dec/2026 20:13:19] "GET /events HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 20:13:19] "GET /live_events.kml HTTP/1.1" 200 -
+ok
+test_spa (test_tectonic_http.HTTPTest.test_spa) ... 127.0.0.1 - - [22/Dec/2026 20:13:19] "GET / HTTP/1.1" 200 -
+ok
+test_001_global (test_tectonic_v10a.TestTectonic.test_001_global) ... ok
+test_002_country (test_tectonic_v10a.TestTectonic.test_002_country) ... ok
+test_003_indian (test_tectonic_v10a.TestTectonic.test_003_indian) ... ok
+test_004_regions (test_tectonic_v10a.TestTectonic.test_004_regions) ... ok
+test_005_himalaya (test_tectonic_v10a.TestTectonic.test_005_himalaya) ... ok
+test_006_andaman (test_tectonic_v10a.TestTectonic.test_006_andaman) ... ok
+test_007_intraplate (test_tectonic_v10a.TestTectonic.test_007_intraplate) ... ok
+test_008_districts (test_tectonic_v10a.TestTectonic.test_008_districts) ... ok
+test_009_bins (test_tectonic_v10a.TestTectonic.test_009_bins) ... ok
+test_009_parse (test_tectonic_v10a.TestTectonic.test_009_parse) ... ok
+test_010_fetch (test_tectonic_v10a.TestTectonic.test_010_fetch) ... ok
+test_011_distances (test_tectonic_v10a.TestTectonic.test_011_distances) ... ok
+test_012_nearby (test_tectonic_v10a.TestTectonic.test_012_nearby) ... ok
+test_013_labels (test_tectonic_v10a.TestTectonic.test_013_labels) ... ok
+test_014_export (test_tectonic_v10a.TestTectonic.test_014_export) ... ok
+test_015_map (test_tectonic_v10a.TestTectonic.test_015_map) ... ok
+test_all_wrappers (test_tectonic_v10a.TestTectonic.test_all_wrappers) ... ok
+test_invalid (test_tectonic_v10a.TestTectonic.test_invalid) ... ok
+test_ncs_reference (test_tectonic_v10a.TestTectonic.test_ncs_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.554s
+
+OK

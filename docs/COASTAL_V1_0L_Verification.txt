@@ -1,0 +1,11 @@
+COASTAL-V1.0L — verification report
+Date: 2026-12-25 (IST)
+Baseline: COASTAL_V1_0K_Cumulative_Streamlit.zip.
+New unit/integrity/diagnostic tests: 59 passed.
+Cumulative unittest regression: 1313 passed (including new tests).
+Streamlit AppTest: all 12 new pages and 11 interaction reruns passed; home registration 336 total, 151 coastal. No browser WebGL used.
+Provider acquisition: World Bank capture and aquaculture 12,977 rows each, through 2024, acquired; NOAA OISST preliminary 2026-12-22 acquired; WOA23 1965–2022 six depth subsets acquired; CMFRI 2025 report PDF acquired; 2023/24 CMFRI tables transcribed from published provider pages, exact values, not live endpoint. NOAA chlorophyll archives inherited from verified V1.0J real provider acquisition for 2026-12-22.
+Actual isolated refresh check: World Bank capture and aquaculture succeeded (2024); SST succeeded (2026-12-22); regional chlorophyll succeeded (2026-12-22T12:00:00Z); global chlorophyll timed out (retains verified archive). No claim of continuous availability.
+KML/KMZ export: 11 layer archives, 25,276 placemarks, valid latitude/longitude, 2 index files.
+Limitations: publication statistics and climatology are not live telemetry. Scientific demonstration models are explicitly uncalibrated. No operational fishing, habitat, biomass or upwelling forecast.
+No direct GitHub deployment, physical Google Earth Pro desktop launch or Streamlit Cloud validation performed.

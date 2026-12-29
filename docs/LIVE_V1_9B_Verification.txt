@@ -1,0 +1,58 @@
+LIVE-V1.9B — verification
+Retained V1.9A files byte-for-byte: 20/20.
+V1.9A inherited tests: 18; V1.9B tests: 24.
+test_aliases (test_india_cyclone_v19b.IndiaTests.test_aliases) ... ok
+test_ambiguous (test_india_cyclone_v19b.IndiaTests.test_ambiguous) ... ok
+test_bad_url (test_india_cyclone_v19b.IndiaTests.test_bad_url) ... ok
+test_demo (test_india_cyclone_v19b.IndiaTests.test_demo) ... ok
+test_distinct_forecast_issues (test_india_cyclone_v19b.IndiaTests.test_distinct_forecast_issues) ... ok
+test_empty_active (test_india_cyclone_v19b.IndiaTests.test_empty_active) ... ok
+test_gap (test_india_cyclone_v19b.IndiaTests.test_gap) ... ok
+test_geometry_provider_mock (test_india_cyclone_v19b.IndiaTests.test_geometry_provider_mock) ... ok
+test_ibtracs_fields (test_india_cyclone_v19b.IndiaTests.test_ibtracs_fields) ... ok
+test_invalid_conflict (test_india_cyclone_v19b.IndiaTests.test_invalid_conflict) ... ok
+test_kmz (test_india_cyclone_v19b.IndiaTests.test_kmz) ... ok
+test_month_and_season (test_india_cyclone_v19b.IndiaTests.test_month_and_season) ... ok
+test_no_basin_bridge (test_india_cyclone_v19b.IndiaTests.test_no_basin_bridge) ... ok
+test_no_landfall (test_india_cyclone_v19b.IndiaTests.test_no_landfall) ... ok
+test_observed_issue_rejected (test_india_cyclone_v19b.IndiaTests.test_observed_issue_rejected) ... ok
+test_prepared_mask_parity (test_india_cyclone_v19b.IndiaTests.test_prepared_mask_parity) ... ok
+test_provider_import_mock (test_india_cyclone_v19b.IndiaTests.test_provider_import_mock) ... ok
+test_snapshot_hash_validation (test_india_cyclone_v19b.IndiaTests.test_snapshot_hash_validation) ... ok
+test_state_classified (test_india_cyclone_v19b.IndiaTests.test_state_classified) ... ok
+test_state_count_unique_vs_events (test_india_cyclone_v19b.IndiaTests.test_state_count_unique_vs_events) ... ok
+test_state_feature_filter (test_india_cyclone_v19b.IndiaTests.test_state_feature_filter) ... ok
+test_state_probe_mismatch (test_india_cyclone_v19b.IndiaTests.test_state_probe_mismatch) ... ok
+test_summary_unique (test_india_cyclone_v19b.IndiaTests.test_summary_unique) ... ok
+test_unresolved (test_india_cyclone_v19b.IndiaTests.test_unresolved) ... ok
+test_bad_coordinates (test_landfall_v19a.TestLandfall.test_bad_coordinates) ... ok
+test_conflicts (test_landfall_v19a.TestLandfall.test_conflicts) ... ok
+test_dateline (test_landfall_v19a.TestLandfall.test_dateline) ... ok
+test_demo (test_landfall_v19a.TestLandfall.test_demo) ... ok
+test_empty_active_and_invalid (test_landfall_v19a.TestLandfall.test_empty_active_and_invalid) ... ok
+test_forecast_issue (test_landfall_v19a.TestLandfall.test_forecast_issue) ... ok
+test_forecast_uncertainty (test_landfall_v19a.TestLandfall.test_forecast_uncertainty) ... ok
+test_gap (test_landfall_v19a.TestLandfall.test_gap) ... ok
+test_hole (test_landfall_v19a.TestLandfall.test_hole) ... ok
+test_ibtracs (test_landfall_v19a.TestLandfall.test_ibtracs) ... ok
+test_kml (test_landfall_v19a.TestLandfall.test_kml) ... ok
+test_mask_invalid (test_landfall_v19a.TestLandfall.test_mask_invalid) ... ok
+test_offshore (test_landfall_v19a.TestLandfall.test_offshore) ... ok
+test_outgoing (test_landfall_v19a.TestLandfall.test_outgoing) ... ok
+test_region (test_landfall_v19a.TestLandfall.test_region) ... ok
+test_snapshot_corruption (test_landfall_v19a.TestLandfall.test_snapshot_corruption) ... ok
+test_straight_crossing (test_landfall_v19a.TestLandfall.test_straight_crossing) ... ok
+test_two_crossings (test_landfall_v19a.TestLandfall.test_two_crossings) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.034s
+
+OK
+Python compileall: PASS
+Synthetic example: 3 tracks, 2 crossings, no offshore crossing; PASS.
+Three KML and three KMZ demo files parsed successfully.
+Live NOAA/geoBoundaries/Natural Earth acquisition: NOT RUN (no permitted provider network). Mocked provider tests passed.
+Streamlit and Plotly runtime: NOT RUN (dependencies not installed).
+GitHub Actions, real Indian boundaries and real storm-track calibration: NOT RUN.
+Google Earth Pro rendering: NOT RUN.
+No actual current weather observations bundled. Synthetic fixtures only.
