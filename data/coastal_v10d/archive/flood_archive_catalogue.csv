@@ -1,0 +1,2 @@
+event,date_utc,region,method,source,mapped_water_km2,valid_coverage_km2
+VIIRS imagery archive (not a verified event),2025-08-15,India and northern Indian Ocean,VIIRS Combined Flood 3-Day rendered imagery,https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi,,

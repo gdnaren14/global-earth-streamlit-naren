@@ -1,0 +1,194 @@
+{
+  "source": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=SWOT_L2_HR_LakeSP_D&bounding_box=73.5%2C11.5%2C78.5%2C15.5&page_size=12&sort_key=-start_date",
+  "retrieved_utc": "2026-12-24T01:43:54.150647+00:00",
+  "kind": "catalogue metadata only; tile/granule overlap does not establish water at a site",
+  "region_bbox": [
+    73.5,
+    11.5,
+    78.5,
+    15.5
+  ],
+  "collection": "SWOT_L2_HR_LakeSP_D",
+  "entries": [
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Obs_060_426_AS_20261218T102848_20261218T104149_PID2_01",
+      "concept_id": "G4472260332-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-18T10:29:08.083Z",
+      "end_utc": "2026-12-18T10:41:49.039Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_426_AS_20261218T102848_20261218T104149_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_426_AS_20261218T102848_20261218T104149_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_426_AS_20261218T102848_20261218T104149_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_426_AS_20261218T102848_20261218T104149_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_426_AS_20261218T102848_20261218T104149_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Unassigned_060_426_AS_20261218T102848_20261218T104149_PID2_01",
+      "concept_id": "G4472260457-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-18T10:29:08.083Z",
+      "end_utc": "2026-12-18T10:41:49.039Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_426_AS_20261218T102848_20261218T104149_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_426_AS_20261218T102848_20261218T104149_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_426_AS_20261218T102848_20261218T104149_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_426_AS_20261218T102848_20261218T104149_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_426_AS_20261218T102848_20261218T104149_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Prior_060_426_AS_20261218T102848_20261218T104149_PID2_01",
+      "concept_id": "G4472260863-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-18T10:29:08.083Z",
+      "end_utc": "2026-12-18T10:41:49.039Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_426_AS_20261218T102848_20261218T104149_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_426_AS_20261218T102848_20261218T104149_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_426_AS_20261218T102848_20261218T104149_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_426_AS_20261218T102848_20261218T104149_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_426_AS_20261218T102848_20261218T104149_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Obs_060_398_AS_20261217T102856_20261217T104149_PID2_01",
+      "concept_id": "G4468783433-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-17T10:29:06.982Z",
+      "end_utc": "2026-12-17T10:41:49.750Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_398_AS_20261217T102856_20261217T104149_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_398_AS_20261217T102856_20261217T104149_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_398_AS_20261217T102856_20261217T104149_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_398_AS_20261217T102856_20261217T104149_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_398_AS_20261217T102856_20261217T104149_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Prior_060_398_AS_20261217T102856_20261217T104149_PID2_01",
+      "concept_id": "G4468784418-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-17T10:29:06.982Z",
+      "end_utc": "2026-12-17T10:41:49.750Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_398_AS_20261217T102856_20261217T104149_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_398_AS_20261217T102856_20261217T104149_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_398_AS_20261217T102856_20261217T104149_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_398_AS_20261217T102856_20261217T104149_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_398_AS_20261217T102856_20261217T104149_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Unassigned_060_398_AS_20261217T102856_20261217T104149_PID2_01",
+      "concept_id": "G4468785088-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-17T10:29:06.982Z",
+      "end_utc": "2026-12-17T10:41:49.750Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_398_AS_20261217T102856_20261217T104149_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_398_AS_20261217T102856_20261217T104149_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_398_AS_20261217T102856_20261217T104149_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_398_AS_20261217T102856_20261217T104149_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_398_AS_20261217T102856_20261217T104149_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Prior_060_370_AS_20261216T102835_20261216T103834_PID2_01",
+      "concept_id": "G4466514514-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-16T10:28:35.813Z",
+      "end_utc": "2026-12-16T10:38:34.432Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_370_AS_20261216T102835_20261216T103834_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_370_AS_20261216T102835_20261216T103834_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_370_AS_20261216T102835_20261216T103834_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_370_AS_20261216T102835_20261216T103834_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_370_AS_20261216T102835_20261216T103834_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Unassigned_060_370_AS_20261216T102835_20261216T103834_PID2_01",
+      "concept_id": "G4466514635-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-16T10:28:35.813Z",
+      "end_utc": "2026-12-16T10:38:34.432Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_370_AS_20261216T102835_20261216T103834_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_370_AS_20261216T102835_20261216T103834_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_370_AS_20261216T102835_20261216T103834_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_370_AS_20261216T102835_20261216T103834_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_370_AS_20261216T102835_20261216T103834_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Obs_060_370_AS_20261216T102835_20261216T103834_PID2_01",
+      "concept_id": "G4466514647-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-16T10:28:35.813Z",
+      "end_utc": "2026-12-16T10:38:34.432Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_370_AS_20261216T102835_20261216T103834_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_370_AS_20261216T102835_20261216T103834_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_370_AS_20261216T102835_20261216T103834_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_370_AS_20261216T102835_20261216T103834_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_370_AS_20261216T102835_20261216T103834_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Prior_060_357_AS_20261215T233833_20261215T234831_PID2_01",
+      "concept_id": "G4466590657-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-15T23:38:40.475Z",
+      "end_utc": "2026-12-15T23:48:31.392Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_357_AS_20261215T233833_20261215T234831_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_357_AS_20261215T233833_20261215T234831_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_357_AS_20261215T233833_20261215T234831_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_357_AS_20261215T233833_20261215T234831_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Prior_060_357_AS_20261215T233833_20261215T234831_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Unassigned_060_357_AS_20261215T233833_20261215T234831_PID2_01",
+      "concept_id": "G4466591431-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-15T23:38:40.475Z",
+      "end_utc": "2026-12-15T23:48:31.392Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_357_AS_20261215T233833_20261215T234831_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_357_AS_20261215T233833_20261215T234831_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_357_AS_20261215T233833_20261215T234831_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_357_AS_20261215T233833_20261215T234831_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Unassigned_060_357_AS_20261215T233833_20261215T234831_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    },
+    {
+      "granule_id": "SWOT_L2_HR_LakeSP_Obs_060_357_AS_20261215T233833_20261215T234831_PID2_01",
+      "concept_id": "G4466591919-POCLOUD",
+      "collection": "SWOT_L2_HR_LakeSP_D",
+      "start_utc": "2026-12-15T23:38:40.475Z",
+      "end_utc": "2026-12-15T23:48:31.392Z",
+      "links": [
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_357_AS_20261215T233833_20261215T234831_PID2_01.zip",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_357_AS_20261215T233833_20261215T234831_PID2_01.rc.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_357_AS_20261215T233833_20261215T234831_PID2_01.met.json",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-protected/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_357_AS_20261215T233833_20261215T234831_PID2_01.log",
+        "https://archive.swot.podaac.earthdata.nasa.gov/podaac-swot-ops-cumulus-public/SWOT_L2_HR_LakeSP_D/SWOT_L2_HR_LakeSP_Obs_060_357_AS_20261215T233833_20261215T234831_PID2_01.zip.iso.xml",
+        "https://archive.swot.podaac.earthdata.nasa.gov/s3credentials"
+      ]
+    }
+  ]
+}

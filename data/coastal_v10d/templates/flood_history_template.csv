@@ -1,0 +1,2 @@
+event,date_utc,region,method,source,mapped_water_km2,valid_coverage_km2
+DEMO,2025-06-01,Illustrative region,Normalized paired mask,SYNTHETIC example,1,10

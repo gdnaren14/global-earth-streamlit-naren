@@ -1,0 +1,5 @@
+latitude,longitude,before_water,after_water
+13,75,0,1
+13,75.01,1,1
+13.01,75,1,0
+13.01,75.01,,1

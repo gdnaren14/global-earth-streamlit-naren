@@ -1,0 +1,16 @@
+{
+  "source_url": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_60s.csv?z[(11.5):3:(15.5)][(73.5):3:(78.5)]",
+  "provider": "NOAA NCEI ETOPO 2022 via NOAA ERDDAP",
+  "citation": "https://doi.org/10.25921/fd45-gt74",
+  "data_access": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_60s.html",
+  "license": "CC0-1.0; attribution requested; not for navigation",
+  "vertical_units": "metres, positive up; EGM2008 (provider metadata)",
+  "native_resolution_arcsec": 60,
+  "stride": 3,
+  "sample_spacing_deg": 0.05,
+  "rows": 81,
+  "columns": 101,
+  "retrieved_utc_recorded": "2026-12-22T06:59:22.752373+00:00",
+  "sha256": "2c0535cc826c32eead47350cf07835717d1684fd854471ea4bb4b475aa182f29",
+  "kind": "provider terrain model archive; no local geological lithology measurements"
+}

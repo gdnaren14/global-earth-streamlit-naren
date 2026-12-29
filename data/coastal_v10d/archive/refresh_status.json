@@ -1,0 +1,25 @@
+{
+  "checked_utc": "2026-12-24T01:43:59.280645+00:00",
+  "jobs": {
+    "sar_catalogue": {
+      "status": "OK",
+      "records": 12
+    },
+    "optical_catalogue": {
+      "status": "OK",
+      "records": 12
+    },
+    "swot_rivers": {
+      "status": "OK",
+      "records": 12
+    },
+    "swot_lakes": {
+      "status": "OK",
+      "records": 12
+    },
+    "annual_rainfall": {
+      "status": "OK",
+      "records": 6
+    }
+  }
+}
