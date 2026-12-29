@@ -6,3 +6,4 @@ astropy>=6,<9
 requests>=2.31,<3
 skyfield>=1.49,<2
 matplotlib>=3.9,<4
+shapely>=2.0,<3
