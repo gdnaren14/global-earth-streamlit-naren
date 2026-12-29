@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ocean & coastal observatory</title>
+<style>
+:root{color-scheme:dark;font:14px system-ui;color:#e2edf4;background:#0b1b2a}*{box-sizing:border-box}body{margin:0}header,footer{padding:12px 14px;background:#142d40;display:flex;align-items:center;gap:10px;flex-wrap:wrap}header strong{font-size:16px;margin-right:auto}button,input,select{font:inherit;color:inherit;background:#243e51;border:1px solid #607f91;border-radius:6px;padding:7px 10px}button{cursor:pointer}canvas{width:100%;height:430px;display:block;touch-action:none;cursor:grab}#caption,#detail,#legend,#status{padding:9px 14px;line-height:1.5}#caption,#status{font-size:12px;color:#bacfdb}#detail{min-height:45px;background:#132a3c}#legend{display:flex;gap:10px;align-items:center;flex-wrap:wrap}#gradient{width:140px;height:12px;background:linear-gradient(90deg,#5ed6d0,#f8c958,#e76357);border-radius:8px}#remote{display:none}#remote input{width:100px}a{color:#7bd9ee}#data{white-space:pre-wrap;font-size:12px;max-height:180px;overflow:auto}
+</style></head><body>
+<header><strong id="title"></strong><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset">Reset map</button></header>
+<section id="remote"><header><label>Latitude <input id="lat" type="number" min="-90" max="90" step=".01" value="12.91"></label><label>Longitude <input id="lon" type="number" min="-180" max="180" step=".01" value="74.85"></label><label>Layer <select id="kind"><option value="weather">Weather</option><option value="rain">Rainfall</option><option value="marine">Wave height</option><option value="river">River discharge</option><option value="cyclones">GDACS cyclones</option></select></label><button id="fetch">Fetch provider data</button><a id="kml" href="/coastline.kml">Coastline KML</a></header><div id="status" role="status">Select a point or use a marine/offshore or river location where appropriate.</div><pre id="data"></pre></section>
+<canvas id="map" aria-label="Interactive geographic coastline map"></canvas><div id="legend"><span style="color:#86c6ce">━ Natural Earth coast</span><span id="riverlegend" hidden style="color:#5c9de8">━ Major rivers and lake centerlines</span><span id="min"></span><span id="gradient" hidden></span><span id="max"></span></div>
+<div id="detail" role="status">Select a marker to read its details.</div><footer><span id="coord"></span><span>Drag to pan · scroll to zoom · click a marker</span></footer><div id="caption">Natural Earth <span id="scale">1:110m</span> generalized coastline · WGS84 geographic view, not a navigation chart. Sampled points, no interpolated hazard footprint.</div>
+<script>
+"use strict";
+const d=__PAYLOAD__, $=x=>document.getElementById(x), c=$("map"),ctx=c.getContext("2d");
+let v=d.extent.slice(), w=0,h=0,drag=null,hits=[];
+$("title").textContent=d.title;$("scale").textContent="1:"+d.scale+"m";$("riverlegend").hidden=!d.rivers.length;
+function xy(x,y){return[(x-v[0])*w/(v[1]-v[0]),(v[3]-y)*h/(v[3]-v[2])]}
+function ll(x,y){return[v[0]+x/w*(v[1]-v[0]),v[3]-y/h*(v[3]-v[2])]}
+function stroke(line,color,width){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();let prev=null;for(let p of line){let [x,y]=xy(...p);if(!prev||Math.abs(p[0]-prev[0])>180)ctx.moveTo(x,y);else ctx.lineTo(x,y);prev=p}ctx.stroke()}
+function color(x,lo,hi){if(!Number.isFinite(x))return "#aed5ef";let f=hi===lo?.5:Math.max(0,Math.min(1,(x-lo)/(hi-lo)));let a=f<.5?[94,214,208]:[248,201,88],b=f<.5?[248,201,88]:[231,99,87],r=f<.5?2*f:2*f-1;return "rgb("+a.map((z,i)=>Math.round(z+(b[i]-z)*r)).join(",")+")"}
+function draw(){
+ if(!w||!h)return;ctx.fillStyle="#0c2235";ctx.fillRect(0,0,w,h);hits=[];let span=v[1]-v[0], step=Math.max(.05,[.1,.25,.5,1,2,5,10,20,30,45,60].find(s=>span/s<=12)||60);
+ ctx.strokeStyle="#2b4659";ctx.fillStyle="#789aab";ctx.font="11px system-ui";ctx.lineWidth=.6;
+ for(let x=Math.ceil(v[0]/step)*step;x<=v[1];x+=step){let [p]=xy(x,0);ctx.beginPath();ctx.moveTo(p,0);ctx.lineTo(p,h);ctx.stroke();ctx.fillText(x.toFixed(step<1?2:0)+"°",p+4,13)}
+ for(let y=Math.ceil(v[2]/step)*step;y<=v[3];y+=step){let [,p]=xy(0,y);ctx.beginPath();ctx.moveTo(0,p);ctx.lineTo(w,p);ctx.stroke();ctx.fillText(y.toFixed(step<1?2:0)+"°",4,p-4)}
+ for(let line of d.lines)stroke(line,"#86c6ce",1);
+ for(let line of d.rivers)stroke(line,"#5c9de8",1);
+ for(let line of d.tracks)stroke(line,"#f8c958",2);
+ let vals=d.markers.map(m=>m.value).filter(Number.isFinite),lo=vals.length?Math.min(...vals):0,hi=vals.length?Math.max(...vals):0;
+ $("gradient").hidden=!vals.length;$("min").textContent=vals.length?lo.toFixed(2)+" "+d.unit:"";$("max").textContent=vals.length?hi.toFixed(2)+" "+d.unit:"";
+ for(let m of d.markers){let [x,y]=xy(m.lon,m.lat);if(x<0||x>w||y<0||y>h)continue;ctx.beginPath();ctx.arc(x,y,6,0,Math.PI*2);ctx.fillStyle=color(m.value,lo,hi);ctx.fill();ctx.strokeStyle="#f2f7fb";ctx.lineWidth=1;ctx.stroke();hits.push({x,y,m});}
+}
+function resize(){let b=c.getBoundingClientRect(),p=Math.max(1,devicePixelRatio||1);w=b.width;h=b.height;c.width=w*p;c.height=h*p;ctx.setTransform(p,0,0,p,0,0);draw()}
+function zoom(f){let dx=(v[1]-v[0])*f/2,dy=(v[3]-v[2])*f/2;if(dx<.05||dx>400)return;let x=(v[0]+v[1])/2,y=(v[2]+v[3])/2;v=[x-dx,x+dx,y-dy,y+dy];draw()}
+$("plus").onclick=()=>zoom(.75);$("minus").onclick=()=>zoom(1.33);$("reset").onclick=()=>{v=d.extent.slice();draw()};
+c.addEventListener("wheel",e=>{e.preventDefault();zoom(e.deltaY>0?1.15:.87)},{passive:false});
+c.addEventListener("pointerdown",e=>{drag={x:e.offsetX,y:e.offsetY,v:v.slice(),moved:false};c.setPointerCapture(e.pointerId)});
+c.addEventListener("pointermove",e=>{let [x,y]=ll(e.offsetX,e.offsetY);$("coord").textContent="Lon "+x.toFixed(3)+"° · Lat "+y.toFixed(3)+"°";if(drag){let dx=(e.offsetX-drag.x)*(drag.v[1]-drag.v[0])/w,dy=(e.offsetY-drag.y)*(drag.v[3]-drag.v[2])/h;if(Math.abs(e.offsetX-drag.x)+Math.abs(e.offsetY-drag.y)>4)drag.moved=true;v=[drag.v[0]-dx,drag.v[1]-dx,drag.v[2]+dy,drag.v[3]+dy];draw()}});
+c.addEventListener("pointerup",e=>{if(drag&&!drag.moved){let hit=hits.slice().reverse().find(m=>Math.hypot(m.x-e.offsetX,m.y-e.offsetY)<11);$("detail").textContent=hit?hit.m.label+" · "+hit.m.lat.toFixed(3)+"°, "+hit.m.lon.toFixed(3)+"° · "+hit.m.detail:"No marker selected."}drag=null});
+c.addEventListener("pointercancel",()=>drag=null);
+async function refresh(){let kind=$("kind").value,lat=Number($("lat").value),lon=Number($("lon").value);$("status").textContent="Retrieving provider…";$("data").textContent="";d.markers=[];d.tracks=[];draw();try{
+ if(!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180)throw Error("Invalid WGS84 coordinate");
+ let q=new URLSearchParams({kind,lat,lon}),r=await fetch("/data?"+q),o=await r.json();if(!r.ok)throw Error(o.error||"Provider error");d.markers=o.markers;d.unit=o.unit;d.extent=o.extent;v=d.extent.slice();$("status").textContent=o.source+" · retrieved "+o.retrieved+" · "+o.note;$("data").textContent=o.summary;$("kml").href="/live.kml?"+q; $("kml").textContent="Download selected layer KML";draw()
+ }catch(e){$("status").textContent="Provider unavailable: "+e.message; $("kml").href="/coastline.kml";$("kml").textContent="Coastline KML"}}
+if(d.standalone){$("remote").style.display="block";$("fetch").onclick=refresh}
+new ResizeObserver(resize).observe(c);resize();
+</script></body></html>
