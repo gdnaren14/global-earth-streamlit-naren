@@ -15,6 +15,8 @@ st.set_page_config(
 BASE = Path(__file__).resolve().parent
 PAGES = BASE / "pages"
 
+GLO_GROUP = "Glacial Lake Observatory (GLO)"
+PRECURSOR_GROUP = "Natural Calamity Precursor & Warning Monitoring"
 EQSAT_GROUP = "Earthquake Satellite & GNSS Monitoring"
 LIVE_EQ_GROUP = "Live Earthquake Event Monitoring"
 GLACIER_GROUP = "Himalayan & High Mountain Asia Glacier Inventory"
@@ -32,6 +34,8 @@ CRYO_Q_GROUP = "Mountain Cryosphere & Snow Monitoring"
 # ---------------------------------------------
 
 GROUP_ORDER = [
+    GLO_GROUP,
+    PRECURSOR_GROUP,
     LIVE_EQ_GROUP,
     EQSAT_GROUP,
     GLACIER_LIVE_GROUP,
@@ -59,6 +63,190 @@ GROUP_ORDER = [
 ]
 
 EXPECTED = (
+    "966_GLO_Himalayan_River_Network.py",
+    "967_GLO_River_Reach_Topology.py",
+    "968_GLO_Glacier_Lake_Terrain_Connectivity.py",
+    "969_GLO_Local_DSM_Catchment.py",
+    "970_GLO_SWOT_Relative_Storage.py",
+    "971_GLO_Historical_GLOF_Hydrograph.py",
+    "972_GLO_Hypothetical_Release_Hydrograph.py",
+    "973_GLO_Conceptual_River_Flow_Routing.py",
+    "974_GLO_Synthetic_Terrain_Water_Connectivity.py",
+    "975_GLO_Mapped_Infrastructure_River_Proximity.py",
+    "976_GLO_Hydrological_Gauge_Import.py",
+    "977_GLO_SWOT_RiverSP_Discharge_Import.py",
+    "978_GLO_GloFAS_Modeled_River_Discharge.py",
+    "979_GLO_Historical_Multi_Hazard_Association.py",
+    "980_GLO_Integrated_Himalayan_Hydrology.py",
+
+    "936_Sentinel_1_SAR_Water_Boundary_Monitoring.py",
+    "937_Sentinel_2_Optical_Water_Boundary_Monitoring.py",
+    "938_Landsat_Historical_Lake_Expansion.py",
+    "939_Multi_Sensor_Lake_Area_Comparison.py",
+    "940_Glacier_Terminus_Movement.py",
+    "941_Glacier_Surface_Velocity.py",
+    "942_GLO_Glacier_Elevation_Change.py",
+    "943_Glacier_Mass_Balance_Observations.py",
+    "944_Satellite_Snow_Cover_Timeline.py",
+    "945_NASA_GPM_IMERG_Rainfall_Pixels.py",
+    "946_Regional_Temperature_Anomalies.py",
+    "947_Seismic_Events_Near_Glaciers.py",
+    "948_Field_Station_Hydrological_Integration.py",
+    "949_Observation_Uncertainty_Research.py",
+    "950_Integrated_Himalayan_Multi_Sensor_Observatory.py",
+    "951_GLO_Automated_Lake_Area_Review.py",
+    "952_GLO_Water_Level_Trend_Review.py",
+    "953_GLO_Moraine_DSM_Geometry.py",
+    "954_GLO_Historical_Expansion_Series.py",
+    "955_GLO_Glacier_LOS_Deformation_Import.py",
+    "956_GLO_Avalanche_Terrain_Band_Research.py",
+    "957_GLO_NASA_COOLR_Landslide_Reports.py",
+    "958_GLO_Glacier_Ice_Velocity_Anomalies.py",
+    "959_GLO_Rainfall_Exceedance_Review.py",
+    "960_GLO_Temperature_Index_Snowmelt.py",
+    "961_GLO_Downstream_Reach_Connectivity.py",
+    "962_GLO_Historical_Event_Proximity.py",
+    "963_GLO_Multi_Sensor_Review_Queue.py",
+    "964_GLO_Official_Advisory_Review.py",
+    "965_GLO_Integrated_Glacier_Observatory.py",
+
+    "921_Glacial_Lake_Water_Level_Monitoring.py",
+    "922_NASA_SWOT_Lake_Altimetry.py",
+    "923_ICESat_2_Elevation_Monitoring.py",
+    "924_Lake_Volume_Estimation.py",
+    "925_Moraine_Dam_Terrain_Analysis.py",
+    "926_Glacier_Lake_Connectivity.py",
+    "927_Himalayan_Snowmelt_Monitoring.py",
+    "928_Rainfall_and_Glacier_Lake_Correlation.py",
+    "929_Upstream_Catchment_Analysis.py",
+    "930_Downstream_River_Network_Mapping.py",
+    "931_Historical_GLOF_Event_Database.py",
+    "932_Hypothetical_Dam_Breach_Simulation.py",
+    "933_Downstream_Exposure_Research.py",
+    "934_Multi_Satellite_Observation_Dashboard.py",
+    "935_Integrated_Himalayan_Hydrology_Observatory.py",
+
+    "906_Nepal_Glacial_Lake_Surveillance.py",
+    "907_Ladakh_Glacial_Lake_Monitoring.py",
+    "908_Jammu_Kashmir_Glacial_Lakes.py",
+    "909_Himachal_Pradesh_Glacial_Lakes.py",
+    "910_Uttarakhand_Glacial_Lakes.py",
+    "911_Sikkim_Glacial_Lakes.py",
+    "912_Arunachal_Pradesh_Glacial_Lakes.py",
+    "913_Tibet_Glacial_Lake_Monitoring.py",
+    "914_Bhutan_Glacial_Lake_Monitoring.py",
+    "915_Karakoram_Glacial_Lake_Monitoring.py",
+    "916_Hindu_Kush_Glacial_Lake_Monitoring.py",
+    "917_Multi_Region_Sentinel_Acquisition_Scheduler.py",
+    "918_Regional_Lake_Change_Comparison.py",
+    "919_Transboundary_Glacial_Lake_Dashboard.py",
+    "920_Integrated_Himalayan_Google_Earth_Observatory.py",
+
+    "891_Automated_Sentinel_1_SAR_Imagery_Processing.py",
+    "892_Sentinel_2_NDWI_Water_Detection.py",
+    "893_MNDWI_Lake_Boundary_Extraction.py",
+    "894_Cloud_Snow_and_Ice_Masking.py",
+    "895_Recent_Satellite_Lake_Area_Measurement.py",
+    "896_Historical_Shoreline_Comparison.py",
+    "897_Lake_Expansion_Rate_Monitoring.py",
+    "898_Glacier_Terminus_Retreat_Analysis.py",
+    "899_Moraine_Dam_Terrain_Assessment.py",
+    "900_Rainfall_and_Snowmelt_Correlation.py",
+    "901_Avalanche_and_Landslide_Observations.py",
+    "902_Downstream_River_Network_Analysis.py",
+    "903_Settlement_and_Infrastructure_Proximity.py",
+    "904_Integrated_Scientific_Monitoring_Dashboard.py",
+    "905_Dynamic_Google_Earth_Surveillance_Overlays.py",
+
+    "876_Complete_Sentinel_1_Lake_Inventory.py",
+    "877_Complete_Sentinel_2_Lake_Inventory.py",
+    "878_Multi_Sensor_Lake_Polygon_Comparison.py",
+    "879_Annual_Lake_Expansion_Animation.py",
+    "880_Lake_Specific_Area_Time_Series.py",
+    "881_River_Basin_Lake_Statistics.py",
+    "882_Lake_Elevation_Analysis.py",
+    "883_SWOT_Water_Level_Integration.py",
+    "884_Historical_GLOF_Catalogue.py",
+    "885_Lake_Bathymetry_Visualization.py",
+    "886_Downstream_Terrain_Research.py",
+    "887_Sentinel_Acquisition_Catalogue.py",
+    "888_Automated_Dataset_Version_Checking.py",
+    "889_Google_Earth_Annual_Lake_Animation.py",
+    "890_Integrated_Himalayan_Glacial_Lake_Observatory.py",
+
+    "846_Official_Global_Disaster_Alert_Map.py",
+    "847_India_IMD_Warning_Integration.py",
+    "848_Karnataka_District_Rainfall_Warning_Explorer.py",
+    "849_Extreme_Rainfall_Ensemble_Verification.py",
+    "850_River_Flood_Forecast_Monitoring.py",
+    "851_Reservoir_and_Dam_Condition_Monitoring.py",
+    "852_Himalayan_Glacial_Lake_Monitoring.py",
+    "853_Satellite_Based_Landslide_Observations.py",
+    "854_Earthquake_Early_Warning_Systems_Integration.py",
+    "855_Tsunami_Bulletin_Monitoring.py",
+    "856_Indian_Ocean_Cyclone_Warning_Integration.py",
+    "857_Arabian_Sea_Storm_Monitoring.py",
+    "858_Bay_of_Bengal_Storm_Monitoring.py",
+    "859_Historical_Warning_Accuracy_Verification.py",
+    "861_Official_Warning_Lifecycle_Monitoring.py",
+    "862_Historical_Warning_Timeline.py",
+    "863_Warning_Expiration_and_Cancellation_Tracking.py",
+    "864_Karnataka_District_Geographic_Warning_Intersection.py",
+    "865_Chikkamagaluru_Regional_Monitoring.py",
+    "866_Hassan_and_Sakleshpur_Regional_Monitoring.py",
+    "867_Western_Ghats_Extreme_Rainfall_Monitoring.py",
+    "868_Landslide_Susceptibility_Analysis.py",
+    "869_Himalayan_Glacial_Lake_Change_Monitoring.py",
+    "870_Glacial_Lake_Outburst_Flood_Research.py",
+    "871_River_Flood_Ensemble_Analysis.py",
+    "872_Cyclone_Forecast_Uncertainty.py",
+    "873_Tsunami_Bulletin_Timeline.py",
+    "874_Scientific_Warning_Delivery_Reliability.py",
+    "875_Integrated_Regional_Multi_Hazard_Dashboard.py",
+    "860_Integrated_Natural_Calamity_Warning_Dashboard.py",
+
+    "831_Global_Historical_Disaster_Catalogue.py",
+    "832_Atmospheric_Anomaly_Detection.py",
+    "833_Ocean_Temperature_Anomaly_Time_Series.py",
+    "834_Atmospheric_Pressure_Anomaly_Monitoring.py",
+    "835_Extreme_Precipitation_Probability.py",
+    "836_Regional_Soil_Saturation_Monitoring.py",
+    "837_Seismic_Swarm_Research.py",
+    "838_GNSS_Deformation_Anomaly_Research.py",
+    "839_Multi_Satellite_Observation_Correlation.py",
+    "840_Historical_Disaster_Sequence_Analysis.py",
+    "841_Scientific_Indicator_Threshold_Validation.py",
+    "842_False_Positive_and_False_Negative_Analysis.py",
+    "843_Karnataka_District_Wise_Monitoring.py",
+    "844_Himalayan_Multi_Hazard_Monitoring.py",
+    "845_Integrated_Precursor_Evidence_Dashboard.py",
+
+    "806_Global_Atmospheric_Precursor_Monitoring.py",
+    "807_Cyclone_Formation_Monitoring.py",
+    "808_Extreme_Rainfall_Precursors.py",
+    "809_Cloudburst_Research_Monitoring.py",
+    "810_Global_Lightning_Monitoring.py",
+    "811_Seismic_Activity_Monitoring.py",
+    "812_Crustal_Deformation_Monitoring.py",
+    "813_Volcanic_Unrest_Monitoring.py",
+    "814_Landslide_Susceptibility.py",
+    "815_Soil_Moisture_Anomalies.py",
+    "816_Tsunami_Warning_Integration.py",
+    "817_Storm_Surge_Monitoring.py",
+    "818_Ocean_Temperature_Anomalies.py",
+    "819_Himalayan_Glacier_Instability.py",
+    "820_GLOF_Research_Monitoring.py",
+    "821_Avalanche_Conditions.py",
+    "822_River_Flood_Forecasting.py",
+    "823_Reservoir_Condition_Monitoring.py",
+    "824_Forest_Fire_Weather.py",
+    "825_Heatwave_and_Cold_Wave.py",
+    "826_Global_Drought_Monitoring.py",
+    "827_Solar_Storm_Monitoring.py",
+    "828_Historical_Precursor_Correlation.py",
+    "829_Official_Disaster_Warning_Aggregation.py",
+    "830_Integrated_Multi_Hazard_Digital_Twin.py",
+
     "710_Global_Glacier_Inventory.py",
     "711_Himalayan_Glacier_Inventory_Monitor.py",
     "712_Indian_Himalayan_State_Glaciers.py",
@@ -107,6 +295,42 @@ EXPECTED = (
     "755_Himalayan_Snow_Water_Equivalent.py",
     "756_Satellite_Precipitation_and_Runoff_Integration.py",
     "757_Integrated_Himalayan_Water_Resources.py",
+    "758_Global_Glacier_Mass_Balance.py",
+    "759_Himalayan_Glacier_Mass_Balance_Analysis.py",
+    "760_Glacier_Ice_Thickness.py",
+    "761_Glacier_Ice_Volume.py",
+    "762_Glacier_Surface_Elevation_Change.py",
+    "763_ICESat2_Elevation_Time_Series.py",
+    "764_CryoSat2_Elevation_Monitoring.py",
+    "765_Glacier_Equilibrium_Line_Altitude.py",
+    "766_Glacier_Accumulation_Monitor.py",
+    "767_Glacier_Ablation_Monitor.py",
+    "768_Glacier_Climate_Sensitivity.py",
+    "769_Integrated_Glacier_Climate_Change.py",
+    "770_Global_Glacier_Retreat_Monitoring.py",
+    "771_Himalayan_Terminus_Displacement.py",
+    "772_Sentinel2_Glacier_Boundary_Mapping.py",
+    "773_Landsat_Historical_Glacier_Comparison.py",
+    "774_Glacier_Snowline_Detection.py",
+    "775_Debris_Covered_Glacier_Monitoring.py",
+    "776_Global_Glacial_Lake_Inventory.py",
+    "777_Himalayan_Glacial_Lake_Expansion.py",
+    "778_Moraine_Dammed_Lake_Monitoring.py",
+    "779_GLOF_Susceptibility_Research_Screening.py",
+    "780_Downstream_Terrain_and_Exposure_Mapping.py",
+    "781_Integrated_Glacier_and_Lake_Monitoring.py",
+    "782_Glacier_Surface_Velocity_Time_Series.py",
+    "783_Glacier_Acceleration_Monitoring.py",
+    "784_Glacier_Surging_Research_Screening.py",
+    "785_Satellite_Lake_Water_Levels.py",
+    "786_Glacial_Lake_Volume_Estimation.py",
+    "787_Sentinel1_Radar_Change_Analysis.py",
+    "788_Glacier_Surface_Deformation_Proxies.py",
+    "789_Historical_GLOF_Catalogue_Validation.py",
+    "790_Landslide_Glacial_Lake_Interaction.py",
+    "791_Automated_Satellite_Image_Processing.py",
+    "792_Observation_Quality_and_Uncertainty.py",
+    "793_Integrated_Himalayan_Cryosphere_Digital_Twin.py",
 
     "682_Sentinel1_Product_Discovery.py",
     "683_NISAR_Product_Discovery.py",
@@ -312,7 +536,11 @@ def category(path):
 
     s = page_name(path).lower().replace("-", "_")
 
-    if 710 <= n <= 757:
+    if 876 <= n <= 980:
+        return GLO_GROUP
+    if 806 <= n <= 875:
+        return PRECURSOR_GROUP
+    if 710 <= n <= 793:
         return GLACIER_LIVE_GROUP
     if 640 <= n <= 693:
         return EQSAT_GROUP
@@ -602,7 +830,7 @@ def home():
     st.title("🌍 Global Earth Digital Twin")
 
     st.write(
-        "Scientific simulation and visualization · COASTAL-V1.0S + TECTONIC-V1.0C + EQG-V1.0A + EQSAT-LIVE-V1.0E"
+        "Scientific simulation and visualization · GLO-LIVE-V1.0G · PRECURSOR-LIVE-V1.0D"
     )
 
     st.success(
@@ -629,6 +857,12 @@ def home():
     # -----------------------------------------
     # Earthquake quick access
     # -----------------------------------------
+
+    st.subheader(GLO_GROUP)
+    glo = [e for e in CATALOG if e["group"] == GLO_GROUP]
+    st.caption(f"{len(glo)} installed GLO modules • annual inventories, satellite surveillance and hydrology research")
+    for entry in glo:
+        st.page_link(entry["page"], label=entry["title"])
 
     st.subheader("Live earthquake events and Himalayan glacier inventory")
     for entry in CATALOG:
