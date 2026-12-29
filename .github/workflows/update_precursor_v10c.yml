@@ -1,0 +1,49 @@
+name: Refresh warning evidence V1.0C
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Select sources
+        type: choice
+        options: [alerts, models, archive, all]
+        default: alerts
+  schedule:
+    - cron: '7 * * * *'
+    - cron: '47 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: precursor-v10c-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements_precursor_v10c.txt
+      - name: Update official alert documents and event catalogues
+        if: github.event_name == 'schedule' && github.event.schedule == '7 * * * *'
+        run: python scripts/update_precursor_v10c.py --mode alerts
+      - name: Update modeled weather, river and ocean samples
+        if: github.event_name == 'schedule' && github.event.schedule == '47 */6 * * *'
+        run: python scripts/update_precursor_v10c.py --mode models
+      - name: Manual refresh
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          MODE: ${{ inputs.mode }}
+        run: python scripts/update_precursor_v10c.py --mode "$MODE"
+      - name: Publish evidence snapshots
+        run: |
+          git config user.name 'precursor-monitor[bot]'
+          git config user.email 'precursor-monitor[bot]@users.noreply.github.com'
+          git add data/precursor_live_v10c google_earth/precursor_live_v10c
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh warning evidence V1.0C'
+          git pull --rebase origin main
+          git push origin HEAD:main

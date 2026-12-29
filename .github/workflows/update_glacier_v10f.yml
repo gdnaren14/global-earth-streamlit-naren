@@ -1,0 +1,32 @@
+name: Refresh glacier retreat and lake optical catalogue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: glacier-v10f-catalogue
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements_glacier_v10f.txt
+      - run: python scripts/update_glacier_v10f.py --refresh --catalogue-only
+      - name: Publish validated catalogue and metadata footprint layer
+        run: |
+          git config user.name 'glacier-monitor[bot]'
+          git config user.email 'glacier-monitor[bot]@users.noreply.github.com'
+          git add data/glacier_live_v10f/latest google_earth/glacier_live_v10f/optical_catalogue.kml
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh Sentinel-2 and Landsat acquisition catalogues'
+          git pull --rebase origin main
+          git push origin HEAD:main

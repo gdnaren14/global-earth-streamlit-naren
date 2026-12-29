@@ -1,0 +1,46 @@
+name: Refresh multi-hazard evidence V1.0B
+on:
+  workflow_dispatch:
+    inputs:
+      history:
+        description: 'Also reacquire fixed historical archives (rarely needed)'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '29 */6 * * *'
+    - cron: '11 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: precursor-v10b-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements_precursor_v10b.txt
+      - name: Refresh rolling global earthquake catalogue
+        if: ${{ github.event_name == 'schedule' && github.event.schedule == '11 * * * *' }}
+        run: python scripts/update_precursor_v10b.py --keys seismic_live
+      - name: Refresh dynamic sources
+        if: ${{ (github.event_name == 'schedule' && github.event.schedule == '29 */6 * * *') || (github.event_name == 'workflow_dispatch' && !inputs.history) }}
+        run: python scripts/update_precursor_v10b.py
+      - name: Refresh all sources
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.history }}
+        run: python scripts/update_precursor_v10b.py --history
+      - name: Commit validated snapshots and KML
+        run: |
+          git config user.name 'precursor-monitor[bot]'
+          git config user.email 'precursor-monitor[bot]@users.noreply.github.com'
+          git add data/precursor_live_v10b google_earth/precursor_live_v10b
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh multi-hazard research evidence V1.0B'
+          git pull --rebase origin main
+          git push origin HEAD:main

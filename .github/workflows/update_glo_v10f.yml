@@ -1,0 +1,33 @@
+name: Refresh Himalayan observation review datasets
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 7 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: glo-v10f
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements_glo_v10f.txt
+      - run: python scripts/update_glo_v10f.py
+      - run: python -m unittest discover -s tests -p test_glo_v10f.py
+      - name: Publish research snapshots
+        run: |
+          git config user.name "glo-monitor[bot]"
+          git config user.email "glo-monitor[bot]@users.noreply.github.com"
+          git add data/glo_live_v10f/latest google_earth/glo_live_v10f
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh Himalayan observation review snapshots"
+          git pull --rebase origin main
+          git push origin HEAD:main
