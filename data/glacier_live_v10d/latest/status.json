@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-12-25T12:19:44.382073+00:00",
+  "providers": {
+    "rainfall": {
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2026/",
+      "status": "refresh failed; last-good files retained if available"
+    },
+    "river": {
+      "status": "fetched and validated",
+      "retrieved_utc": "2026-12-25T12:19:39.854421+00:00",
+      "series_start": "2026-12-11",
+      "series_end_including_forecast": "2026-12-31"
+    },
+    "snow": {
+      "status": "current cache retained",
+      "valid_date": "2026-12-25"
+    }
+  }
+}
