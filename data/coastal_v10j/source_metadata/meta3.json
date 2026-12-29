@@ -1,0 +1,54 @@
+{
+  "chlorophyll_india.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3ASCIDINEOFDaily.csv?chlor_a[(2026-11-05T12:00:00Z)][(0)][(25):1:(5)][(65):1:(98)]",
+    "error": "The read operation timed out"
+  },
+  "chlorophyll_karnataka.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3ASCIDINEOFDaily.csv?chlor_a[(2026-11-05T12:00:00Z)][(0)][(15.5):1:(12)][(72):1:(75.5)]",
+    "error": "The read operation timed out"
+  },
+  "chlorophyll_global.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3ASCIDINEOFDaily.csv?chlor_a[(2026-11-05T12:00:00Z)][(0)][(70):36:(-70)][(-179):36:(179)]",
+    "error": "The read operation timed out"
+  },
+  "kd490_india.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3AkdSCIDINEOFDaily.csv?kd_490[(2026-11-05T12:00:00Z)][(0)][(25):1:(5)][(65):1:(98)]",
+    "sha256": "0a032e36f7349ec399cf3c3b98d6444d3a54733d0c1ff4347602b4475e4f3a1c",
+    "retrieved_utc": "2026-12-25T02:57:02.640906+00:00"
+  },
+  "kd490_karnataka.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3AkdSCIDINEOFDaily.csv?kd_490[(2026-11-05T12:00:00Z)][(0)][(15.5):1:(12)][(72):1:(75.5)]",
+    "error": "The read operation timed out"
+  },
+  "kd490_global.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3AkdSCIDINEOFDaily.csv?kd_490[(2026-11-05T12:00:00Z)][(0)][(70):36:(-70)][(-179):36:(179)]",
+    "sha256": "301fd243f39d1562811f4840c04912b16eb62e6a56c6c150d6e8163c14bafd3c",
+    "retrieved_utc": "2026-12-25T02:57:00.934232+00:00"
+  },
+  "spm_india.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3AspmSCIDINEOFDaily.csv?spm[(2026-11-05T12:00:00Z)][(0)][(25):1:(5)][(65):1:(98)]",
+    "sha256": "45bd6921b9f16b51417886e0bde9b178923bd23e175df302eb89d20d6275c4d3",
+    "retrieved_utc": "2026-12-25T02:57:01.830203+00:00"
+  },
+  "spm_karnataka.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3AspmSCIDINEOFDaily.csv?spm[(2026-11-05T12:00:00Z)][(0)][(15.5):1:(12)][(72):1:(75.5)]",
+    "error": "The read operation timed out"
+  },
+  "spm_global.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3AspmSCIDINEOFDaily.csv?spm[(2026-11-05T12:00:00Z)][(0)][(70):36:(-70)][(-179):36:(179)]",
+    "error": "The read operation timed out"
+  },
+  "chlorophyll_history.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3ASCIDINEOFDaily.csv?chlor_a[(2026-10-15T12:00:00Z):3:(2026-11-05T12:00:00Z)][(0)][(15.5):2:(12)][(72):2:(75.5)]",
+    "error": "The read operation timed out"
+  },
+  "chl_recent_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20VIIRSchlaDaily/index.json",
+    "error": "The read operation timed out"
+  },
+  "chl_anom_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20VIIRSchlanomratDaily/index.json",
+    "sha256": "3e8cf3a80c5bfed89397d2f86fafa87685a6b6cd9fcfcee00050684e04472101",
+    "retrieved_utc": "2026-12-25T02:57:02.073934+00:00"
+  }
+}

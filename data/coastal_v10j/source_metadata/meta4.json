@@ -1,0 +1,27 @@
+{
+  "chlorophyll_global.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3ASCIDINEOFDaily.csv?chlor_a[(2026-11-05T12:00:00Z)][(0)][(70):36:(-70)][(-179):36:(179)]",
+    "sha256": "7dc54cec19cc8f943233a30b0980a26c00ad9f2899d17a97aa6a597cd16e3c86",
+    "retrieved_utc": "2026-12-25T02:58:16.955680+00:00"
+  },
+  "chlorophyll_india.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3ASCIDINEOFDaily.csv?chlor_a[(2026-11-05T12:00:00Z)][(0)][(25):4:(5)][(65):4:(98)]",
+    "sha256": "41d1dbdd802b8373d1259837a37943641016bc92432e3f08c6b6c2e50739fa62",
+    "retrieved_utc": "2026-12-25T02:58:08.029209+00:00"
+  },
+  "chlorophyll_karnataka.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3ASCIDINEOFDaily.csv?chlor_a[(2026-11-05T12:00:00Z)][(0)][(15.5):1:(12)][(72):1:(75.5)]",
+    "sha256": "f6d692c5af03a850fae63d14ae1b9ae0e4d94eaf6e927429939f9549a4544532",
+    "retrieved_utc": "2026-12-25T02:58:07.594035+00:00"
+  },
+  "chlorophyll_history.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwNPPN20S3ASCIDINEOFDaily.csv?chlor_a[(2026-10-15T12:00:00Z):3:(2026-11-05T12:00:00Z)][(0)][(15.5):4:(12)][(72):4:(75.5)]",
+    "sha256": "c8f03686e2e2c82d32f9b36a3fd184cf3fb6b95872f3a4476c501985ed82d9a4",
+    "retrieved_utc": "2026-12-25T02:58:46.761482+00:00"
+  },
+  "chl_recent_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20VIIRSchlaDaily/index.json",
+    "sha256": "64a07ee03aeb7ef1f9cfe6c7689d7e349eb432225191c489a77a2b51e7a2fa43",
+    "retrieved_utc": "2026-12-25T02:58:30.010089+00:00"
+  }
+}

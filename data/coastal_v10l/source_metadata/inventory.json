@@ -1,0 +1,124 @@
+{
+  "aquaculture": {
+    "kind": "FAO via World Bank annual aquaculture production (marine AND inland; not marine only)",
+    "provider_revision": "2026-12-16",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:17:36.424186+00:00",
+        "sha256": "282bed78a294579ab398b2edb989cac8d46c2845521cca571d6b80d3834d3493",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/ER.FSH.AQUA.MT?format=json&date=1960:2025&per_page=20000"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:17:36.424291+00:00",
+        "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+        "url": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+      }
+    ],
+    "unit": "metric tonnes",
+    "valid_through": "2024"
+  },
+  "capture": {
+    "kind": "FAO via World Bank annual capture production (marine AND inland; not marine only)",
+    "provider_revision": "2026-12-16",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:17:36.160443+00:00",
+        "sha256": "c3761fad469bc1d271fdd2294addbb1df5fa61fd2d6ad26b16f567c7cec28027",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/ER.FSH.CAPT.MT?format=json&date=1960:2025&per_page=20000"
+      },
+      {
+        "retrieved_utc": "2026-12-25T03:17:36.160545+00:00",
+        "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+        "url": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+      }
+    ],
+    "unit": "metric tonnes",
+    "valid_through": "2024"
+  },
+  "chl_global": {
+    "kind": "NOAA-20 VIIRS Level-3 daily near-real-time chlorophyll retrieval (not gap-filled; missing/cloud/land omitted)",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T02:59:16.147736+00:00",
+        "sha256": "8a95eedf4a1a8779e077165588185074f7f16f1fab6e846e96e3abe2138b5a8f",
+        "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwN20VIIRSchlaDaily.csv?chlor_a[(2026-12-22T12:00:00Z)][(0)][(70):80:(-70)][(-179):80:(179)]"
+      }
+    ],
+    "unit": "mg m^-3",
+    "valid_through": "2026-12-22T12:00:00Z"
+  },
+  "chl_karnataka": {
+    "kind": "NOAA-20 VIIRS Level-3 daily near-real-time chlorophyll retrieval (not gap-filled; missing/cloud/land omitted)",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T02:59:13.179645+00:00",
+        "sha256": "c805eb8ec85fec19e1800504de6fab75bdbc757b5b2c87881c4c5e43b84dad12",
+        "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwN20VIIRSchlaDaily.csv?chlor_a[(2026-12-22T12:00:00Z)][(0)][(15.5):2:(12)][(72):2:(75.5)]"
+      }
+    ],
+    "unit": "mg m^-3",
+    "valid_through": "2026-12-22T12:00:00Z"
+  },
+  "cmfri": {
+    "kind": "ICAR-CMFRI mainland marine fish landing estimates (calendar-year tables; not fish-stock biomass)",
+    "sources": [
+      {
+        "method": "Transcribed published state table",
+        "url": "https://www.cmfri.org.in/state2023"
+      },
+      {
+        "method": "Transcribed published state table",
+        "url": "https://www.cmfri.org.in/state2024"
+      }
+    ],
+    "unit": "tonnes",
+    "valid_through": "2024"
+  },
+  "cmfri_headlines": {
+    "kind": "Published 2025 CMFRI annual report headline; rounded national figure, scope broader than mainland tables",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:17:37.888696+00:00",
+        "sha256": "07d4241ffcabcd3f6ccf6c4e98c16349d595950b0991746360aa51b067f15ccd",
+        "url": "https://eprints.cmfri.org.in/19715/1/Marine%20Fish%20Landings%20in%20India%20-%202025.pdf"
+      }
+    ],
+    "unit": "million tonnes",
+    "valid_through": "2025"
+  },
+  "fao_marine": {
+    "kind": "FAO SOFIA 2024 global 2022 marine/inland capture published totals, rounded",
+    "sources": [
+      {
+        "method": "Published rounded global estimates",
+        "url": "https://www.fao.org/newsroom/detail/fao-report-global-fisheries-and-aquaculture-production-reaches-a-new-record-high/en"
+      }
+    ],
+    "unit": "million tonnes",
+    "valid_through": "2022"
+  },
+  "oxygen": {
+    "kind": "NOAA World Ocean Atlas 2023 objectively analyzed annual climatological dissolved oxygen (1965–2022; not live)",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:17:37.653119+00:00",
+        "sha256": "92cc347022a1945fa3a8f8118259986ba6b7d48a063eb0bb31ae965862c17221",
+        "url": "https://www.ncei.noaa.gov/data/oceans/woa/WOA23/DATA/oxygen/netcdf/all/1.00/woa23_all_o00_01.nc"
+      }
+    ],
+    "unit": "µmol/kg",
+    "valid_through": "2022"
+  },
+  "sst": {
+    "kind": "NOAA OISST v2.1 blended Level-4 daily SST analysis (preliminary)",
+    "sources": [
+      {
+        "retrieved_utc": "2026-12-25T03:17:36.748724+00:00",
+        "sha256": "130858a99e15efbf9d699691c1987f2c0a27840cedcb16ad7fdefb1e6dc77f63",
+        "url": "https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/access/avhrr/202612/oisst-avhrr-v02r01.20261222_preliminary.nc"
+      }
+    ],
+    "unit": "°C",
+    "valid_through": "2026-12-22"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "sources": [
+    {
+      "year": 1996,
+      "url": "https://zenodo.org/records/6894273/files/gmw_v3_1996_gtiff.zip?download=1",
+      "member": "gmw_v3_1996/GMW_N13E074_1996_v3.tif",
+      "source_tile_sha256": "afe95af9c72c0d093587fe1ceab4da2069e417612a9881c4cde523294e878f0b",
+      "crs": "EPSG:4326",
+      "transform": [
+        0.000222222222222,
+        0.0,
+        74.74999999999925,
+        0.0,
+        -0.000222222222222,
+        12.99000000000001
+      ],
+      "shape": [
+        855,
+        855
+      ],
+      "nodata": 0.0,
+      "values": [
+        0,
+        1
+      ],
+      "retrieved_utc": "2026-12-25T02:57:06.416174+00:00"
+    },
+    {
+      "year": 2020,
+      "url": "https://zenodo.org/records/6894273/files/gmw_v3_2020_gtiff.zip?download=1",
+      "member": "gmw_v3_2020/GMW_N13E074_2020_v3.tif",
+      "source_tile_sha256": "2a08b755d06a6dc4767e092fa4cfb5c129d6f959444b147ed005137944846576",
+      "crs": "EPSG:4326",
+      "transform": [
+        0.000222222222222,
+        0.0,
+        74.74999999999925,
+        0.0,
+        -0.000222222222222,
+        12.99000000000001
+      ],
+      "shape": [
+        855,
+        855
+      ],
+      "nodata": 0.0,
+      "values": [
+        0,
+        1
+      ],
+      "retrieved_utc": "2026-12-25T02:57:06.424352+00:00"
+    }
+  ],
+  "sha256": "35bdd7945c11e561c0190a7413d1c0f9e3d2d263722da1c6a47df26fd8525073"
+}

@@ -1,0 +1,32 @@
+{
+  "metadata.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0?f=json",
+    "sha256": "dffd8d220dbab0fd714d27f57111fcbb0ff6621324493a2bfeb0d5fe41481d11",
+    "retrieved_utc": "2026-12-25T03:07:05.836913+00:00"
+  },
+  "micro_count.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+    "sha256": "44acacf79a1e75f7e3c5bd736477a96c3d91c763ecc3e095d17a35f819f48db9",
+    "retrieved_utc": "2026-12-25T03:07:06.208312+00:00"
+  },
+  "micro_sample.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2&f=json",
+    "sha256": "15eab9116ab8c0fb3c692c8a0da55bf456eb7c328db4592b4e9c3f05457c8f86",
+    "retrieved_utc": "2026-12-25T03:07:05.989491+00:00"
+  },
+  "river_figshare.json": {
+    "url": "https://api.figshare.com/v2/articles/14515590",
+    "sha256": "aa9cf334a2d6b12aa24cb9e50e3bd8b3004b165426845b096872a738d6e1dcf8",
+    "retrieved_utc": "2026-12-25T03:07:04.981588+00:00"
+  },
+  "mdmap.html": {
+    "url": "https://mdmap.orr.noaa.gov/about",
+    "sha256": "482f982aa9d200fb003f9c48389517d6392492eae576caa0293cd86ae738e738",
+    "retrieved_utc": "2026-12-25T03:07:06.090772+00:00"
+  },
+  "sar.json": {
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+contains%28Name%2C%27_GRDH_%27%29+and+ContentDate%2FStart+ge+2026-12-01T00%3A00%3A00.000Z+and+ContentDate%2FStart+lt+2026-12-25T00%3A00%3A00.000Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOLYGON+%28%2872+12%2C+75+12%2C+75+16%2C+72+16%2C+72+12%29%29%27%29&%24top=40&%24orderby=ContentDate%2FStart+desc&%24select=Id%2CName%2CContentDate%2CGeoFootprint%2COnline",
+    "sha256": "00f7e94d8317f1703f36cbf324d9abe5a1e3e8ac762d7a85a2d71c4f0782f54e",
+    "retrieved_utc": "2026-12-25T03:07:13.986289+00:00"
+  }
+}

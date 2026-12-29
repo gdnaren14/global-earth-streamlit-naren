@@ -1,0 +1,47 @@
+{
+  "gmw2020.xlsx": {
+    "url": "https://zenodo.org/records/12756047/files/gmw_v4019_mng_national_extents.xlsx?download=1",
+    "sha256": "f940b2cfd6de4abffaf0105ea699e4d9f1d05a4586dd67bdd3d3189a57f94e58",
+    "retrieved_utc": "2026-12-25T02:55:40.296661+00:00"
+  },
+  "gmw3.json": {
+    "url": "https://zenodo.org/api/records/6894273",
+    "sha256": "f0374d69bffdc7efbcd7df5a878f3f103627abfbed5e360c5776ffedb6a3a4e0",
+    "retrieved_utc": "2026-12-25T02:55:40.249221+00:00"
+  },
+  "gmw4_meta.json": {
+    "url": "https://zenodo.org/api/records/12756047",
+    "sha256": "e985b127cc562f8d735333172834beb60f887f122a385766432f138f2939dae5",
+    "retrieved_utc": "2026-12-25T02:55:40.047363+00:00"
+  },
+  "reef.html": {
+    "url": "https://www.coralreefwatch.noaa.gov/product/vs/data.php",
+    "sha256": "d7572d963b41ab139b71226eff34f43b9b6aa381d3787e76c7d55cdab50e4345",
+    "retrieved_utc": "2026-12-25T02:55:41.242360+00:00"
+  },
+  "noaa_catalog.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/index.csv?page=1&itemsPerPage=10000",
+    "sha256": "f6cd0009b61be793f79226a1f38b543854af658e2703e284d46d65cd5afb4475",
+    "retrieved_utc": "2026-12-25T02:55:49.530422+00:00"
+  },
+  "noaa_crw.csv": {
+    "url": "https://coastwatch.pfeg.noaa.gov/erddap/search/index.csv?page=1&itemsPerPage=1000&searchFor=coral+reef+watch",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  "noaa_chl.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20N21VIIRSDINEOFDaily/index.json",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "noaa_kd.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20N21kdDINEOFDaily/index.json",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "noaa_spm.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20N21spmDINEOFDaily/index.json",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "noaa_zsd.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20N21zsdDINEOFDaily/index.json",
+    "error": "HTTP Error 404: Not Found"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "gmw3.xlsx": {
+    "url": "https://zenodo.org/records/6894273/files/gmw_v3_country_statistics_ha.xlsx?download=1",
+    "sha256": "3daf4467f7f5b9649b4cfa9317b64317006f08309dd505f3d86ff0cc6256d629",
+    "retrieved_utc": "2026-12-25T02:56:12.918756+00:00"
+  },
+  "gmwtiles.geojson": {
+    "url": "https://zenodo.org/records/6894273/files/gmw_v3_tiles.geojson?download=1",
+    "sha256": "4a148267f3c79c211c3e071a06ad45c7096837cb63a879862e62ea7cd8bd510d",
+    "retrieved_utc": "2026-12-25T02:56:13.211658+00:00"
+  },
+  "stations.xlsx": {
+    "url": "https://coralreefwatch.noaa.gov/product/vs/CRW_RVS_Name_and_Marker_Location.xlsx",
+    "sha256": "b2b15cd365aa6dfd0eb9c627afd5fcca40c4657e6c2f97e1600206ba4577e1db",
+    "retrieved_utc": "2026-12-25T02:56:13.368285+00:00"
+  },
+  "lakshadweep.txt": {
+    "url": "https://coralreefwatch.noaa.gov/product/vs/data/lakshadweep.txt",
+    "sha256": "4b7fa40a0175a7556084ff597f9903afdbbd0792f39aa16748f66588f5662516",
+    "retrieved_utc": "2026-12-25T02:56:14.228213+00:00"
+  },
+  "maldives.txt": {
+    "url": "https://coralreefwatch.noaa.gov/product/vs/data/maldives.txt",
+    "sha256": "253c50d409d27698fb020b526551bacb38dd3baa3c0ce78dd33b4da0e3e061ee",
+    "retrieved_utc": "2026-12-25T02:56:14.076072+00:00"
+  },
+  "chlorophyll_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwNPPN20S3ASCIDINEOFDaily/index.json",
+    "sha256": "d006380940491b58b6a928ca8680298308830b19767e45b110065e2b2e29ed5e",
+    "retrieved_utc": "2026-12-25T02:56:17.356900+00:00"
+  },
+  "kd490_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwNPPN20S3AkdSCIDINEOFDaily/index.json",
+    "sha256": "b9602d7ada33dde4f56b43eb9293de6a22bc920551232bf01803388f8fc200f5",
+    "retrieved_utc": "2026-12-25T02:56:15.314428+00:00"
+  },
+  "spm_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwNPPN20S3AspmSCIDINEOFDaily/index.json",
+    "sha256": "a0acbb9b645aa274febbf513042025cd71be782a20ce13e205ba9210bfa4e3cc",
+    "retrieved_utc": "2026-12-25T02:56:17.228976+00:00"
+  },
+  "dhw_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacrwdhwDaily/index.json",
+    "sha256": "54dfc62d942bc8f5f7002a54fd4e2db6f7c06a383d7074bbe2a1c8e80b472325",
+    "retrieved_utc": "2026-12-25T02:56:14.262725+00:00"
+  },
+  "baa_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacrwbaa7dDaily/index.json",
+    "sha256": "f6463b6458fcfd104ad6acd9a0dec72a14cd388c87c4ea4cf9712cacdacd6241",
+    "retrieved_utc": "2026-12-25T02:56:15.378861+00:00"
+  },
+  "sst_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacrwsstDaily/index.json",
+    "sha256": "f3bc9b35a2dca0fc64ef583b3909f24c4be52043ebddc5bb61ddd1147ead3e75",
+    "retrieved_utc": "2026-12-25T02:56:15.194554+00:00"
+  },
+  "hotspot_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacrwhotspotDaily/index.json",
+    "sha256": "dd80651c1e70a67c27048425da96e9b5fd6300c6536980f64fb504c5d1275291",
+    "retrieved_utc": "2026-12-25T02:56:17.518858+00:00"
+  },
+  "new_chl_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20N21DINEOF2kmDaily/index.json",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "secchi_info.json": {
+    "url": "https://coastwatch.noaa.gov/erddap/info/noaacwN20N21sdDINEOFDaily/index.json",
+    "error": "HTTP Error 404: Not Found"
+  }
+}

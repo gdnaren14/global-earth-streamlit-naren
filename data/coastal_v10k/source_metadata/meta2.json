@@ -1,0 +1,72 @@
+{
+  "micro_00000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=0",
+    "sha256": "d738a9e3b76e36d5f375df31ec599d4ff76cc886733e36760de1255e79ea9b8a",
+    "retrieved_utc": "2026-12-25T03:07:24.642438+00:00"
+  },
+  "micro_02000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=2000",
+    "sha256": "dc556ec9590e94c2c4e6c98707fe79b6e4f23195fc3ab107409956cd5d5d7b19",
+    "retrieved_utc": "2026-12-25T03:07:24.849798+00:00"
+  },
+  "micro_04000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=4000",
+    "sha256": "00655576873f1f9c08d8650e8b5d986401ea9bc48e02f69bcc648dabd755a3e7",
+    "retrieved_utc": "2026-12-25T03:07:24.973548+00:00"
+  },
+  "micro_06000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=6000",
+    "sha256": "51fe5fe0ab2fd901e19fd58ff8561eaaaec20fe9f26315d9c9a9e300908f3e36",
+    "retrieved_utc": "2026-12-25T03:07:24.866300+00:00"
+  },
+  "micro_08000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=8000",
+    "sha256": "0bf23550a8774e99da243a8330c7a38082ea9ad62b2a9ad3955f631c5ead8dc2",
+    "retrieved_utc": "2026-12-25T03:07:24.985553+00:00"
+  },
+  "micro_10000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=10000",
+    "sha256": "b66cfe9f7e5f49aa5a32e00b0b0e9f746104e714ed64896963f65d1667201b31",
+    "retrieved_utc": "2026-12-25T03:07:30.117942+00:00"
+  },
+  "micro_12000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=12000",
+    "sha256": "3c42e72f4608db667c5cb94877f2a548a7f4cb273dd76234380a6b16e77c5e21",
+    "retrieved_utc": "2026-12-25T03:07:30.020945+00:00"
+  },
+  "micro_14000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=14000",
+    "sha256": "3be508132fe9c7fa33cbbd4432879967752341fdc2ffe916ee2ab38237608560",
+    "retrieved_utc": "2026-12-25T03:07:29.526339+00:00"
+  },
+  "micro_16000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=16000",
+    "sha256": "6ebdee4751afa33d1ead402e23641328acb8dd999f062482f3ac2626f81316b5",
+    "retrieved_utc": "2026-12-25T03:07:30.005724+00:00"
+  },
+  "micro_18000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=18000",
+    "sha256": "3c45bd5387fc5724556397afcffc6ae9620eb45bdc23f2e832e9d52558320dc8",
+    "retrieved_utc": "2026-12-25T03:07:30.077292+00:00"
+  },
+  "micro_20000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=20000",
+    "sha256": "8cd0fe8cd7cfae990eae69191685012575078058da9f01246a94257c60fd798f",
+    "retrieved_utc": "2026-12-25T03:07:34.227020+00:00"
+  },
+  "micro_22000.json": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/Marine_Microplastics_WGS84/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CLatitude__degree_%2CLongitude_degree_%2CLocation_Oceans%2CLocation_Regions%2CLocation_SubRegions%2CCountry%2CState%2CBeach_Location%2CMedium%2CSampling_Method%2CMesh_size__mm_%2CWater_Sample_Depth__m_%2CMicroplastics_measurement%2CUnit%2CShort_Reference%2CDOI%2CNCEI_Accession_No%2CDate_m_d_yyyy&returnGeometry=false&orderByFields=OBJECTID+ASC&resultRecordCount=2000&f=json&resultOffset=22000",
+    "sha256": "8b95b2a0faef65fa1f01de6d4b589cd3125d4cdfe30116e1cbda8134a74e11e4",
+    "retrieved_utc": "2026-12-25T03:07:33.882026+00:00"
+  },
+  "river.zip": {
+    "url": "https://ndownloader.figshare.com/files/27807774",
+    "sha256": "26863ef86ecfe3082d52bc6aaeb569e9c09811904c2357b90e67d5d06db98b40",
+    "retrieved_utc": "2026-12-25T03:07:38.743164+00:00"
+  },
+  "mdmap.js": {
+    "url": "https://mdmap.orr.noaa.gov/assets/mdmap-4136d1a5e117d8f468c2fe8908bb13af.js",
+    "sha256": "bcc18b73c134f49677569b1f1e804826f26800cc7c2122163d3c3c4c7b7e8d58",
+    "retrieved_utc": "2026-12-25T03:07:36.691093+00:00"
+  }
+}

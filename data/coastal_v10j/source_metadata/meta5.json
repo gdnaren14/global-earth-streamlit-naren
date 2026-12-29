@@ -1,0 +1,12 @@
+{
+  "chl_recent_global.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwN20VIIRSchlaDaily.csv?chlor_a[(2026-12-22T12:00:00Z)][(0)][(70):80:(-70)][(-179):80:(179)]",
+    "sha256": "8a95eedf4a1a8779e077165588185074f7f16f1fab6e846e96e3abe2138b5a8f",
+    "retrieved_utc": "2026-12-25T02:59:16.147736+00:00"
+  },
+  "chl_recent_karnataka.csv": {
+    "url": "https://coastwatch.noaa.gov/erddap/griddap/noaacwN20VIIRSchlaDaily.csv?chlor_a[(2026-12-22T12:00:00Z)][(0)][(15.5):2:(12)][(72):2:(75.5)]",
+    "sha256": "c805eb8ec85fec19e1800504de6fab75bdbc757b5b2c87881c4c5e43b84dad12",
+    "retrieved_utc": "2026-12-25T02:59:13.179645+00:00"
+  }
+}
