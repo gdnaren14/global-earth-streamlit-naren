@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>NOAA NHC regional official products</name><description>Regional only. Internet connection required. Not guaranteed current. Consult authorities directly.</description><NetworkLink><name>NHC active KML official feed</name><Link><href>https://www.nhc.noaa.gov/gis/kml/nhc_active.kml</href><refreshMode>onInterval</refreshMode><refreshInterval>900</refreshInterval></Link></NetworkLink></Document></kml>
