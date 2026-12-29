@@ -7,3 +7,16 @@ requests>=2.31,<3
 skyfield>=1.49,<2
 matplotlib>=3.9,<4
 shapely>=2.0,<3
+SciPy	>=1.13,<2
+Pillow	>=10,<13
+PyProj	>=3.6,<4
+Rasterio	>=1.4,<2
+h5py	>=3.11,<4
+PyShp	>=2.3,<4
+tifffile
+imagecodecs
+defusedxml
+ecCodes	>=2.38,<3
+xarray	>=2024.10
+netCDF4	>=1.6,<2
+cdsapi	>=0.7,<1
