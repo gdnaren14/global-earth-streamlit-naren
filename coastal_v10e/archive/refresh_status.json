@@ -1,0 +1,35 @@
+{
+  "checked_utc": "2026-12-24T02:10:44.862307+00:00",
+  "jobs": {
+    "global_rainfall": {
+      "status": "OK",
+      "points": 16,
+      "records": 5840
+    },
+    "ghats_transect": {
+      "status": "OK",
+      "points": 8,
+      "records": 2920
+    },
+    "fengal_rainfall": {
+      "status": "OK",
+      "points": 4,
+      "records": 48
+    },
+    "regional_moisture": {
+      "status": "OK",
+      "points": 16,
+      "records": 1152
+    },
+    "coastal_weather": {
+      "status": "OK",
+      "points": 1,
+      "records": 72
+    },
+    "coastal_marine": {
+      "status": "OK",
+      "points": 1,
+      "records": 72
+    }
+  }
+}

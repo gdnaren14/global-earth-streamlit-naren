@@ -1,0 +1,38 @@
+{
+  "imagery": {
+    "date": "2025-08-15",
+    "extent": [
+      65,
+      5,
+      100,
+      30
+    ],
+    "provider": "NASA EOSDIS GIBS (EPSG:4326 WMS)",
+    "layers": {
+      "imerg": "IMERG_Precipitation_Rate",
+      "flood": "VIIRS_Combined_Flood_3-Day",
+      "sst": "GHRSST_L4_MUR25_Sea_Surface_Temperature"
+    },
+    "kind": "archived imagery; rendered colors, not numeric arrays"
+  },
+  "cyclones": {
+    "source": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.NI.list.v04r01.csv",
+    "citation": "https://doi.org/10.25921/82ty-9e16",
+    "subset": "North Indian basin CSV, seasons 2015\u20132024, selected columns",
+    "count": 4080
+  },
+  "districts": {
+    "source": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson",
+    "metadata": "districts_provider_metadata.json",
+    "license": "Open Data Commons ODbL 1.0; original source Pathways Data Pvt. Ltd., lgdirectory.gov.in; geoBoundaries gbOpen. https://opendatacommons.org/licenses/odbl/1-0/",
+    "note": "2021 representation; not official/current district limits; disputed boundaries may differ."
+  },
+  "basins": {
+    "source": "https://www.hydrosheds.org/products/hydrobasins",
+    "note": "Download from provider at runtime after reviewing source terms; no shapefile archive redistributed."
+  },
+  "terrain": {
+    "source": "data/seismic_v10l/fixtures/terrain_provenance.json",
+    "note": "Reused ETOPO 2022 Karnataka regional archive."
+  }
+}

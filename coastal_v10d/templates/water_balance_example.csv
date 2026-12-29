@@ -1,0 +1,4 @@
+interval_start_utc,duration_h,inflow_m3s,outflow_m3s,net_surface_m3,observed_end_storage_m3
+2025-06-01T00:00:00Z,24,2,1,100,1086500
+2025-06-02T00:00:00Z,24,1,1.5,-500,1042800
+2025-06-03T00:00:00Z,24,2,2,0,1042800

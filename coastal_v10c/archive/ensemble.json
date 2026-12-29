@@ -1,0 +1,86 @@
+{
+  "series": [
+    {
+      "kind": "river",
+      "source": "Open-Meteo GloFAS modeled discharge (provider default model selection)",
+      "requested": [
+        25.3,
+        83.01
+      ],
+      "grid": [
+        25.275002,
+        83.025024
+      ],
+      "times": [
+        "2026-12-23T00:00:00Z",
+        "2026-12-24T00:00:00Z",
+        "2026-12-25T00:00:00Z",
+        "2026-12-26T00:00:00Z",
+        "2026-12-27T00:00:00Z",
+        "2026-12-28T00:00:00Z",
+        "2026-12-29T00:00:00Z"
+      ],
+      "interval": "daily",
+      "series": {
+        "river_discharge": [
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09
+        ],
+        "river_discharge_mean": [
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09
+        ],
+        "river_discharge_median": [
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09
+        ],
+        "river_discharge_p25": [
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09
+        ],
+        "river_discharge_p75": [
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.09
+        ]
+      },
+      "units": {
+        "river_discharge": "m\u00b3/s",
+        "river_discharge_mean": "m\u00b3/s",
+        "river_discharge_median": "m\u00b3/s",
+        "river_discharge_p25": "m\u00b3/s",
+        "river_discharge_p75": "m\u00b3/s"
+      },
+      "retrieved": "2026-12-23T15:53:00.526756+00:00",
+      "model": "Provider selection",
+      "label": "Ganga near Varanasi"
+    }
+  ],
+  "source": "https://flood-api.open-meteo.com/v1/flood",
+  "retrieved": "2026-12-23T15:53:00.526868+00:00",
+  "note": "Approximate regional model grid samples; requested coordinates may miss named river. Provider default model selection."
+}
