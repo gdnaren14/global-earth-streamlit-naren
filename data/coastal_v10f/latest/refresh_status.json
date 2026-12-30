@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-29T19:59:47.853292+00:00",
+  "utc": "2026-12-30T02:11:20.402160+00:00",
   "providers": {
     "nino": {
       "state": "success",
@@ -17,19 +17,18 @@
       "last_time": "2024-02-24"
     },
     "oisst": {
-      "state": "success",
-      "rows": 778,
-      "last_time": "2026-11-14"
+      "state": "failed; previous snapshot retained",
+      "error": "HTTP Error 404: Not Found"
     },
     "weather": {
       "state": "success",
       "rows": 1440,
-      "last_time": "2026-12-31T23:00"
+      "last_time": "2027-01-01T23:00"
     },
     "marine": {
       "state": "success",
       "rows": 1440,
-      "last_time": "2026-12-31T23:00"
+      "last_time": "2027-01-01T23:00"
     }
   }
 }
