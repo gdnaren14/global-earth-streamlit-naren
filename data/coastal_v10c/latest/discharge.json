@@ -1,6 +1,6 @@
 {
   "source": "https://flood-api.open-meteo.com/v1/flood?latitude=25.3%2C26.19%2C-3.15%2C29.95%2C12.87%2C12.42%2C16.33%2C15.28&longitude=83.01%2C91.73%2C-59.9%2C-90.07%2C74.98%2C76.69%2C75.89%2C76.36&daily=river_discharge&forecast_days=7&past_days=7&timezone=GMT",
-  "retrieved": "2026-12-30T01:44:13.705918+00:00",
+  "retrieved": "2026-12-30T13:38:14.972781+00:00",
   "series": [
     {
       "kind": "river",
@@ -51,7 +51,7 @@
       "units": {
         "river_discharge": "m\u00b3/s"
       },
-      "retrieved": "2026-12-30T01:44:13.705937+00:00",
+      "retrieved": "2026-12-30T13:38:14.972793+00:00",
       "model": "Provider selection",
       "label": "Ganga near Varanasi"
     },
@@ -104,7 +104,7 @@
       "units": {
         "river_discharge": "m\u00b3/s"
       },
-      "retrieved": "2026-12-30T01:44:13.705937+00:00",
+      "retrieved": "2026-12-30T13:38:14.972793+00:00",
       "model": "Provider selection",
       "label": "Brahmaputra near Guwahati"
     },
@@ -148,7 +148,7 @@
           59840.15,
           61093.17,
           62372.5,
-          63825.33,
+          63678.54,
           65012.0,
           66373.31,
           67607.29
@@ -157,7 +157,7 @@
       "units": {
         "river_discharge": "m\u00b3/s"
       },
-      "retrieved": "2026-12-30T01:44:13.705937+00:00",
+      "retrieved": "2026-12-30T13:38:14.972793+00:00",
       "model": "Provider selection",
       "label": "Amazon near Manaus"
     },
@@ -210,7 +210,7 @@
       "units": {
         "river_discharge": "m\u00b3/s"
       },
-      "retrieved": "2026-12-30T01:44:13.705937+00:00",
+      "retrieved": "2026-12-30T13:38:14.972793+00:00",
       "model": "Provider selection",
       "label": "Mississippi near New Orleans"
     },
@@ -252,18 +252,18 @@
           0.07,
           0.19,
           0.27,
-          0.68,
-          0.97,
-          0.98,
-          0.83,
+          0.34,
+          0.57,
           0.63,
-          0.47
+          0.56,
+          0.43,
+          0.31
         ]
       },
       "units": {
         "river_discharge": "m\u00b3/s"
       },
-      "retrieved": "2026-12-30T01:44:13.705937+00:00",
+      "retrieved": "2026-12-30T13:38:14.972793+00:00",
       "model": "Provider selection",
       "label": "Netravati near Mangaluru"
     },
@@ -310,13 +310,13 @@
           36.67,
           36.15,
           35.56,
-          29.06
+          28.85
         ]
       },
       "units": {
         "river_discharge": "m\u00b3/s"
       },
-      "retrieved": "2026-12-30T01:44:13.705937+00:00",
+      "retrieved": "2026-12-30T13:38:14.972793+00:00",
       "model": "Provider selection",
       "label": "Cauvery near Srirangapatna"
     },
@@ -369,7 +369,7 @@
       "units": {
         "river_discharge": "m\u00b3/s"
       },
-      "retrieved": "2026-12-30T01:44:13.705937+00:00",
+      "retrieved": "2026-12-30T13:38:14.972793+00:00",
       "model": "Provider selection",
       "label": "Krishna near Almatti"
     },
@@ -422,7 +422,7 @@
       "units": {
         "river_discharge": "m\u00b3/s"
       },
-      "retrieved": "2026-12-30T01:44:13.705937+00:00",
+      "retrieved": "2026-12-30T13:38:14.972793+00:00",
       "model": "Provider selection",
       "label": "Tungabhadra near Hospet"
     }
