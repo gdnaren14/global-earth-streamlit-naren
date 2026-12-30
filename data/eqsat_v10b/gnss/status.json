@@ -1,17 +1,17 @@
 {
-  "checked_utc": "2026-12-29T05:09:31.943519+00:00",
+  "checked_utc": "2026-12-30T04:08:58.639849+00:00",
   "stations": [
     {
       "station": "IISC",
       "status": "fetched",
       "last_solution": "2026-12-12",
-      "retrieved_utc": "2026-12-29T05:09:31.155005+00:00"
+      "retrieved_utc": "2026-12-30T04:08:57.689789+00:00"
     },
     {
       "station": "AREQ",
       "status": "fetched",
       "last_solution": "2026-12-12",
-      "retrieved_utc": "2026-12-29T05:09:31.938180+00:00"
+      "retrieved_utc": "2026-12-30T04:08:58.626860+00:00"
     }
   ]
 }

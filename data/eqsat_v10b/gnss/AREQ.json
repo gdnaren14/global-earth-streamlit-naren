@@ -3,7 +3,7 @@
  "station": "AREQ",
  "frame": "IGS20",
  "source_url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/AREQ.tenv3",
- "retrieved_utc": "2026-12-29T05:09:31.938180+00:00",
+ "retrieved_utc": "2026-12-30T04:08:58.626860+00:00",
  "source_sha256": "05dc7021eed521e463a5fcdca26b2723f3b516c185afb694524bf119088ed380",
  "first_source_date": "1994-02-01",
  "last_source_date": "2026-12-12",
