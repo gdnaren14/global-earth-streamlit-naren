@@ -1,14 +1,14 @@
 {
-  "checked_utc": "2026-12-31T11:07:33.387181Z",
+  "checked_utc": "2026-12-31T12:00:12.017389Z",
   "sources": {
     "global": {
       "status": "fetched",
-      "retrieved_utc": "2026-12-31T11:05:40.863045Z",
-      "rows": 1846
+      "retrieved_utc": "2026-12-31T11:59:29.681133Z",
+      "rows": 1843
     },
     "local_usgs": {
       "status": "fetched",
-      "retrieved_utc": "2026-12-31T11:05:40.942135Z",
+      "retrieved_utc": "2026-12-31T11:59:29.551012Z",
       "rows": 0
     },
     "ncs": {
