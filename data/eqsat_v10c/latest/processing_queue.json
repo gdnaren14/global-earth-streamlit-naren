@@ -1,6 +1,6 @@
 {
   "source": "scheduled local snapshot",
-  "checked_utc": "2026-12-31T07:49:27.344748Z",
+  "checked_utc": "2026-12-31T13:38:39.553482Z",
   "rows": [
     {
       "region": "Chikkamagaluru / Western Ghats",
@@ -42,7 +42,7 @@
         "source": "USGS",
         "status": "reviewed",
         "time_utc": "2026-12-30T13:08:41.538000Z",
-        "updated_utc": "2026-12-31T07:26:52.067000Z",
+        "updated_utc": "2026-12-31T13:14:39.794000Z",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
       },
       "before": "S1C_IW_SLC__1SDV_20261224T230546_20261224T230613_010922_015E18_9EFB-SLC",
@@ -67,7 +67,7 @@
         "source": "USGS",
         "status": "reviewed",
         "time_utc": "2026-12-30T13:08:41.538000Z",
-        "updated_utc": "2026-12-31T07:26:52.067000Z",
+        "updated_utc": "2026-12-31T13:14:39.794000Z",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
       },
       "before": "S1C_IW_SLC__1SDV_20261224T230546_20261224T230613_010922_015E18_9EFB-SLC",
@@ -92,7 +92,7 @@
         "source": "USGS",
         "status": "reviewed",
         "time_utc": "2026-12-30T13:08:41.538000Z",
-        "updated_utc": "2026-12-31T07:26:52.067000Z",
+        "updated_utc": "2026-12-31T13:14:39.794000Z",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
       },
       "before": "S1C_IW_SLC__1SDV_20261224T230546_20261224T230613_010922_015E18_9EFB-SLC",
@@ -117,7 +117,7 @@
         "source": "USGS",
         "status": "reviewed",
         "time_utc": "2026-12-30T13:08:41.538000Z",
-        "updated_utc": "2026-12-31T07:26:52.067000Z",
+        "updated_utc": "2026-12-31T13:14:39.794000Z",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
       },
       "before": "S1C_IW_SLC__1SDV_20261224T230521_20261224T230549_010922_015E18_5B6D-SLC",
@@ -142,7 +142,7 @@
         "source": "USGS",
         "status": "reviewed",
         "time_utc": "2026-12-30T13:08:41.538000Z",
-        "updated_utc": "2026-12-31T07:26:52.067000Z",
+        "updated_utc": "2026-12-31T13:14:39.794000Z",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
       },
       "before": "S1C_IW_SLC__1SDV_20261224T230521_20261224T230549_010922_015E18_5B6D-SLC",
@@ -167,7 +167,7 @@
         "source": "USGS",
         "status": "reviewed",
         "time_utc": "2026-12-30T13:08:41.538000Z",
-        "updated_utc": "2026-12-31T07:26:52.067000Z",
+        "updated_utc": "2026-12-31T13:14:39.794000Z",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
       },
       "before": "S1C_IW_SLC__1SDV_20261224T230521_20261224T230549_010922_015E18_5B6D-SLC",
