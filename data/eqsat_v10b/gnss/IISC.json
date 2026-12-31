@@ -3,7 +3,7 @@
  "station": "IISC",
  "frame": "IGS20",
  "source_url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/IISC.tenv3",
- "retrieved_utc": "2026-12-30T04:08:57.689789+00:00",
+ "retrieved_utc": "2026-12-31T04:07:17.046906+00:00",
  "source_sha256": "2acabc66935499196e201b56644d76457a3b33ed11bd06419e37f0f6ab6951c1",
  "first_source_date": "1994-10-13",
  "last_source_date": "2026-12-12",
