@@ -1,19 +1,20 @@
 {
-  "checked_utc": "2026-12-31T12:00:12.017389Z",
+  "checked_utc": "2026-12-31T13:22:30.545613Z",
   "sources": {
     "global": {
       "status": "fetched",
-      "retrieved_utc": "2026-12-31T11:59:29.681133Z",
-      "rows": 1843
+      "retrieved_utc": "2026-12-31T13:22:24.614414Z",
+      "rows": 1835
     },
     "local_usgs": {
       "status": "fetched",
-      "retrieved_utc": "2026-12-31T11:59:29.551012Z",
+      "retrieved_utc": "2026-12-31T13:22:24.781510Z",
       "rows": 0
     },
     "ncs": {
-      "status": "retained previous snapshot if available",
-      "error": "TimeoutError: The read operation timed out"
+      "status": "fetched",
+      "retrieved_utc": "2026-12-31T13:22:30.117908Z",
+      "rows": 3252
     }
   }
 }
