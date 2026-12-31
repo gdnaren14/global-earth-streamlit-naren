@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-31T07:47:29.495041+00:00",
+  "utc": "2026-12-31T13:36:13.835633+00:00",
   "providers": {
     "currents": {
       "state": "success",
@@ -13,8 +13,8 @@
     },
     "sla": {
       "state": "success",
-      "valid_through": "2026-12-29T00:00:00Z",
-      "rows": 11433
+      "valid_through": "2026-12-30T00:00:00Z",
+      "rows": 11437
     },
     "mhw": {
       "state": "success",
