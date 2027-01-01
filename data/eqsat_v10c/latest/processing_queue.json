@@ -1,6 +1,6 @@
 {
   "source": "scheduled local snapshot",
-  "checked_utc": "2026-12-31T19:23:14.009566Z",
+  "checked_utc": "2027-01-01T01:47:43.346598Z",
   "rows": [
     {
       "region": "Chikkamagaluru / Western Ghats",
@@ -25,6 +25,31 @@
       "path": "136",
       "direction": "DESCENDING",
       "days": 12.0,
+      "status": "REVIEW_REQUIRED",
+      "checks": "Footprint overlap, event coverage, orbit, burst/subswath, baseline, DEM, coherence, licensing, analyst approval"
+    },
+    {
+      "region": "144 km S of Boyolangu, Indonesia",
+      "region_id": "event-us7000u9hv",
+      "event": {
+        "depth_km": 67.0,
+        "id": "us7000u9hv",
+        "lat": -9.4194,
+        "lon": 111.8264,
+        "mag": 6.0,
+        "mag_type": "mww",
+        "place": "144 km S of Boyolangu, Indonesia",
+        "source": "USGS",
+        "status": "reviewed",
+        "time_utc": "2026-12-31T02:17:00.127000Z",
+        "updated_utc": "2026-12-31T22:44:26.021000Z",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
+      },
+      "before": "S1D_WV_SLC__1SSV_20261225T221755_20261225T223252_006067_00BBFF_883B-SLC",
+      "after": "S1C_WV_SLC__1SSV_20261231T221742_20261231T223238_011024_01617C_E40A-SLC",
+      "path": "76",
+      "direction": "DESCENDING",
+      "days": 6.0,
       "status": "REVIEW_REQUIRED",
       "checks": "Footprint overlap, event coverage, orbit, burst/subswath, baseline, DEM, coherence, licensing, analyst approval"
     },
