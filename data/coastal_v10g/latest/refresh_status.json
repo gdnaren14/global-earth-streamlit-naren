@@ -1,14 +1,14 @@
 {
-  "utc": "2026-12-31T19:21:05.388493+00:00",
+  "utc": "2027-01-01T01:46:05.116120+00:00",
   "providers": {
     "currents": {
       "state": "success",
-      "valid_through": "2027-01-02T23:00",
+      "valid_through": "2027-01-03T23:00",
       "rows": 7992
     },
     "coastal": {
       "state": "success",
-      "valid_through": "2027-01-04T23:00",
+      "valid_through": "2027-01-05T23:00",
       "rows": 840
     },
     "sla": {
@@ -18,8 +18,8 @@
     },
     "mhw": {
       "state": "success",
-      "valid_through": "2026-12-28T12:00:00Z",
-      "rows": 30418,
+      "valid_through": "2026-12-29T12:00:00Z",
+      "rows": 30431,
       "failed_downloads": [],
       "retained_dates": []
     },
