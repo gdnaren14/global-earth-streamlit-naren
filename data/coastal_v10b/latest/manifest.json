@@ -1,38 +1,38 @@
 {
   "rain": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "extent": [
       65,
       5,
       100,
       30
     ],
-    "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=IMERG_Precipitation_Rate&STYLES=&SRS=EPSG%3A4326&BBOX=65.0%2C5.0%2C100.0%2C30.0&WIDTH=700&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-12-29&TRANSPARENT=TRUE",
-    "sha256": "e75fb92196357dd18faf84c01c4f37b985b0595dae418fd773d3f6842f9de0bd",
+    "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=IMERG_Precipitation_Rate&STYLES=&SRS=EPSG%3A4326&BBOX=65.0%2C5.0%2C100.0%2C30.0&WIDTH=700&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-12-30&TRANSPARENT=TRUE",
+    "sha256": "add60872bd62e5508f7b4489b82909e65912da3edb7996290ab5f5f11896dcb4",
     "product": "IMERG_Precipitation_Rate"
   },
   "flood": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "extent": [
       65,
       5,
       100,
       30
     ],
-    "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_Combined_Flood_3-Day&STYLES=&SRS=EPSG%3A4326&BBOX=65.0%2C5.0%2C100.0%2C30.0&WIDTH=700&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-12-29&TRANSPARENT=TRUE",
-    "sha256": "f8e45bf8f3a2070089a157f0a70c4e443ebaf0d57e50ce55d30aa4a5ce0856e3",
+    "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_Combined_Flood_3-Day&STYLES=&SRS=EPSG%3A4326&BBOX=65.0%2C5.0%2C100.0%2C30.0&WIDTH=700&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-12-30&TRANSPARENT=TRUE",
+    "sha256": "b630961bc6e09d703f7ec983ef38de25752ed752cc9bd8b2b79f89fd250674de",
     "product": "VIIRS_Combined_Flood_3-Day"
   },
   "sst": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "extent": [
       65,
       5,
       100,
       30
     ],
-    "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=GHRSST_L4_MUR25_Sea_Surface_Temperature&STYLES=&SRS=EPSG%3A4326&BBOX=65.0%2C5.0%2C100.0%2C30.0&WIDTH=700&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-12-29&TRANSPARENT=TRUE",
-    "sha256": "dc37aea7b0a8101fcab0b8f1a1613aef6add66a049f0274b207e8db079b69d23",
+    "source": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=GHRSST_L4_MUR25_Sea_Surface_Temperature&STYLES=&SRS=EPSG%3A4326&BBOX=65.0%2C5.0%2C100.0%2C30.0&WIDTH=700&HEIGHT=500&FORMAT=image%2Fpng&TIME=2026-12-30&TRANSPARENT=TRUE",
+    "sha256": "aa692a8cc82bcf8e1fa887be2cc80ef0bf318498d4c317218ec85f65fde507ac",
     "product": "GHRSST_L4_MUR25_Sea_Surface_Temperature"
   }
 }
