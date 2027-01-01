@@ -1,18 +1,19 @@
 {
-  "checked_utc": "2027-01-01T22:55:15.550493Z",
+  "checked_utc": "2027-01-01T23:53:32.797253Z",
   "sources": {
     "global": {
       "status": "fetched",
-      "retrieved_utc": "2027-01-01T22:55:05.566410Z",
-      "rows": 1687
+      "retrieved_utc": "2027-01-01T23:53:26.703591Z",
+      "rows": 1675
     },
     "local_usgs": {
-      "status": "retained previous snapshot if available",
-      "error": "ValueError: Provider rollback"
+      "status": "fetched",
+      "retrieved_utc": "2027-01-01T23:53:26.743793Z",
+      "rows": 0
     },
     "ncs": {
       "status": "fetched",
-      "retrieved_utc": "2027-01-01T22:55:12.915505Z",
+      "retrieved_utc": "2027-01-01T23:53:32.513516Z",
       "rows": 3259
     }
   }
