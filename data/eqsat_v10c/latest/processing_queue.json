@@ -1,6 +1,6 @@
 {
   "source": "scheduled local snapshot",
-  "checked_utc": "2027-01-01T13:37:39.337409Z",
+  "checked_utc": "2027-01-01T19:23:33.974633Z",
   "rows": [
     {
       "region": "Chikkamagaluru / Western Ghats",
@@ -256,6 +256,56 @@
       "before": "S1D_WV_SLC__1SSV_20261225T221755_20261225T223252_006067_00BBFF_883B-SLC",
       "after": "S1C_WV_SLC__1SSV_20261231T221742_20261231T223238_011024_01617C_E40A-SLC",
       "path": "76",
+      "direction": "DESCENDING",
+      "days": 6.0,
+      "status": "REVIEW_REQUIRED",
+      "checks": "Footprint overlap, event coverage, orbit, burst/subswath, baseline, DEM, coherence, licensing, analyst approval"
+    },
+    {
+      "region": "50 km WNW of San Antonio de los Cobres, Argentina",
+      "region_id": "event-us7000u9d2",
+      "event": {
+        "depth_km": 186.875,
+        "id": "us7000u9d2",
+        "lat": -23.9806,
+        "lon": -66.7402,
+        "mag": 6.0,
+        "mag_type": "mww",
+        "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+        "source": "USGS",
+        "status": "reviewed",
+        "time_utc": "2026-12-30T13:08:41.538000Z",
+        "updated_utc": "2027-01-01T09:11:33.725000Z",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
+      },
+      "before": "S1D_IW_SLC__1SDV_20261226T095324_20261226T095355_006074_00BC3A_28E9-SLC",
+      "after": "S1C_IW_SLC__1SDV_20270101T095310_20270101T095337_011031_0161BF_8F8F-SLC",
+      "path": "83",
+      "direction": "DESCENDING",
+      "days": 6.0,
+      "status": "REVIEW_REQUIRED",
+      "checks": "Footprint overlap, event coverage, orbit, burst/subswath, baseline, DEM, coherence, licensing, analyst approval"
+    },
+    {
+      "region": "50 km WNW of San Antonio de los Cobres, Argentina",
+      "region_id": "event-us7000u9d2",
+      "event": {
+        "depth_km": 186.875,
+        "id": "us7000u9d2",
+        "lat": -23.9806,
+        "lon": -66.7402,
+        "mag": 6.0,
+        "mag_type": "mww",
+        "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+        "source": "USGS",
+        "status": "reviewed",
+        "time_utc": "2026-12-30T13:08:41.538000Z",
+        "updated_utc": "2027-01-01T09:11:33.725000Z",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
+      },
+      "before": "S1D_IW_SLC__1SDV_20261226T095324_20261226T095355_006074_00BC3A_28E9-SLC",
+      "after": "S1C_IW_SLC__1SDV_20270101T095244_20270101T095312_011031_0161BF_E611-SLC",
+      "path": "83",
       "direction": "DESCENDING",
       "days": 6.0,
       "status": "REVIEW_REQUIRED",
