@@ -1,19 +1,19 @@
 {
-  "checked_utc": "2027-01-01T01:34:11.255284Z",
+  "checked_utc": "2027-01-01T03:10:11.542079Z",
   "sources": {
     "global": {
       "status": "fetched",
-      "retrieved_utc": "2027-01-01T01:34:05.195767Z",
-      "rows": 1835
+      "retrieved_utc": "2027-01-01T03:10:05.298044Z",
+      "rows": 1829
     },
     "local_usgs": {
       "status": "fetched",
-      "retrieved_utc": "2027-01-01T01:34:05.222908Z",
+      "retrieved_utc": "2027-01-01T03:10:05.376003Z",
       "rows": 0
     },
     "ncs": {
       "status": "fetched",
-      "retrieved_utc": "2027-01-01T01:34:10.980789Z",
+      "retrieved_utc": "2027-01-01T03:10:11.156870Z",
       "rows": 3253
     }
   }
