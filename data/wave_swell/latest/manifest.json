@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "cycle": "2027010106",
+  "cycle": "2027010118",
   "frames": {
     "0": {
-      "file": "f000_1e3ad5e1cbacd59e.npz",
-      "sha256": "1e3ad5e1cbacd59e2f9c60473ec9ed7908e620f1f7ea0103b056f9fd7293f0cc",
+      "file": "f000_3ff14de0ba62169e.npz",
+      "sha256": "3ff14de0ba62169e7ae52e5bb878a3d3de33424b50d2f9aef0742ceb275d0498",
       "meta": {
         "kind": "model",
         "source": "NOAA NCEP GFS-Wave",
-        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/06/wave/gridded/gfswave.t06z.global.0p25.f000.grib2",
-        "cycle": "2027010106",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/wave/gridded/gfswave.t18z.global.0p25.f000.grib2",
+        "cycle": "2027010118",
         "lead": 0,
-        "run_time": "2027-01-01T06:00:00Z",
-        "valid_time": "2027-01-01T06:00:00Z",
-        "retrieved_at": "2027-01-01T16:18:14.502947Z",
-        "raw_sha256": "66d499a293b18670440109163e6b3a19a556a79438024df70d9061d6a5b2a3b5",
+        "run_time": "2027-01-01T18:00:00Z",
+        "valid_time": "2027-01-01T18:00:00Z",
+        "retrieved_at": "2027-01-02T04:20:40.730211Z",
+        "raw_sha256": "c576308567b10ce6e96e272eca4144b0729af607249692f9713f5bbbb8064a56",
         "native_resolution_deg": 0.25,
         "native_shape": [
           721,
@@ -25,18 +25,18 @@
       }
     },
     "12": {
-      "file": "f012_4ce9703dd6774adb.npz",
-      "sha256": "4ce9703dd6774adbf2104eeb941b2cbc741ca27197a6326d6020a31564e77b04",
+      "file": "f012_977118db3aff4875.npz",
+      "sha256": "977118db3aff4875a3d549b1ba99a3c0d0cbb052fa636b9aa526a7337f59d741",
       "meta": {
         "kind": "model",
         "source": "NOAA NCEP GFS-Wave",
-        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/06/wave/gridded/gfswave.t06z.global.0p25.f012.grib2",
-        "cycle": "2027010106",
+        "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20270101/18/wave/gridded/gfswave.t18z.global.0p25.f012.grib2",
+        "cycle": "2027010118",
         "lead": 12,
-        "run_time": "2027-01-01T06:00:00Z",
-        "valid_time": "2027-01-01T18:00:00Z",
-        "retrieved_at": "2027-01-01T16:18:16.926646Z",
-        "raw_sha256": "47aece863c0cb0863da203c19d60cf46bc3d5ead7f05329210b8de31053720e4",
+        "run_time": "2027-01-01T18:00:00Z",
+        "valid_time": "2027-01-02T06:00:00Z",
+        "retrieved_at": "2027-01-02T04:20:44.584848Z",
+        "raw_sha256": "4906e8a7414d67f91c672323440ac87bd32b4eb66e985d22cd879f3a20696698",
         "native_resolution_deg": 0.25,
         "native_shape": [
           721,
@@ -47,5 +47,5 @@
       }
     }
   },
-  "published_at": "2027-01-01T16:18:17.147895Z"
+  "published_at": "2027-01-02T04:20:44.829409Z"
 }
