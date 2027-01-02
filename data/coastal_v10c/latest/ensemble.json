@@ -1,6 +1,6 @@
 {
   "source": "https://flood-api.open-meteo.com/v1/flood?latitude=-3.15&longitude=-59.9&daily=river_discharge%2Criver_discharge_mean%2Criver_discharge_median%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=7&past_days=0&timezone=GMT",
-  "retrieved": "2027-01-02T07:35:49.867252+00:00",
+  "retrieved": "2027-01-02T13:27:51.663557+00:00",
   "series": [
     {
       "kind": "river",
@@ -29,18 +29,18 @@
           65012.0,
           66373.31,
           67607.29,
-          68705.83,
+          68864.21,
           69983.17,
-          71120.39
+          71284.33
         ],
         "river_discharge_mean": [
           63678.52,
-          65032.56,
-          66379.28,
-          67631.73,
-          68820.78,
-          70014.9,
-          71152.62
+          65029.64,
+          66385.28,
+          67647.0,
+          68870.47,
+          70081.28,
+          71252.26
         ],
         "river_discharge_median": [
           63678.54,
@@ -48,15 +48,15 @@
           66373.31,
           67607.29,
           68864.21,
-          69983.17,
-          71120.39
+          70144.56,
+          71284.33
         ],
         "river_discharge_p25": [
           63678.54,
           65012.0,
           66373.31,
           67607.29,
-          68705.83,
+          68864.21,
           69983.17,
           71120.39
         ],
@@ -64,10 +64,10 @@
           63678.54,
           65012.0,
           66373.31,
-          67607.29,
+          67685.21,
           68864.21,
-          69983.17,
-          71202.36
+          70144.56,
+          71284.33
         ]
       },
       "units": {
@@ -77,7 +77,7 @@
         "river_discharge_p25": "m\u00b3/s",
         "river_discharge_p75": "m\u00b3/s"
       },
-      "retrieved": "2027-01-02T07:35:49.867267+00:00",
+      "retrieved": "2027-01-02T13:27:51.663575+00:00",
       "model": "Provider selection",
       "label": "Amazon near Manaus"
     }
