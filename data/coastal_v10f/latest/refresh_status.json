@@ -1,5 +1,5 @@
 {
-  "utc": "2027-01-01T19:53:55.577350+00:00",
+  "utc": "2027-01-02T02:04:09.772525+00:00",
   "providers": {
     "nino": {
       "state": "success",
@@ -19,17 +19,17 @@
     "oisst": {
       "state": "success",
       "rows": 778,
-      "last_time": "2026-11-17"
+      "last_time": "2026-11-18"
     },
     "weather": {
       "state": "success",
       "rows": 1440,
-      "last_time": "2027-01-03T23:00"
+      "last_time": "2027-01-04T23:00"
     },
     "marine": {
       "state": "success",
       "rows": 1440,
-      "last_time": "2027-01-03T23:00"
+      "last_time": "2027-01-04T23:00"
     }
   }
 }
